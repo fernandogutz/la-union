@@ -1,0 +1,54 @@
+{
+  "title": "Datos abiertos usados en La Unión",
+  "credits": [
+    {
+      "name": "OpenStreetMap",
+      "what": "Calles, ríos, áreas, árboles, mobiliario urbano, negocios (POIs) y huellas de edificios",
+      "text": "© colaboradores de OpenStreetMap",
+      "license": "ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "name": "Overture Maps Foundation",
+      "what": "Huellas de edificios (buildings, release 2026-11-18.0; incluye OSM, Microsoft y Google)",
+      "text": "© Overture Maps Foundation",
+      "license": "ODbL 1.0 / CDLA Permissive 2.0 según fuente",
+      "url": "https://docs.overturemaps.org/attribution/"
+    },
+    {
+      "name": "Overture Maps Foundation — Places",
+      "what": "Negocios y lugares (places, release 2026-11-18.0; fuente principal Meta)",
+      "text": "© Overture Maps Foundation",
+      "license": "CDLA Permissive 2.0",
+      "url": "https://docs.overturemaps.org/attribution/"
+    },
+    {
+      "name": "Google Open Buildings 2.5D Temporal (2023)",
+      "what": "Alturas de edificios, alineación de huellas y edificios faltantes",
+      "text": "Google Open Buildings 2.5D Temporal",
+      "license": "CC BY 4.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "name": "Mapillary",
+      "what": "Imágenes de fachadas y fichas de edificios del centro",
+      "text": "Imágenes de Mapillary",
+      "license": "CC BY-SA 4.0",
+      "url": "https://www.mapillary.com/"
+    },
+    {
+      "name": "AWS Terrain Tiles (Mapzen / SRTM y otras fuentes)",
+      "what": "Relieve del terreno",
+      "text": "Terrain Tiles: SRTM (NASA), entre otras fuentes",
+      "license": "Ver atribuciones de Terrain Tiles",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+    },
+    {
+      "name": "Copernicus DEM GLO-30",
+      "what": "Relieve del terreno",
+      "text": "© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA",
+      "license": "Copernicus DEM licence",
+      "url": "https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model"
+    }
+  ]
+}

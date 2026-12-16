@@ -1,0 +1,1526 @@
+[
+ {
+  "slug": "iglesia-san-jose",
+  "name": "Parroquia San José de La Unión (iglesia católica)",
+  "kind": "church",
+  "x": -87.0,
+  "z": 0.5,
+  "osmIds": [
+   "way/382366787",
+   "way/234457254",
+   "way/450385905",
+   "way/1183715603"
+  ],
+  "footprint_hint": "Nave OSM way/382366787 ~12 m ancho x 35 m fondo, eje largo perpendicular a Arturo Prat (rect rotado 20°). Fachada sobre la línea de Arturo Prat, en el lado OESTE de la plaza, mitad sur de esa cuadra. Al sur, pegada, casa parroquial de 2 pisos (way/234457254, ~22x27); al norte, pegado, el edificio municipal moderno. way/1183715603 detrás (oeste) = dependencias/salón.",
+  "dims": {
+   "w": 12,
+   "d": 35,
+   "h": 16,
+   "tower_h": 30
+  },
+  "facing": "ENE ~71° (fachada mira a la plaza, cruzando Arturo Prat)",
+  "materials": [
+   "estructura de madera nativa (1914, Juan Hille, neogótico)",
+   "fachada revestida en planchas de latón/zinc estampado imitando sillería + escamas tipo tejuela",
+   "portal con arcada de mampostería estucada",
+   "agujas de chapa metálica"
+  ],
+  "colors": [
+   "#E9DDB0",
+   "#F4F1E8",
+   "#2F5DA8",
+   "#8A3B2E",
+   "#5E8E95"
+  ],
+  "roof": {
+   "shape": "nave a dos aguas (cumbrera perpendicular a la calle) detrás de la fachada-pantalla; agujas octogonal (torre central) y piramidales (torres laterales)",
+   "color": "#7E848A (nave, metal gris); agujas azul cobalto #2F5DA8 en 2024 (antes verde-azulado/verdigris #5E8E95)"
+  },
+  "details": [
+   "Fachada-pantalla escalonada de 3 cuerpos: central alto + 2 laterales; TRES torres: una central alta y dos laterales cortas en las esquinas.",
+   "Torre central: base cuadrada con rosetón (óculo con rueda) sobre el frontis; encima campanario OCTOGONAL con 2 ventanas en arco de medio punto con persianas por cara visible, reloj circular blanco sobre las ventanas, aguja octogonal con pináculos pequeños en la base, cruz de hierro forjado.",
+   "Torres laterales: cuerpos cuadrados que suben ~1 piso sobre la cornisa, rematados en aguja piramidal con 4 pináculos esquineros y cruz.",
+   "Ventanas del frontis: 3 ventanas pareadas en arco de medio punto con óculo (tracería en Y), marcos blancos; cornisas horizontales con molduras blancas en cada nivel.",
+   "Planta baja: PÓRTICO/ARCADA corrido sobre la vereda, 3 arcos de medio punto al frente + 1 arco lateral (lado norte), pilares macizos; en fotos anteriores pilares y enjutas triangulares en rojo óxido #8A3B2E sobre fondo crema.",
+   "En sept-2024 (Mapillary) la iglesia estaba repintada crema/amarillo pálido con aristas y molduras de las torres en azul y agujas azul cobalto; el pórtico estaba envuelto en mallas/plástico y con cierre de paneles pintados con murales infantiles (obra de restauración).",
+   "Altura estimada (no medida): cornisa del frontis ~14-16 m; torre central con aguja ~28-32 m.",
+   "Interior: nave de 3 naves con bóveda de cañón de madera barnizada, arcos ojivales, piso de tablas (no necesario para exterior).",
+   "Vecino sur (esquina Prat/Cayetano Letelier): casa parroquial de 2 pisos, tinglado de madera horizontal beige/crema, ventanas blancas con palillaje, esquina redondeada, cerco bajo de troncos y jardín."
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Iglesia_-_La_Uni%C3%B3n.JPG",
+   "https://commons.wikimedia.org/wiki/File:Iglesia_cat%C3%B3lica_de_La_Uni%C3%B3n.JPG",
+   "https://commons.wikimedia.org/wiki/Category:La_Unión,_Chile",
+   "https://www.ecured.cu/La_Uni%C3%B3n_(Chile)",
+   "Mapillary 2024-09-18 panos (Kaart_Local, CC BY-SA 4.0), ids in photo_sources.tsv",
+   "https://www.noticiaslosrios.cl/2025/03/31/la-union-pese-a-tener-un-93-de-avance-proyectan-para-junio-entrega-de-la-plaza/"
+  ],
+  "photos": [
+   "photos/iglesia-san-jose/Iglesia_-_La_Unión.JPG",
+   "photos/iglesia-san-jose/Iglesia_católica_de_La_Unión.JPG",
+   "photos/iglesia-san-jose/Interior_Iglesi_-_La_Unión.JPG",
+   "photos/iglesia-san-jose/La_union_centro_21.jpg",
+   "photos/iglesia-san-jose/La_union_centro_26.jpg",
+   "photos/iglesia-san-jose/pano_iglesia-san-jose__1697937427694684__b200.jpg",
+   "photos/iglesia-san-jose/pano_iglesia-san-jose__1697937427694684__b230.jpg",
+   "photos/iglesia-san-jose/pano_iglesia-san-jose__1857035141371913__b300.jpg",
+   "photos/iglesia-san-jose/pano_iglesia-san-jose__1857035141371913__wide.jpg",
+   "photos/iglesia-san-jose/pano_iglesia-san-jose__517751881012476__b330.jpg",
+   "photos/iglesia-san-jose/pano_iglesia-san-jose__524701670179954__wide.jpg"
+  ]
+ },
+ {
+  "slug": "plaza-concordia",
+  "name": "Plaza de la Concordia",
+  "kind": "plaza",
+  "x": 11.5,
+  "z": -14.7,
+  "osmIds": [
+   "way/84567578",
+   "node/3344177581",
+   "way/440782120",
+   "way/327607806"
+  ],
+  "footprint_hint": "Cuadrado de ~111x116 m rotado ~19° (calles: Arturo Prat al OESTE, Manuel Montt al NORTE, Esmeralda al ESTE, Cayetano Letelier al SUR). Centro de la pileta en (-4,4).",
+  "dims": {
+   "w": 111,
+   "d": 116,
+   "h": 0
+  },
+  "facing": "n/a",
+  "materials": [
+   "adoquín/baldosa de hormigón (renovado 2024-25)",
+   "césped",
+   "pileta de mampostería estucada blanca",
+   "glorieta de fierro/madera"
+  ],
+  "colors": [
+   "#C9C1B5",
+   "#A89F95",
+   "#4F7A3A",
+   "#FFFFFF",
+   "#2B2B2B"
+  ],
+  "roof": {
+   "shape": "n/a (glorieta octogonal con techo piramidal gris)",
+   "color": "#6E7378"
+  },
+  "details": [
+   "Trazado (OSM + foto aérea 2025): pileta central dentro de una plazoleta circular pavimentada (~14 m diám.), anillo peatonal circular de radio ~28 m, y 8 senderos radiales: 4 DIAGONALES a las esquinas + 4 AXIALES al centro de cada lado. Cuadrantes de césped con arbustos y macizos.",
+   "Pileta (1896, donada; leyenda de trofeo de Lima): taza/estanque HEXAGONAL de borde blanco, fondo pintado celeste/azul, pedestal central ornamentado con una taza superior (al menos 2 niveles). El contorno se demolió en jun-2024 y se reconstruyó elevado en la remodelación.",
+   "Glorieta (regalo de colonos alemanes, centenario 1910): kiosco victoriano octogonal ELEVADO (~2.5 m) sobre base/pedestal oscuro, baranda de fierro blanca calada, columnas delgadas blancas, techo piramidal gris con alero, escalera lateral metálica blanca. Ubicada en el cuadrante OESTE, ~30 m al oeste del centro y un poco al norte (aprox x=-32, z=8). Pequeña figura del Kaiser Guillermo II en la escalera (según historiador local).",
+   "Árboles: borde perimetral con hileras de grandes caducos podados en candelabro (copa ovalada alta, 15-20 m; hoja lobulada tipo plátano/arce – especie no confirmada), varias coníferas oscuras columnares (ciprés/cedro), al menos una palmera canaria (Phoenix canariensis) en el lado oeste cerca de la iglesia, y abetos/cedros grandes en el sector este. Mayoría especies europeas; pocos nativos recién plantados.",
+   "Mobiliario (antes de 2024): bancas de listones de madera con apoyos de hormigón, faroles de poste negro con farol/linterna clásica; basureros. Remodelación 2024-25 (FNDR, $1.530 MM, Inmafer): reemplazo de todas las baldosas, riego, césped, bancas/basureros, árboles y flores nativas.",
+   "Sep-2025: letras corpóreas blancas “LA ♥ UNIÓN” con corazón rojo (~2 m de alto) instaladas dentro de la plaza (ubicación exacta no confirmada; la foto mira hacia la iglesia).",
+   "Estado 2024 (Mapillary 18-sep-2024): plaza CERRADA por obras, todo el perímetro con malla raschel VERDE sobre postes de madera (~2 m). Reapertura proyectada jul-2025; no encontré crónica de inauguración.",
+   "Lado sur: estacionamiento en la calzada (Esmeralda, lado este, tiene estacionamiento tarifado “Plaza de la Concordia”, way/432964314)."
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://www.diariopaillaco.cl/noticia/historias-diariosur/2024/06/la-intocable-pileta-de-la-union-un-icono-que-sigue-desafiando-al-tiempo",
+   "https://www.diariolaunion.cl/noticia/actualidad/2024/03/la-union-entregan-detalles-del-esperado-proyecto-de-renovacion-de-la-plaza-de-la-concordia",
+   "https://www.noticiaslosrios.cl/2025/06/29/plaza-de-la-concordia-seria-entregada-la-proxima-semana-y-se-espera-su-apertura-en-julio/",
+   "https://www.noticiaslosrios.cl/2025/09/07/la-union-plaza-de-la-concordia-recibe-instalacion-de-letras-con-el-nombre-de-la-ciudad/",
+   "https://www.noticiaslosrios.cl/2024/06/05/indignacion-por-demolicion-del-contorno-de-historica-pileta-de-la-plaza-de-la-concordia-de-la-union/",
+   "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Concordia,_La_Uni%C3%B3n.jpg",
+   "Mapillary 2024-09-18 panos (Kaart_Local, CC BY-SA 4.0), ids in photo_sources.tsv"
+  ],
+  "photos": [
+   "photos/plaza-concordia/La_union_centro_11.jpg",
+   "photos/plaza-concordia/La_union_centro_13.jpg",
+   "photos/plaza-concordia/La_union_centro_23.jpg",
+   "photos/plaza-concordia/Lu2001.jpg",
+   "photos/plaza-concordia/Plaza_de_la_Concordia__La_Unión.jpg",
+   "photos/plaza-concordia/letras-2025-09.jpg",
+   "photos/plaza-concordia/obra-2025-06.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__495889136676596__b200.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__495889136676596__b240.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__495889136676596__b280.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__524701670179954__b100.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__524701670179954__b140.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__524701670179954__b60.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__787194923397081__b240.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__787194923397081__b280.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__787194923397081__b300.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__8945540215470709__b0.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__8945540215470709__b30.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__8945540215470709__b330.jpg",
+   "photos/plaza-concordia/pileta-demolicion-2024-06.jpg",
+   "photos/plaza-concordia/plaza-2024-03.jpg"
+  ]
+ },
+ {
+  "slug": "glorieta-plaza",
+  "name": "Glorieta de la Plaza de la Concordia",
+  "kind": "bandstand",
+  "x": -32,
+  "z": 8,
+  "osmIds": [],
+  "footprint_hint": "Octógono ~6-7 m de diámetro; posición estimada desde foto aérea, no está en OSM.",
+  "dims": {
+   "w": 6.5,
+   "d": 6.5,
+   "h": 7
+  },
+  "facing": "escalera hacia el SUR/SURESTE (según foto Commons; no confirmado)",
+  "materials": [
+   "fierro fundido/forjado",
+   "madera",
+   "base de mampostería oscura"
+  ],
+  "colors": [
+   "#F2F2EE",
+   "#2E2E2E",
+   "#6E7378",
+   "#E8D9A8"
+  ],
+  "roof": {
+   "shape": "piramidal octogonal con alero y friso calado",
+   "color": "#6E7378"
+  },
+  "details": [
+   "Plataforma elevada ~2.5 m sobre pedestal octogonal oscuro (casi negro).",
+   "8 columnas delgadas blancas, baranda calada blanca en todo el perímetro de la plataforma.",
+   "Friso/cenefa calada blanca bajo el alero; cielo del techo crema.",
+   "Escalera recta metálica blanca con barandas, adosada a un costado.",
+   "Regalo de colonos alemanes para 1910; estilo victoriano."
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Iglesia_cat%C3%B3lica_de_La_Uni%C3%B3n.JPG",
+   "https://www.diariopaillaco.cl/noticia/historias-diariosur/2024/06/la-intocable-pileta-de-la-union-un-icono-que-sigue-desafiando-al-tiempo"
+  ],
+  "photos": [
+   "photos/iglesia-san-jose/Iglesia_católica_de_La_Unión.JPG",
+   "photos/plaza-concordia/obra-2025-06.jpg",
+   "photos/plaza-concordia/pileta-demolicion-2024-06.jpg",
+   "photos/plaza-concordia/plaza-2024-03.jpg"
+  ]
+ },
+ {
+  "slug": "municipalidad",
+  "name": "Ilustre Municipalidad de La Unión (edificio consistorial)",
+  "kind": "townhall",
+  "x": -76.2,
+  "z": -48.8,
+  "osmIds": [
+   "way/234457241"
+  ],
+  "footprint_hint": "Bloque largo ~79 m sobre Arturo Prat x ~14-21 m de fondo, lado OESTE de la plaza, desde la esquina con Manuel Montt (norte) hasta pegado a la iglesia (sur). Son DOS volúmenes: (a) cuerpo esquina norte “MUNICIPALIDAD” ~25 m; (b) bloque moderno de 3 pisos ~50 m hasta la iglesia.",
+  "dims": {
+   "w": 79,
+   "d": 16,
+   "h": 13
+  },
+  "facing": "ENE ~71° (hacia la plaza)",
+  "materials": [
+   "hormigón armado estucado",
+   "ventanas de madera (cuerpo antiguo) y fierro/aluminio en bandas (bloque moderno)",
+   "cubierta de planchas metálicas"
+  ],
+  "colors": [
+   "#EDEDE8",
+   "#8E9196",
+   "#4A3428",
+   "#3A3A3A",
+   "#A9AFB3"
+  ],
+  "roof": {
+   "shape": "cuatro aguas de baja pendiente, oculta parcialmente tras cornisa/antepecho",
+   "color": "#A9AFB3"
+  },
+  "details": [
+   "(a) Cuerpo esquina Prat/Manuel Montt: 3 pisos, estilo años 30-40 (art déco/neoclásico simplificado), blanco, letras corpóreas “MUNICIPALIDAD” sobre la cornisa curva hacia la plaza; ventanas verticales de madera café con palillaje; ventanas de arco de medio punto en la fachada lateral norte; zócalo gris; escalinata de acceso con barandas a la plaza y jardín con árbol al frente; asta de bandera alta en la vereda.",
+   "(b) Bloque moderno (años 50-60, racionalista): 3 pisos, blanco y gris, ventanas corridas horizontales en bandas con montantes, pilares que sobresalen como costillas verticales; volumen de esquina/encuentro con BALCONES CURVOS en voladizo (esquinas redondeadas tipo streamline) en pisos 2 y 3; primer piso retranqueado con pórtico bajo marquesina de hormigón, locales con cortinas metálicas (Café Plaza) y la BIBLIOTECA PÚBLICA MUNICIPAL N°236 junto a la iglesia, con escalinata.",
+   "Detrás (oeste): gran estacionamiento interior y patio.",
+   "Fachada continua, a plomo de la vereda (salvo jardín del cuerpo esquina)."
+  ],
+  "confidence": "high",
+  "sources": [
+   "Mapillary 2024-09-18 panos (Kaart_Local, CC BY-SA 4.0), ids in photo_sources.tsv",
+   "https://www.noticiaslosrios.cl/2025/03/31/la-union-pese-a-tener-un-93-de-avance-proyectan-para-junio-entrega-de-la-plaza/",
+   "https://www.subdere.gov.cl/node/80346"
+  ],
+  "photos": [
+   "photos/municipalidad/pano_municipalidad__1196615048312175__b250.jpg",
+   "photos/municipalidad/pano_municipalidad__1196615048312175__b280.jpg",
+   "photos/municipalidad/pano_municipalidad__1196615048312175__b310.jpg",
+   "photos/municipalidad/pano_municipalidad__840846581497141__b230.jpg",
+   "photos/municipalidad/pano_municipalidad__840846581497141__b270.jpg",
+   "photos/municipalidad/subdere-2020.jpg"
+  ]
+ },
+ {
+  "slug": "delegacion-ranco",
+  "name": "Delegación Presidencial Provincial del Ranco (ex Gobernación)",
+  "kind": "government",
+  "x": -34.1,
+  "z": 88.6,
+  "osmIds": [
+   "way/234457273",
+   "way/234457271"
+  ],
+  "footprint_hint": "Lado SUR de la plaza, cruzando Cayetano Letelier; ~32x46 m (way/234457273) + anexo este ~20x16 (way/234457271). Antejardín con astas y explanada pavimentada hacia Letelier.",
+  "dims": {
+   "w": 32,
+   "d": 46,
+   "h": 11
+  },
+  "facing": "NNW ~341° (hacia la plaza)",
+  "materials": [
+   "madera/tablero machihembrado vertical pintado",
+   "hormigón",
+   "arcada estucada",
+   "vigas laminadas de madera"
+  ],
+  "colors": [
+   "#8C8556",
+   "#A39A68",
+   "#E6DDB8",
+   "#FFFFFF",
+   "#5A5A5A"
+  ],
+  "roof": {
+   "shape": "cuerpo principal con frontón a dos aguas muy pronunciado (fachada piñón hacia la plaza); ala lateral con alero curvo de madera",
+   "color": "#5A5A5A"
+  },
+  "details": [
+   "Cuerpo principal: 3 pisos, PIÑÓN (gable) hacia la plaza, revestimiento vertical color oliva/caqui, ventanas blancas con palillaje; balcón corrido de madera en el 3er piso; rótulo “DELEGACIÓN PRESIDENCIAL PROVINCIAL DEL RANCO” en letras metálicas sobre la marquesina del 1er piso.",
+   "Ala hacia el este/sur: ARCADA de arcos de medio punto (6-8 arcos) estucada en caqui claro que forma un patio cubierto; techumbre curva de vigas laminadas de madera sobre pilares en V de madera.",
+   "Antejardín: 5 astas blancas (Chile, regional, provincial, comunal), jardín de arbustos amarillos, columna/monolito blanco sobre base circular.",
+   "Frente: explanada de hormigón con esferas de hormigón como bolardos."
+  ],
+  "confidence": "high",
+  "sources": [
+   "Mapillary 2024-09-18 panos (Kaart_Local, CC BY-SA 4.0), ids in photo_sources.tsv",
+   "https://commons.wikimedia.org/wiki/File:La_union_centro_15.jpg"
+  ],
+  "photos": [
+   "photos/delegacion-ranco/La_union_centro_15.jpg",
+   "photos/delegacion-ranco/La_union_centro_16.jpg",
+   "photos/delegacion-ranco/La_union_centro_17.jpg",
+   "photos/delegacion-ranco/La_union_centro_19.jpg",
+   "photos/delegacion-ranco/La_union_centro_31.jpg",
+   "photos/delegacion-ranco/pano_delegacion-ranco__1183372792718752__b180.jpg",
+   "photos/delegacion-ranco/pano_delegacion-ranco__1183372792718752__b230.jpg",
+   "photos/delegacion-ranco/pano_delegacion-ranco__1183372792718752__b270.jpg",
+   "photos/delegacion-ranco/pano_delegacion-ranco__854299080159987__b100.jpg",
+   "photos/delegacion-ranco/pano_delegacion-ranco__854299080159987__b160.jpg",
+   "photos/delegacion-ranco/pano_delegacion-ranco__854299080159987__b200.jpg",
+   "photos/delegacion-ranco/pano_delegacion-ranco__854299080159987__b250.jpg"
+  ]
+ },
+ {
+  "slug": "techumbre-letelier",
+  "name": "Techumbre de membrana sobre Cayetano Letelier (frente a la Delegación)",
+  "kind": "canopy",
+  "x": -25,
+  "z": 62,
+  "osmIds": [],
+  "footprint_hint": "Cubre la calzada + veredas de Cayetano Letelier en el borde SUR de la plaza, aprox. desde x≈-60 hasta x≈+10 (≈60-70 m de largo, ~12-14 m de ancho), alineada con la calle (rumbo 71°/251°). No está en OSM; extensión estimada de panos y foto aérea 2025. Los autos circulan bajo ella (gálibo señalizado 4,3 m).",
+  "dims": {
+   "w": 65,
+   "d": 13,
+   "h": 8
+  },
+  "facing": "eje E-O a lo largo de Letelier",
+  "materials": [
+   "membrana textil tensada blanca (PVC/PTFE)",
+   "arcos y vigas de madera laminada",
+   "pilares de acero galvanizado"
+  ],
+  "colors": [
+   "#EDE6D6",
+   "#6B4426",
+   "#9A9A9A"
+  ],
+  "roof": {
+   "shape": "serie de módulos de membrana cónica/paraboloide en fila, cada uno con óculo/anillo central en la cumbre; borde festoneado visto desde el aire",
+   "color": "#F3F0E8"
+  },
+  "details": [
+   "Módulos cuadrados (~12x12 m) uno tras otro; en cada módulo 4 arcos de madera laminada curvados se cruzan en diagonal y suben a un anillo central (óculo con luz).",
+   "Pilares de acero cilíndricos grises en las esquinas de cada módulo, a ambos lados de la calzada.",
+   "Gálibo mínimo 4,3 m (señal “4,3 m ALTURA MÁXIMA”); altura en la cumbre ~7-9 m (estimado).",
+   "En diciembre funciona como feria navideña bajo la techumbre (puestos, food trucks, árbol de navidad gigante).",
+   "Malla verde de obras de la plaza contigua en 2024."
+  ],
+  "confidence": "medium",
+  "sources": [
+   "Mapillary 2024-09-18 panos (Kaart_Local, CC BY-SA 4.0), ids in photo_sources.tsv",
+   "https://commons.wikimedia.org/wiki/File:La_union_centro_16.jpg",
+   "https://www.noticiaslosrios.cl/2025/06/29/plaza-de-la-concordia-seria-entregada-la-proxima-semana-y-se-espera-su-apertura-en-julio/"
+  ],
+  "photos": [
+   "photos/delegacion-ranco/La_union_centro_16.jpg",
+   "photos/delegacion-ranco/La_union_centro_31.jpg",
+   "photos/delegacion-ranco/pano_delegacion-ranco__854299080159987__b100.jpg",
+   "photos/delegacion-ranco/pano_delegacion-ranco__854299080159987__b160.jpg",
+   "photos/delegacion-ranco/pano_delegacion-ranco__854299080159987__b200.jpg",
+   "photos/delegacion-ranco/pano_delegacion-ranco__854299080159987__b250.jpg",
+   "photos/plaza-concordia/obra-2025-06.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__8945540215470709__b0.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__8945540215470709__b30.jpg",
+   "photos/plaza-concordia/pano_plaza-concordia__8945540215470709__b330.jpg"
+  ]
+ },
+ {
+  "slug": "casa-masri",
+  "name": "Casa Masri (tienda, esquina sureste de la plaza)",
+  "kind": "commercial",
+  "x": 25.2,
+  "z": 84.1,
+  "osmIds": [
+   "way/234457268"
+  ],
+  "footprint_hint": "Esquina sur de la plaza sobre Cayetano Letelier, al este de la Delegación; ~19x14 m; esquina redondeada.",
+  "dims": {
+   "w": 19,
+   "d": 14,
+   "h": 12
+  },
+  "facing": "NNW (plaza) y esquina curva",
+  "materials": [
+   "hormigón estucado (grano/granito lavado)",
+   "marquesina de hormigón"
+  ],
+  "colors": [
+   "#9C958B",
+   "#C98C7B",
+   "#FFFFFF",
+   "#1B2F8F",
+   "#2B2B2B"
+  ],
+  "roof": {
+   "shape": "plana/oculta con alero delgado saliente",
+   "color": "#7A5A48"
+  },
+  "details": [
+   "3 pisos, art déco/streamline años 40-50, ESQUINA CURVA.",
+   "Marquesina continua curva sobre la vidriera del 1er piso con letrero blanco “CASA MASRI” en letras azul marino.",
+   "Bow-windows/balcones curvos color salmón en el 2do y 3er piso de la fachada lateral.",
+   "Vitrinas con rejas plegables en planta baja."
+  ],
+  "confidence": "high",
+  "sources": [
+   "Mapillary 2024-09-18 panos (Kaart_Local, CC BY-SA 4.0), ids in photo_sources.tsv",
+   "https://commons.wikimedia.org/wiki/File:La_union_centro_14.jpg"
+  ],
+  "photos": [
+   "photos/calle-comercio/La_union_centro_14.jpg",
+   "photos/delegacion-ranco/pano_delegacion-ranco__1183372792718752__b180.jpg",
+   "photos/delegacion-ranco/pano_delegacion-ranco__1183372792718752__b230.jpg",
+   "photos/delegacion-ranco/pano_delegacion-ranco__1183372792718752__b270.jpg"
+  ]
+ },
+ {
+  "slug": "bancos-esquina-se",
+  "name": "Bancos esquina Cayetano Letelier / Esmeralda (Banco Santander, Banco de Chile)",
+  "kind": "bank",
+  "x": 60,
+  "z": 82,
+  "osmIds": [
+   "way/234457272",
+   "way/234457263"
+  ],
+  "footprint_hint": "Santander ~24x25 m en la esquina SE de la plaza; Banco de Chile ~24x21 m al sur, cruzando calle.",
+  "dims": {
+   "w": 24,
+   "d": 24,
+   "h": 8
+  },
+  "facing": "hacia Esmeralda/Letelier",
+  "materials": [
+   "hormigón estucado",
+   "vidrio"
+  ],
+  "colors": [
+   "#F2F2F2",
+   "#1C2E6B",
+   "#C8102E"
+  ],
+  "roof": {
+   "shape": "plana",
+   "color": "#9A9A9A"
+  },
+  "details": [
+   "Banco de Chile: volumen blanco de 2 pisos con faja/fascia azul marino corrida con el logo y nombre “Banco de Chile” en blanco.",
+   "Santander: no fotografiado de cerca; asumir edificio corporativo de 2 pisos con letrero rojo (no confirmado)."
+  ],
+  "confidence": "low",
+  "sources": [
+   "Mapillary 2024-09-18 panos (Kaart_Local, CC BY-SA 4.0), ids in photo_sources.tsv"
+  ],
+  "photos": [
+   "photos/delegacion-ranco/pano_delegacion-ranco__1183372792718752__b180.jpg"
+  ]
+ },
+ {
+  "slug": "edificio-esquina-so-bci",
+  "name": "Edificio esquina Arturo Prat / Cayetano Letelier (frente a la casa parroquial; BCI y locales)",
+  "kind": "commercial",
+  "x": -69.3,
+  "z": 61.6,
+  "osmIds": [
+   "way/234457236"
+  ],
+  "footprint_hint": "Esquina SO, cruzando Letelier al sur de la iglesia; ~28x35 m; esquina ochavada.",
+  "dims": {
+   "w": 28,
+   "d": 35,
+   "h": 11
+  },
+  "facing": "N (plaza) y O (Prat)",
+  "materials": [
+   "albañilería/hormigón estucado"
+  ],
+  "colors": [
+   "#EFE6CF",
+   "#8A2E25",
+   "#E5743C"
+  ],
+  "roof": {
+   "shape": "plana con cornisa / techo de zinc rojo visto desde el aire",
+   "color": "#8E4A3C"
+  },
+  "details": [
+   "3 pisos, crema con molduras y marcos de ventanas rojo óxido/burdeo, zócalo burdeo.",
+   "Esquina ochavada; toldos de lona NARANJA abombados sobre cada vitrina en planta baja.",
+   "Identificación con BCI: inferida por posición OSM; confirmar."
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:La_union_centro_24.jpg",
+   "Mapillary 2024-09-18 panos (Kaart_Local, CC BY-SA 4.0), ids in photo_sources.tsv"
+  ],
+  "photos": [
+   "photos/calle-comercio/La_union_centro_22.jpg",
+   "photos/calle-comercio/La_union_centro_24.jpg"
+  ]
+ },
+ {
+  "slug": "iglesia-luterana",
+  "name": "Iglesia Luterana (lado norte de la plaza)",
+  "kind": "church",
+  "x": 44.7,
+  "z": -92.6,
+  "osmIds": [
+   "way/637554494",
+   "node/2443579123"
+  ],
+  "footprint_hint": "Lado norte de Manuel Montt, frente a la plaza; ~23x27 m (OSM).",
+  "dims": {
+   "w": 14,
+   "d": 27,
+   "h": 10
+  },
+  "facing": "SSE ~161° (supuesto: hacia Manuel Montt)",
+  "materials": [
+   "desconocido (probable madera)"
+  ],
+  "colors": [],
+  "roof": {
+   "shape": "desconocida",
+   "color": ""
+  },
+  "details": [
+   "SIN referencia visual encontrada. Solo posición/huella OSM."
+  ],
+  "confidence": "low",
+  "sources": [
+   "OSM way/637554494"
+  ],
+  "photos": []
+ },
+ {
+  "slug": "casa-matriz-colun",
+  "name": "Casa Matriz Colún (lado este, cruzando Esmeralda) — identificación tentativa",
+  "kind": "office",
+  "x": 91.9,
+  "z": 30.5,
+  "osmIds": [
+   "way/234457247"
+  ],
+  "footprint_hint": "~14x46 m al este de Esmeralda frente a la plaza.",
+  "dims": {
+   "w": 46,
+   "d": 14,
+   "h": 11
+  },
+  "facing": "WSW ~251° (hacia la plaza)",
+  "materials": [
+   "revestimiento de pizarra/placas gris oscuro",
+   "madera café rojiza en celosías y marcos",
+   "vidrio"
+  ],
+  "colors": [
+   "#4B4F54",
+   "#7A3B22",
+   "#3E6B3A"
+  ],
+  "roof": {
+   "shape": "mansarda con hilera de 7 lucarnas puntiagudas (gables) de madera",
+   "color": "#4B4F54"
+  },
+  "details": [
+   "La foto Commons centro_12 muestra un edificio de 3 pisos revestido en pizarra gris con lucarnas triangulares de madera, celosías horizontales de madera, palmeras washingtonia y bolardos de madera con cadenas en el antejardín. Que sea la Casa Matriz Colún es una INFERENCIA (no hay descripción)."
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:La_union_centro_12.jpg"
+  ],
+  "photos": [
+   "photos/edificio-pizarra-gables/La_union_centro_12.jpg"
+  ]
+ },
+ {
+  "slug": "calle-comercio-centro",
+  "name": "Calles comerciales del centro (Comercio, Arturo Prat, Esmeralda, Cayetano Letelier)",
+  "kind": "street_style",
+  "x": 0,
+  "z": 197,
+  "osmIds": [],
+  "footprint_hint": "Comercio corre paralela a Letelier una cuadra al sur (z≈160-230 en el centro, rumbo 73°); Arturo Prat (primaria, sentido único, ciclovía) y Esmeralda (sentido único) cruzan N-S rotadas 19°.",
+  "dims": {
+   "w": 0,
+   "d": 0,
+   "h": 0
+  },
+  "facing": "n/a",
+  "materials": [
+   "tinglado de madera horizontal pintado",
+   "planchas de zinc acanaladas (techos, a veces fachadas)",
+   "hormigón estucado años 40-60 con esquinas curvas",
+   "tejuela de alerce/madera en edificios antiguos"
+  ],
+  "colors": [
+   "#8A2E25",
+   "#EFE6CF",
+   "#1E9E5A",
+   "#5E6E7A",
+   "#C98C7B",
+   "#D9B44A",
+   "#3B3B3B",
+   "#E5743C"
+  ],
+  "roof": {
+   "shape": "dos aguas de zinc acanalado con alero; edificios de esquina con techo plano oculto",
+   "color": "#7D8287"
+  },
+  "details": [
+   "Fachada continua a línea de vereda, 1-2 pisos (algunos de 3), ancho de predio 8-15 m.",
+   "Mezcla: casonas de madera de colonos con 2º piso y lucarnas; locales de hormigón años 50 con ESQUINAS CURVAS y bandas horizontales; galpones comerciales recientes (p.ej. COOPREL verde esmeralda con bandas curvas).",
+   "Esquinas ochavadas o redondeadas casi siempre; marquesinas/aleros corridos de zinc o de hormigón sobre las vitrinas; toldos de lona.",
+   "Letreros: tablero rectangular sobre la marquesina con fondo de color plano (azul, verde, amarillo) y letras blancas o negras; muchos letreros pintados sobre el muro.",
+   "Cortinas metálicas enrollables gris claro en casi todos los locales.",
+   "Postes de madera/hormigón con MARAÑA DE CABLES muy densa en todas las calles del centro, semáforos negros, luminarias de brazo curvo.",
+   "Veredas de hormigón en paños, soleras con pintura amarilla en esquinas y zonas de no estacionar.",
+   "Ejemplos fotografiados: Ferretería Roberto Habit (esquina curva naranja-salmón con tinglado), Supermercado Multi (bloque negro y amarillo), Confitería San Javier (esquina curva gris oscuro y blanco), Cruz Verde en edificio de 4 pisos verde menta con mansarda de tejuela café (esquina NE de la plaza: Montt/Esmeralda)."
+  ],
+  "confidence": "high",
+  "sources": [
+   "Mapillary 2024-09-18 panos (Kaart_Local, CC BY-SA 4.0), ids in photo_sources.tsv",
+   "https://commons.wikimedia.org/wiki/Category:La_Unión,_Chile"
+  ],
+  "photos": [
+   "photos/calle-comercio/La_union_centro_14.jpg",
+   "photos/calle-comercio/La_union_centro_22.jpg",
+   "photos/calle-comercio/La_union_centro_24.jpg",
+   "photos/calle-comercio/pano_arturo-prat-comercial__1781766375979276__b160.jpg",
+   "photos/calle-comercio/pano_arturo-prat-comercial__1781766375979276__b250.jpg",
+   "photos/calle-comercio/pano_arturo-prat-comercial__1781766375979276__b340.jpg",
+   "photos/calle-comercio/pano_arturo-prat-comercial__1781766375979276__b70.jpg",
+   "photos/calle-comercio/pano_calle-comercio__1078507084284473__b163.jpg",
+   "photos/calle-comercio/pano_calle-comercio__1078507084284473__b253.jpg",
+   "photos/calle-comercio/pano_calle-comercio__1078507084284473__b343.jpg",
+   "photos/calle-comercio/pano_calle-comercio__8037984092979803__b163.jpg",
+   "photos/calle-comercio/pano_calle-comercio__8037984092979803__b343.jpg",
+   "photos/calle-comercio/pano_calle-comercio__8037984092979803__b73.jpg",
+   "photos/calle-comercio/pano_calle-comercio__979064744232784__b163.jpg",
+   "photos/calle-comercio/pano_calle-comercio__979064744232784__b253.jpg",
+   "photos/calle-comercio/pano_calle-comercio__979064744232784__b343.jpg",
+   "photos/calle-comercio/pano_calle-comercio__979064744232784__b73.jpg",
+   "photos/calle-comercio/pano_esmeralda-comercial__505965182293314__b160.jpg",
+   "photos/calle-comercio/pano_esmeralda-comercial__505965182293314__b250.jpg",
+   "photos/calle-comercio/pano_esmeralda-comercial__505965182293314__b340.jpg",
+   "photos/calle-comercio/pano_esmeralda-comercial__505965182293314__b70.jpg"
+  ]
+ },
+ {
+  "slug": "estacion-la-union",
+  "name": "Estación de ferrocarriles La Unión",
+  "kind": "train_station",
+  "x": 783.2,
+  "z": 368.6,
+  "osmIds": [
+   "way/433449949",
+   "node/11506003307",
+   "node/1806304793"
+  ],
+  "footprint_hint": "Edificio largo ~70 m x ~14 m, eje paralelo a las vías (rumbo ~23°/203°). Andén al ESTE, calle/explanada de acceso al OESTE. Patio con 4-6 vías en desuso con pasto seco.",
+  "dims": {
+   "w": 14,
+   "d": 70,
+   "h": 7
+  },
+  "facing": "fachada de acceso al OESTE (~293°); andén al este",
+  "materials": [
+   "albañilería estucada blanca",
+   "carpintería de madera barnizada (puertas, ventanas, ménsulas)",
+   "tejas asfálticas"
+  ],
+  "colors": [
+   "#EDE8DA",
+   "#7A3E22",
+   "#5D7550",
+   "#E8E2CF",
+   "#A0522D"
+  ],
+  "roof": {
+   "shape": "cuatro aguas largo con cuerpo central más alto de cuatro aguas propio; alero ancho volado sobre el andén con ménsulas de madera",
+   "color": "#5D7550 (teja asfáltica verde, con parches)"
+  },
+  "details": [
+   "Un piso; muros blancos/crema; serie rítmica de puertas-ventana dobles de madera café con travesaño y montante vidriado, entre pilastras blancas.",
+   "Lado calle: pabellón central NEOCLÁSICO más alto, crema, con 3 ventanas de arco de medio punto, pilastras y antepecho con rótulo “LA UNIÓN”; letrero “Estación LA UNIÓN” (EFE) en la explanada.",
+   "Lado andén: alero corrido sostenido por ménsulas de madera con volutas de fierro forjado; tapacán/fascia rojo-café.",
+   "Semáforo ferroviario de brazo (señal semafórica) en torre de celosía junto al andén; antigua aguada (columna hidráulica) de fierro.",
+   "Dos palmeras canarias altas detrás del edificio.",
+   "Al lado (este/sureste) el enorme galpón AZUL con franja blanca de Colún y una plataforma/viga de acero oxidada sobre la vía.",
+   "Tren turístico (vapor/”El Valdiviano”) se detiene ocasionalmente."
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Estaci%C3%B3n_La_Uni%C3%B3n,_Chile"
+  ],
+  "photos": [
+   "photos/estacion-la-union/Detención_La_Union...__23892346556_.jpg",
+   "photos/estacion-la-union/La_union_dic_24_-_02.jpg",
+   "photos/estacion-la-union/La_union_dic_24_-_04.jpg",
+   "photos/estacion-la-union/La_union_dic_24_-_13.jpg",
+   "photos/estacion-la-union/La_union_dic_24_-_15.jpg",
+   "photos/estacion-la-union/La_union_dic_24_-_21.jpg",
+   "photos/estacion-la-union/La_union_dic_24_-_32.jpg",
+   "photos/estacion-la-union/La_union_dic_24_-_36.jpg",
+   "photos/estacion-la-union/La_union_dic_24_-_37.jpg"
+  ]
+ },
+ {
+  "slug": "pasarela-colun",
+  "name": "Pasarela peatonal sobre el patio ferroviario (Colún)",
+  "kind": "footbridge",
+  "x": 815.6,
+  "z": 333.0,
+  "osmIds": [
+   "way/169468985"
+  ],
+  "footprint_hint": "~108 m de largo x ~3-5 m, cruza todas las vías al sur de la estación (rumbo ~113°). Rampas/escaleras en ambos extremos.",
+  "dims": {
+   "w": 108,
+   "d": 4,
+   "h": 7
+  },
+  "facing": "n/a",
+  "materials": [
+   "reticulado de acero",
+   "cubierta curva de planchas onduladas",
+   "barandas de tubo azul"
+  ],
+  "colors": [
+   "#C9CCCE",
+   "#2F56A6",
+   "#8E9396"
+  ],
+  "roof": {
+   "shape": "bóveda de cañón (techo curvo) sobre el tramo central",
+   "color": "#C9CCCE"
+  },
+  "details": [
+   "Tramo central techado: viga reticulada de acero con diagonales en V, techo curvo de chapa ondulada; extremos del túnel con remate semicircular (portal en arco blanco).",
+   "Tramos de acceso descubiertos con barandas de tubo azul y malla, sobre pilares de hormigón cilíndricos.",
+   "Conecta la villa con la planta Colún; estacionamiento techado debajo en un extremo."
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:La_union_dic_24_-_17.jpg"
+  ],
+  "photos": [
+   "photos/pasarela-colun/La_union_dic_24_-_12.jpg",
+   "photos/pasarela-colun/La_union_dic_24_-_17.jpg",
+   "photos/pasarela-colun/La_union_dic_24_-_29.jpg",
+   "photos/pasarela-colun/La_union_dic_24_-_33.jpg"
+  ]
+ },
+ {
+  "slug": "molino-grob",
+  "name": "Molino Grob y silos",
+  "kind": "industrial",
+  "x": 897.9,
+  "z": -3.8,
+  "osmIds": [
+   "way/437517493",
+   "way/437517485",
+   "way/437517487",
+   "way/437517489",
+   "way/437517498",
+   "way/437517511",
+   "way/437517512",
+   "way/437517523",
+   "way/437517525",
+   "way/439923869"
+  ],
+  "footprint_hint": "Edificio del molino ~16x60 m (OSM, monumento arquitectónico ecléctico). Grupo de 8 silos de ~11.4 m de diámetro en (842-868, 134-170), y silos chicos de ~3.5 m en (985-1005,140-152). Casa Molino Grob (residencia patrimonial) en (781,218).",
+  "dims": {
+   "w": 16,
+   "d": 60,
+   "h": 18,
+   "tower_h": 40
+  },
+  "facing": "desconocido",
+  "materials": [
+   "silo grande de acero galvanizado corrugado",
+   "silos antiguos de hormigón/acero oscurecidos",
+   "edificio molino: albañilería/madera (no fotografiado de cerca)"
+  ],
+  "colors": [
+   "#B8BCBF",
+   "#6E6A63",
+   "#8C8C8C"
+  ],
+  "roof": {
+   "shape": "silos con techo cónico; torre de elevador de cangilones con estructura reticulada encima",
+   "color": "#B8BCBF"
+  },
+  "details": [
+   "Hito visual desde la estación: UN silo grande metálico galvanizado (alto, ~30-35 m, techo cónico con pasarela y elevador reticulado en la cima), más 3-4 silos más bajos y oscuros (marrón/óxido) agrupados al lado y un edificio de molienda alto con chimenea delgada.",
+   "Molino fundado 1865 (Friedrich Grob); pionero hidroeléctrico (iluminó La Unión en 1913); hoy Molinos Kunstmann / marca TG.",
+   "La relación exacta entre los 8 silos OSM de 11 m y lo que se ve en fotos NO está verificada (el silo grande podría ser más ancho).",
+   "Fachada del edificio histórico del molino: SIN foto clara."
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:La_union_dic_24_-_19.jpg",
+   "https://www.diarioregionalaysen.cl/noticia/turismo/2025/09/turismo-cultural-y-patrimonial-en-el-ranco-un-recorrido-por-los-espacios-que-mantienen-viva-la-memoria-local",
+   "https://molinoskunstmann.cl/nuestra-historia/"
+  ],
+  "photos": [
+   "photos/molino-grob/La_union_dic_24_-_07.jpg",
+   "photos/molino-grob/La_union_dic_24_-_09.jpg",
+   "photos/molino-grob/La_union_dic_24_-_19.jpg",
+   "photos/molino-grob/La_union_dic_24_-_20.jpg",
+   "photos/molino-grob/La_union_dic_24_-_24.jpg"
+  ]
+ },
+ {
+  "slug": "planta-colun",
+  "name": "Planta Colún (Cooperativa Agrícola y Lechera de La Unión)",
+  "kind": "industrial",
+  "x": 1000,
+  "z": -20,
+  "osmIds": [
+   "way/169468978",
+   "way/169468991"
+  ],
+  "footprint_hint": "Recinto industrial de ~0.8-1 km de largo al ESTE de la línea férrea (OSM landuse ~205x780 y ~273x994). Galpón azul gigante junto a la estación.",
+  "dims": {
+   "w": 200,
+   "d": 780,
+   "h": 25
+  },
+  "facing": "n/a",
+  "materials": [
+   "paneles metálicos tipo sándwich",
+   "estanques de acero inoxidable"
+  ],
+  "colors": [
+   "#2448A5",
+   "#F2F2F2",
+   "#D9DCDF",
+   "#C8C8C8",
+   "#E30613"
+  ],
+  "roof": {
+   "shape": "galpones de techo plano/pendiente mínima; bodega antigua con techo a dos aguas de fibrocemento ondulado",
+   "color": "#B5B1A8"
+  },
+  "details": [
+   "Galpón de almacenamiento: caja ciega ~100+ m de largo x ~20 m de alto, AZUL REY con una franja horizontal blanca a ~1/3 de altura, bajantes blancas verticales.",
+   "Torre de proceso: volúmenes blancos escalonados de 5-8 pisos con paños azules y esquinas curvas, remate con equipo/chimenea metálica.",
+   "Batería de 6-10 estanques verticales de acero inoxidable (~15-20 m) al pie de la torre.",
+   "Bodega antigua larga, blanca con techo a dos aguas de fibrocemento ondulado, paralela a la vía.",
+   "Calle interior con estacionamientos y camiones cisterna azules; chimenea delgada alta de ladrillo/hormigón."
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:La_union_dic_24_-_23.jpg"
+  ],
+  "photos": [
+   "photos/planta-colun/La_union_dic_24_-_01.jpg",
+   "photos/planta-colun/La_union_dic_24_-_11.jpg",
+   "photos/planta-colun/La_union_dic_24_-_23.jpg",
+   "photos/planta-colun/La_union_dic_24_-_25.jpg",
+   "photos/planta-colun/La_union_dic_24_-_26.jpg",
+   "photos/planta-colun/La_union_dic_24_-_28.jpg",
+   "photos/planta-colun/Leones_de_La_Unión.JPG"
+  ]
+ },
+ {
+  "slug": "puente-comercio-este",
+  "name": "Puente de calle Comercio sobre el Río Llollelhue (oriente)",
+  "kind": "bridge",
+  "x": 330.4,
+  "z": 304.2,
+  "osmIds": [
+   "way/123393718"
+  ],
+  "footprint_hint": "~80 m (OSM bbox) sobre el río al NE del centro; calzada 2 pistas + veredas.",
+  "dims": {
+   "w": 12,
+   "d": 60,
+   "h": 6
+  },
+  "facing": "n/a",
+  "materials": [
+   "hormigón armado",
+   "baranda de postes de hormigón y pasamanos de tubo metálico"
+  ],
+  "colors": [
+   "#9C9C98",
+   "#C8C8C4"
+  ],
+  "roof": {
+   "shape": "n/a",
+   "color": ""
+  },
+  "details": [
+   "Tablero recto de hormigón, baranda baja de postes de hormigón con 2 tubos/pasamanos metálicos claros.",
+   "Luminarias de poste recto con brazo corto.",
+   "Riberas con vegetación densa (sauces, aromos, eucaliptus, arbustos) que tapan el agua; río angosto (~15-25 m) de aguas oscuras y lecho de bolones."
+  ],
+  "confidence": "medium",
+  "sources": [
+   "Mapillary 2024-09-18 panos (Kaart_Local, CC BY-SA 4.0), ids in photo_sources.tsv"
+  ],
+  "photos": [
+   "photos/rio-llollelhue/pano_puente-comercio__420631523974483__b150.jpg",
+   "photos/rio-llollelhue/pano_puente-comercio__420631523974483__b240.jpg",
+   "photos/rio-llollelhue/pano_puente-comercio__420631523974483__b60.jpg"
+  ]
+ },
+ {
+  "slug": "puente-llollelhue",
+  "name": "Puente Llollelhue (secundaria, sector Parque Municipal)",
+  "kind": "bridge",
+  "x": 509.7,
+  "z": -187.0,
+  "osmIds": [
+   "way/169465962"
+  ],
+  "footprint_hint": "~68 m; sin foto directa.",
+  "dims": {
+   "w": 10,
+   "d": 68,
+   "h": 6
+  },
+  "facing": "n/a",
+  "materials": [
+   "hormigón (supuesto)"
+  ],
+  "colors": [],
+  "roof": {
+   "shape": "n/a",
+   "color": ""
+  },
+  "details": [
+   "SIN foto. Un puente vial de hormigón se ve al fondo desde el Parque Municipal (dic_2024_23/25).",
+   "Puente histórico Llollelhue (FF.CC. 1929) aparece en Commons como foto antigua — es el ferroviario, no éste."
+  ],
+  "confidence": "low",
+  "sources": [
+   "OSM way/169465962"
+  ],
+  "photos": []
+ },
+ {
+  "slug": "parque-municipal",
+  "name": "Parque Municipal La Unión (+ Parque Colún)",
+  "kind": "park",
+  "x": 662.5,
+  "z": -461.8,
+  "osmIds": [
+   "way/381871376",
+   "way/381871329",
+   "node/3859912689",
+   "way/433333268"
+  ],
+  "footprint_hint": "Gran parque ribereño ~250x475 m junto al Río Llollelhue al SE del centro; Parque Colún contiguo ~243x523 m. Piscinas (way/433333421, 433333443, 442867312). Capilla San José en la entrada (526,-424).",
+  "dims": {
+   "w": 250,
+   "d": 475,
+   "h": 0
+  },
+  "facing": "n/a",
+  "materials": [
+   "caminos de maicillo/ripio",
+   "césped",
+   "bosque de exóticas"
+  ],
+  "colors": [
+   "#C9BFA8",
+   "#5E7F3E",
+   "#5A2E3A",
+   "#E9E2C8"
+  ],
+  "roof": {
+   "shape": "n/a",
+   "color": ""
+  },
+  "details": [
+   "Acceso por portal de fierro con letrero de madera “PARQUE MUNICIPAL” junto a la CAPILLA SAN JOSÉ: capilla de madera blanca/crema, tinglado horizontal, frontón con torre-campanario central de reloj y aguja gris, ventanas ojivales con palillaje, ~7x14 m.",
+   "Caminos anchos de maicillo/ripio gris claro bordeados de hileras de árboles: muchos CIRUELOS/HAYAS DE HOJA PÚRPURA (copa morada), robles, álamos piramidales (Populus nigra), sauces llorones, castaños, coníferas.",
+   "Grandes praderas con mesas de picnic de madera, juegos infantiles de plástico de colores, máquinas de ejercicio, graderías metálicas verdes junto a un escenario/cancha, multicancha de asfalto con aros.",
+   "Baños de ladrillo amarillo con techo piramidal de tejuela asfáltica café (con grafitis).",
+   "Monolito de hormigón alto (~6-8 m) con remate facetado, visible desde la pradera (monumento sin identificar).",
+   "Ribera del Llollelhue: playa de bolones grises, aguas oscuras tranquilas con remansos, sauces y bosque denso en la orilla opuesta (barranco con casas arriba).",
+   "2025: SERVIU/municipio en etapa de diseño de mejoramiento integral (Eltit Arquitectos)."
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:La_union_dic_2024_15.jpg",
+   "https://serviulosrios.minvu.cl/wp-content/uploads/2025/10/Informe-Tecnico-Consulta-Ciudadana-Encuesta-Etapa-1-Parque-Municipal-de-La-Union.pdf"
+  ],
+  "photos": [
+   "photos/parque-municipal/La_union_dic_2024_10.jpg",
+   "photos/parque-municipal/La_union_dic_2024_15.jpg",
+   "photos/parque-municipal/La_union_dic_2024_16.jpg",
+   "photos/parque-municipal/La_union_dic_2024_17.jpg",
+   "photos/parque-municipal/La_union_dic_2024_18.jpg",
+   "photos/parque-municipal/La_union_dic_2024_20.jpg",
+   "photos/parque-municipal/La_union_dic_2024_21.jpg",
+   "photos/parque-municipal/La_union_dic_2024_28.jpg",
+   "photos/parque-municipal/La_union_dic_2024_30.jpg",
+   "photos/parque-municipal/La_union_dic_2024_34.jpg",
+   "photos/parque-municipal/La_union_dic_2024_35.jpg",
+   "photos/parque-municipal/pano_parque-municipal__1086651663090227__b100.jpg",
+   "photos/parque-municipal/pano_parque-municipal__1086651663090227__b20.jpg",
+   "photos/parque-municipal/pano_parque-municipal__1086651663090227__b60.jpg",
+   "photos/rio-llollelhue/La_union_dic_2024_22.jpg",
+   "photos/rio-llollelhue/La_union_dic_2024_23.jpg",
+   "photos/rio-llollelhue/La_union_dic_2024_25.jpg",
+   "photos/rio-llollelhue/La_union_dic_2024_26.jpg",
+   "photos/rio-llollelhue/La_union_dic_2024_27.jpg",
+   "photos/rio-llollelhue/La_union_dic_2024_32.jpg",
+   "photos/rio-llollelhue/La_union_dic_2024_33.jpg",
+   "photos/rio-llollelhue/pano_puente-comercio__420631523974483__b150.jpg",
+   "photos/rio-llollelhue/pano_puente-comercio__420631523974483__b240.jpg",
+   "photos/rio-llollelhue/pano_puente-comercio__420631523974483__b60.jpg"
+  ]
+ },
+ {
+  "slug": "ruka-sede-indigena",
+  "name": "Sede Social Indígena (ruka) junto al Cementerio Católico",
+  "kind": "community_centre",
+  "x": 610,
+  "z": -470,
+  "osmIds": [],
+  "footprint_hint": "Edificio circular ~15-18 m de diámetro, cerca del Parque Municipal / Cementerio Católico (posición aproximada, no está en OSM).",
+  "dims": {
+   "w": 17,
+   "d": 17,
+   "h": 6
+  },
+  "facing": "n/a",
+  "materials": [
+   "pilares de madera rolliza/laminada",
+   "muro circular de madera teñida oscura",
+   "techo verde (pasto)"
+  ],
+  "colors": [
+   "#3A2F2A",
+   "#6B3E26",
+   "#7C8A4A"
+  ],
+  "roof": {
+   "shape": "cónico muy rebajado con CUBIERTA VEGETAL (pasto) y linterna/tambor cilíndrico central oscuro",
+   "color": "#7C8A4A"
+  },
+  "details": [
+   "Galería perimetral de pilares de madera café rojiza bajo el alero; muro interior circular oscuro con ventanas pequeñas.",
+   "Astas con bandera mapuche (Wenufoye) y chilena; cerco de malla.",
+   "Obra FNDR 2017-2019 “Construcción Sede Social Indígena Comuna de La Unión”."
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:La_union_dic_2024_08.jpg"
+  ],
+  "photos": [
+   "photos/ruka-sede-indigena/La_union_dic_2024_08.jpg",
+   "photos/ruka-sede-indigena/La_union_dic_2024_13.jpg",
+   "photos/ruka-sede-indigena/La_union_dic_2024_14.jpg"
+  ]
+ },
+ {
+  "slug": "cementerio",
+  "name": "Cementerios (Católico, Alemán y Municipal)",
+  "kind": "cemetery",
+  "x": 637.8,
+  "z": -529.2,
+  "osmIds": [
+   "way/439931332",
+   "way/169468097",
+   "way/169475379"
+  ],
+  "footprint_hint": "Católico ~119x94 m y Alemán ~139x96 m contiguos al sur del Parque Municipal; Municipal ~165x430 m al NO (-790,807). Las fotos Commons son de “Cementerio la Unión” (cuál de ellos: no confirmado; probablemente el Católico/Alemán por los mausoleos de familias alemanas, p.ej. Foitzick 1917).",
+  "dims": {
+   "w": 120,
+   "d": 95,
+   "h": 0
+  },
+  "facing": "n/a",
+  "materials": [
+   "mausoleos de albañilería estucada blanca",
+   "granito gris",
+   "cercos de fierro"
+  ],
+  "colors": [
+   "#F0EFEA",
+   "#8F8F8B",
+   "#5B5B58"
+  ],
+  "roof": {
+   "shape": "mausoleos con frontones, cúpulas pequeñas y cruces",
+   "color": "#F0EFEA"
+  },
+  "details": [
+   "Calles interiores rectas de hormigón; tumbas bajas de granito gris y mosaico; mausoleos familiares blancos neoclásicos (columnas, frontón, puertas de fierro en arco) y algunos revestidos en cerámica gris.",
+   "Cruz blanca grande en la entrada; árboles altos (cipreses, coníferas) alrededor."
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:La_Uni%C3%B3n,_Chile"
+  ],
+  "photos": [
+   "photos/cementerio/Cementerio_la_union_15.jpg",
+   "photos/cementerio/Cementerio_la_union_20.jpg",
+   "photos/cementerio/Cementerio_la_union_25.jpg",
+   "photos/cementerio/Cementerio_la_union_30.jpg",
+   "photos/cementerio/Cementerio_la_union_35.jpg"
+  ]
+ },
+ {
+  "slug": "estadio-municipal",
+  "name": "Estadio Municipal Carlos Vogel Meyer",
+  "kind": "stadium",
+  "x": 430.6,
+  "z": -867.1,
+  "osmIds": [
+   "way/84567618",
+   "way/327607804",
+   "relation/15999283"
+  ],
+  "footprint_hint": "Recinto ~135x256 m; cancha ~67x102 m con pista atlética de recortán rojo; graderías de hormigón en un costado aprovechando el talud.",
+  "dims": {
+   "w": 135,
+   "d": 256,
+   "h": 8
+  },
+  "facing": "n/a",
+  "materials": [
+   "hormigón",
+   "pista sintética roja",
+   "pasto natural"
+  ],
+  "colors": [
+   "#B5523F",
+   "#4F8A3A",
+   "#E9E4D8",
+   "#7C2F2A",
+   "#3E8E5E"
+  ],
+  "roof": {
+   "shape": "tribuna con caseta/edificio de 1-2 pisos de techo plano en lo alto del talud",
+   "color": "#7C2F2A"
+  },
+  "details": [
+   "Cancha de pasto natural con arcos blancos, pista atlética roja de 6-8 carriles con zona de saltos (lona azul).",
+   "Gradería larga de hormigón gris escalonada en un lateral, con baranda/borde verde y muro de contención; sobre el talud, edificio de 2 pisos blanco con alero rojo-burdeo (cabinas/casino).",
+   "Taludes de pasto seco con coníferas (abetos, cipreses) alrededor; cerco de malla.",
+   "Portal de acceso de fierro blanco con letrero “ESTADIO CARLOS VOGEL M.”."
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Estadio_Municipal_Carlos_Vogel_Meyer"
+  ],
+  "photos": [
+   "photos/estadio-municipal/Estadio_carlos_vogel_03.jpg",
+   "photos/estadio-municipal/Estadio_carlos_vogel_07.jpg",
+   "photos/estadio-municipal/Estadio_carlos_vogel_13.jpg",
+   "photos/estadio-municipal/Estadio_carlos_vogel_15.jpg",
+   "photos/estadio-municipal/Estadio_carlos_vogel_19.jpg",
+   "photos/estadio-municipal/Estadio_carlos_vogel_20.jpg"
+  ]
+ },
+ {
+  "slug": "skatepark",
+  "name": "Pista de Skate (barrio San Pablo)",
+  "kind": "skatepark",
+  "x": 434.0,
+  "z": -462.9,
+  "osmIds": [
+   "way/394090872"
+  ],
+  "footprint_hint": "Franja ~12x116 m (OSM leisure=pitch sport=skateboard), orientada ~109°. Funciona hace >14 años; iluminación nueva.",
+  "dims": {
+   "w": 12,
+   "d": 116,
+   "h": 2
+  },
+  "facing": "n/a",
+  "materials": [
+   "hormigón"
+  ],
+  "colors": [
+   "#A7A7A3"
+  ],
+  "roof": {
+   "shape": "n/a",
+   "color": ""
+  },
+  "details": [
+   "SIN foto del skatepark; panos cercanos no lo muestran (queda tras vegetación). Modelar como pista lineal de hormigón con rampas/bowl genéricos."
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.radioantillanca.cl/?p=31886",
+   "OSM way/394090872"
+  ],
+  "photos": [
+   "photos/skatepark/pano_skatepark__394727463464239__b200.jpg",
+   "photos/skatepark/pano_skatepark__394727463464239__b250.jpg",
+   "photos/skatepark/pano_skatepark__394727463464239__b290.jpg"
+  ]
+ },
+ {
+  "slug": "bandejon-barros-arana",
+  "name": "Avenida Barros Arana con bandejón central",
+  "kind": "street",
+  "x": 246,
+  "z": -520,
+  "osmIds": [
+   "way/432825055",
+   "way/432825083"
+  ],
+  "footprint_hint": "Bandejón (mediana) verde de ~14 m de ancho x ~2x97 m, entre (140,-546) y (482,-432); rumbo ~71°.",
+  "dims": {
+   "w": 195,
+   "d": 14,
+   "h": 0
+  },
+  "facing": "n/a",
+  "materials": [
+   "césped",
+   "soleras de hormigón"
+  ],
+  "colors": [
+   "#5E8A3C",
+   "#BDBDB6"
+  ],
+  "roof": {
+   "shape": "n/a",
+   "color": ""
+  },
+  "details": [
+   "Mediana de pasto con árboles jóvenes dispersos y luminarias peatonales de poste delgado; calzadas de asfalto a cada lado.",
+   "Viviendas de 1-2 pisos de madera y albañilería alrededor; postes de madera con muchos cables.",
+   "Ciclovías: OSM marca ciclovía (track) solo en Arturo Prat (desde O’Higgins al norte hasta la pasarela/puente Prat) y tramos en Caupolicán/Industrial; NO confirmada en Barros Arana."
+  ],
+  "confidence": "medium",
+  "sources": [
+   "Mapillary 2024-09-18 panos (Kaart_Local, CC BY-SA 4.0), ids in photo_sources.tsv",
+   "https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/21/44504/01/2840263.pdf"
+  ],
+  "photos": [
+   "photos/residencial/pano_barros-arana__1111413790539925__b160.jpg",
+   "photos/residencial/pano_barros-arana__1111413790539925__b250.jpg",
+   "photos/residencial/pano_barros-arana__1111413790539925__b70.jpg"
+  ]
+ },
+ {
+  "slug": "casa-duhalde",
+  "name": "Casa Duhalde (Colegio de Cultura y Difusión Artística, Monumento Histórico)",
+  "kind": "historic_house",
+  "x": 175.2,
+  "z": -40.8,
+  "osmIds": [
+   "way/234472054"
+  ],
+  "footprint_hint": "~32x35 m en Manuel Montt; neoclásica de mediana antigüedad, 2 pisos.",
+  "dims": {
+   "w": 20,
+   "d": 30,
+   "h": 9
+  },
+  "facing": "hacia Manuel Montt (orientación no confirmada)",
+  "materials": [
+   "madera (supuesto)"
+  ],
+  "colors": [],
+  "roof": {
+   "shape": "desconocida",
+   "color": ""
+  },
+  "details": [
+   "SIN foto encontrada. Solo descripción OSM (Monumento Histórico, neoclásica)."
+  ],
+  "confidence": "low",
+  "sources": [
+   "OSM way/234472054",
+   "https://repositorio.usm.cl/handle/123456789/74643"
+  ],
+  "photos": []
+ },
+ {
+  "slug": "casonas-patrimoniales-madera",
+  "name": "Casonas de colonos alemanes (Casa Stükrath, Casa Grob, Molino Hope, etc.)",
+  "kind": "historic_houses",
+  "x": 10,
+  "z": 207,
+  "osmIds": [
+   "node/4364952306",
+   "way/438877200",
+   "node/4364969091",
+   "way/438883129",
+   "way/438881991",
+   "way/437892234",
+   "way/439199912",
+   "way/440752724"
+  ],
+  "footprint_hint": "Varias casas tourism=attraction/historic=building marcadas en OSM, mayoría al sur y este de la plaza (Comercio, Serrano, Sargento Aldea, Riquelme).",
+  "dims": {
+   "w": 14,
+   "d": 18,
+   "h": 9
+  },
+  "facing": "a la calle",
+  "materials": [
+   "tinglado de madera",
+   "tejuela",
+   "zinc acanalado"
+  ],
+  "colors": [
+   "#5A3A2A",
+   "#8A2E25",
+   "#F2EFE6",
+   "#2E5E8E",
+   "#D9B44A"
+  ],
+  "roof": {
+   "shape": "dos aguas empinado, con lucarnas; algunas con torreón esquinero de aguja (cono/pirámide)",
+   "color": "#7A3A2E"
+  },
+  "details": [
+   "Foto centro_09: casona de 2 pisos de tablas horizontales de madera sin pintar/oscurecida, techo de zinc rojo oxidado a dos aguas, buhardillas, ventanas blancas.",
+   "Foto centro_10: almacén de esquina rojo con TORREÓN central de aguja cónica azul cielo y lucarnas, marquesina verde.",
+   "Foto centro_30: casona con torreón de techo piramidal verde.",
+   "Foto centro_01: casa de 2 pisos blanca de tinglado con frontón, marcos y molduras amarillo mostaza, techo de zinc.",
+   "Casa Grob: diseñada por Pablo Riechers 1907-1913 (sin foto)."
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:La_Unión,_Chile",
+   "https://www.diarioregionalaysen.cl/noticia/turismo/2025/09/turismo-cultural-y-patrimonial-en-el-ranco-un-recorrido-por-los-espacios-que-mantienen-viva-la-memoria-local"
+  ],
+  "photos": [
+   "photos/residencial/La_union_centro_01.jpg",
+   "photos/residencial/La_union_centro_09.jpg",
+   "photos/residencial/La_union_centro_30.jpg"
+  ]
+ },
+ {
+  "slug": "cuartel-bomberos-amarillo",
+  "name": "Cuartel de Bomberos (casona amarilla con columnas) — ubicación no confirmada",
+  "kind": "fire_station",
+  "x": 164.2,
+  "z": -196.7,
+  "osmIds": [
+   "way/369437909"
+  ],
+  "footprint_hint": "Asignado tentativamente al Cuartel General Cuerpo de Bomberos (OSM). Podría ser otra compañía.",
+  "dims": {
+   "w": 20,
+   "d": 20,
+   "h": 10
+  },
+  "facing": "a la calle",
+  "materials": [
+   "madera revestida/estuco"
+  ],
+  "colors": [
+   "#E8D9A0",
+   "#9AA7B5",
+   "#FFFFFF"
+  ],
+  "roof": {
+   "shape": "cuatro aguas con cornisa de ménsulas",
+   "color": "#6E6E6E"
+  },
+  "details": [
+   "2 pisos amarillo pálido, ventanas blancas con marcos gris azulado, cornisa con dentículos.",
+   "Pórtico de 4 columnas gris azuladas que soporta un BALCÓN CURVO con baranda de fierro forjado y escudo con estrella (bomberos); balaustrada de concreto gris.",
+   "Placa “CUARTEL” junto a la puerta."
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:La_union_centro_28.jpg"
+  ],
+  "photos": [
+   "photos/cuartel-bomberos-amarillo/La_union_centro_25.jpg",
+   "photos/cuartel-bomberos-amarillo/La_union_centro_28.jpg",
+   "photos/cuartel-bomberos-amarillo/La_union_centro_29.jpg"
+  ]
+ },
+ {
+  "slug": "hospital-juan-morey",
+  "name": "Hospital Juan Morey",
+  "kind": "hospital",
+  "x": 504.8,
+  "z": -1167.2,
+  "osmIds": [
+   "way/169465034"
+  ],
+  "footprint_hint": "~104x153 m al sur de la ciudad.",
+  "dims": {
+   "w": 60,
+   "d": 40,
+   "h": 10
+  },
+  "facing": "a Arturo Prat sur",
+  "materials": [
+   "albañilería estucada"
+  ],
+  "colors": [
+   "#E7C35A",
+   "#F1C9C4",
+   "#FFFFFF"
+  ],
+  "roof": {
+   "shape": "cuatro aguas gris",
+   "color": "#8E9196"
+  },
+  "details": [
+   "Pabellones de 2-3 pisos amarillo ocre y uno rosado pálido con galería vidriada, techos grises; garita/paradero rojo."
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:La_union_dic_2024_02.jpg"
+  ],
+  "photos": [
+   "photos/hospital/La_union_dic_2024_02.jpg",
+   "photos/hospital/La_union_dic_2024_05.jpg"
+  ]
+ },
+ {
+  "slug": "monumento-leones",
+  "name": "Monumento de acceso “LEONES · LA UNIÓN”",
+  "kind": "monument",
+  "x": null,
+  "z": null,
+  "osmIds": [],
+  "footprint_hint": "Ubicación NO confirmada (probablemente en un acceso/rotonda de la ciudad, junto a una carretera por donde pasan camiones Colún).",
+  "dims": {
+   "w": 4,
+   "d": 1.5,
+   "h": 5
+  },
+  "facing": "desconocido",
+  "materials": [
+   "hormigón pintado blanco"
+  ],
+  "colors": [
+   "#F4F4F2",
+   "#2B2B2B"
+  ],
+  "roof": {
+   "shape": "n/a",
+   "color": ""
+  },
+  "details": [
+   "Gran letra “L” estilizada blanca de ~5 m con una segunda pieza curva, texto vertical “LEONES” y horizontal “LA UNIÓN” en relieve negro; emblema del Club de Leones arriba; sobre base rectangular blanca y jardín."
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Leones_de_La_Uni%C3%B3n.JPG"
+  ],
+  "photos": [
+   "photos/planta-colun/Leones_de_La_Unión.JPG"
+  ]
+ },
+ {
+  "slug": "vivienda-tipica",
+  "name": "Vivienda típica y calle residencial de La Unión",
+  "kind": "style_guide",
+  "x": null,
+  "z": null,
+  "osmIds": [],
+  "footprint_hint": "Predios ~10-15 m de frente; casas aisladas o pareadas a 0-5 m de la línea oficial con antejardín y reja.",
+  "dims": {
+   "w": 8,
+   "d": 10,
+   "h": 6.5
+  },
+  "facing": "a la calle",
+  "materials": [
+   "tinglado de madera horizontal pintado (dominante)",
+   "zinc acanalado / planchas onduladas en techo",
+   "algunas en albañilería de ladrillo o bloque",
+   "tejuela en casas antiguas y mansardas"
+  ],
+  "colors": [
+   "#4A3A32",
+   "#F1EEE6",
+   "#8F3B2B",
+   "#C9CDD1",
+   "#6E8A9E",
+   "#D8C9A3",
+   "#B5452F",
+   "#2F4F3F"
+  ],
+  "roof": {
+   "shape": "dos aguas 30-40°, alero corto; casas de 1.5-2 pisos con muro piñón a la calle o cumbrera paralela; algunas con lucarna",
+   "color": "#7D8287 (zinc gris) / #9B3B2C (zinc pintado rojo óxido)"
+  },
+  "details": [
+   "1 a 2 pisos; volumen simple rectangular; ventanas de marco BLANCO con palillaje (cuadrícula) o aluminio; puerta de madera.",
+   "Colores: café chocolate, blanco, rojo ladrillo/óxido, gris claro, celeste grisáceo, crema; marcos siempre en contraste (blanco).",
+   "Rejas: de fierro negro o madera vertical; portones de madera; cercos de planchas metálicas en sitios eriazos.",
+   "Calles: asfalto o pavimento de hormigón en paños; vereda de hormigón estrecha (1.5-2 m) separada de la solera por una franja de pasto (platabanda) de 1-3 m; soleras pintadas AMARILLO en esquinas.",
+   "Postes de madera (y algunos de hormigón) con transformadores y muchos cables; luminarias LED de brazo curvo; letreros de calle negros con letras blancas y flecha de sentido.",
+   "Arbolado de calle escaso y podado; muchos árboles en antejardines y fondos (frutales, coníferas, palmeras aisladas). Ciudad sobre lomaje: calles con pendiente hacia el río.",
+   "Barrios periféricos: villas de casas pareadas de 2 pisos de albañilería + madera, techos de zinc gris."
+  ],
+  "confidence": "high",
+  "sources": [
+   "Mapillary 2024-09-18 panos (CC BY-SA 4.0)",
+   "https://commons.wikimedia.org/wiki/Category:La_Uni%C3%B3n,_Chile"
+  ],
+  "photos": [
+   "photos/residencial/La_Union_Chile_FromWest.jpg",
+   "photos/residencial/La_Union__Chile_2007.jpg",
+   "photos/residencial/La_union_centro_01.jpg",
+   "photos/residencial/La_union_centro_09.jpg",
+   "photos/residencial/La_union_centro_10.jpg",
+   "photos/residencial/La_union_centro_27.jpg",
+   "photos/residencial/La_union_centro_30.jpg",
+   "photos/residencial/La_union_dic_2024_04.jpg",
+   "photos/residencial/La_union_dic_2024_11.jpg",
+   "photos/residencial/pano_barros-arana__1111413790539925__b160.jpg",
+   "photos/residencial/pano_barros-arana__1111413790539925__b250.jpg",
+   "photos/residencial/pano_barros-arana__1111413790539925__b70.jpg",
+   "photos/residencial/pano_residencial__1210656456939558__b0.jpg",
+   "photos/residencial/pano_residencial__1210656456939558__b180.jpg",
+   "photos/residencial/pano_residencial__1210656456939558__b270.jpg",
+   "photos/residencial/pano_residencial__1210656456939558__b90.jpg"
+  ]
+ }
+]

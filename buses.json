@@ -1,0 +1,1624 @@
+{
+ "meta": {
+  "generated": "2026-12-14",
+  "main_source": "horariodebuses.cl (says \"actualizado diciembre 2026\"); no official operator timetables could be fetched (busbud/recorrido/12go blocked bots)",
+  "days_note": "Aggregator does not split weekday/weekend; all intercity services marked L-D.",
+  "terminals_note": "14-12-2026: intercity operators moved to the new terminal (Av. Augusto Grob); Turbus stays at Prat 833; Transantin + rurales at the Riquelme yard. research/buses/terminal-nuevo.md"
+ },
+ "terminals": [
+  {
+   "name": "Agencia/terminal Turbus La Unión",
+   "poi_name": "Turbus",
+   "x": 21.51,
+   "z": -236.8,
+   "address": "Arturo Prat 833",
+   "operators": [
+    "Turbus"
+   ],
+   "notes": "Address confirmed by horariodebuses.cl/turbus/la-union and the OSM/Overture POI. The map has its own access road \"Entrada/Salida Buses Turbus\" (bus yard).",
+   "source": "https://www.horariodebuses.cl/turbus/la-union"
+  },
+  {
+   "name": "Terminal de Buses La Unión (nuevo, Av. Augusto Grob, junto a Santa Isabel y Easy)",
+   "poi_name": "Terminal de Buses La Unión",
+   "x": 899.0,
+   "z": -286.0,
+   "address": "Av. Augusto Grob (horariodebuses.cl/busesdechile/pasajebus: 1880; Pullman/Bus Norte: 1080 Local 2 = Santa Isabel/Easy number)",
+   "operators": [
+    "Pullman Bus",
+    "Bus Norte",
+    "Buses Angulo",
+    "Tal Bus",
+    "ETM (assumed)",
+    "Buses Best Travel (assumed)",
+    "Buses Jet Sur (assumed)",
+    "Buses Fierro (assumed)"
+   ],
+   "notes": "CONFIRMED: local resident (LOCAL-KNOWLEDGE 14-12 (3)): new terminal next to Santa Isabel + Easy, Pullman operates there. Aggregators list offices of Pullman Bus, Bus Norte, Buses Angulo, Tal Bus. ETM / Best Travel / Jet Sur / Fierro: no source places them anywhere else -> assumed here. Bays = map.busBays (3 andenes, layout inferred). research/buses/terminal-nuevo.md",
+   "source": "https://www.horariodebuses.cl/terminal-de-la-union ; https://busesdechile.com/terminal-de-buses-la-union/ ; LOCAL-KNOWLEDGE.md 14-12 (3)"
+  },
+  {
+   "name": "Terminal Rural / Terminal de Buses La Unión",
+   "poi_name": "Terminal Rural, La Union",
+   "x": 261.4,
+   "z": 244.0,
+   "address": "Riquelme 551 (Overture); Busbud: \"Terminal de Autobuses de La Unión, Comercio 73-91\" (same block, likely the same place)",
+   "operators": [
+    "buses rurales",
+    "micros La Unión-Río Bueno",
+    "Transantin (TranSantin pylon at the Riquelme yard, Mapillary 2024)"
+   ],
+   "notes": "Riquelme 551 yard: TranSantin pylon \"Terminal Rural de La Unión\" seen in Mapillary 2024 panos (b-terminal-rural.js). Intercity operators moved to the new terminal on Av. Augusto Grob (research/buses/terminal-nuevo.md, 14-12-2026).",
+   "source": "https://www.horariodebuses.cl/terminal-de-la-union"
+  }
+ ],
+ "services": [
+  {
+   "operator": "Turbus",
+   "terminal": "Turbus",
+   "direction": "outbound",
+   "destination": "Lago Ranco",
+   "days": "L-D",
+   "departures": [
+    "06:50"
+   ],
+   "duration_min": 80,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $18.500",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-lago-ranco",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "08:10"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration"
+  },
+  {
+   "operator": "Turbus",
+   "terminal": "Turbus",
+   "direction": "outbound",
+   "destination": "Los Lagos",
+   "days": "L-D",
+   "departures": [
+    "20:25"
+   ],
+   "duration_min": 40,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $4.300",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-los-lagos",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "21:05"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration"
+  },
+  {
+   "operator": "Pullman Bus",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Osorno",
+   "days": "L-D",
+   "departures": [
+    "07:00",
+    "08:05",
+    "08:40"
+   ],
+   "duration_min": 30,
+   "vehicle": "doble piso",
+   "seat_class": "Semi Cama, Salón Cama",
+   "fare_from_clp": "Desde $46.350",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-osorno",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "07:30",
+    "08:35",
+    "09:10"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration"
+  },
+  {
+   "operator": "Bus Norte",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Osorno",
+   "days": "L-D",
+   "departures": [
+    "05:45",
+    "06:50"
+   ],
+   "duration_min": 30,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $4.100",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-osorno",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "06:15",
+    "07:20"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration",
+   "terminal_note": "departure point inside La Unión not published per operator; assigned to the municipal terminal (Riquelme/Comercio) as best guess"
+  },
+  {
+   "operator": "Pullman Bus",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Paillaco",
+   "days": "L-D",
+   "departures": [
+    "19:40"
+   ],
+   "duration_min": 40,
+   "vehicle": "doble piso",
+   "seat_class": "Semi Cama, Salón Cama",
+   "fare_from_clp": "Desde $4.640",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-paillaco",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "20:20"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration"
+  },
+  {
+   "operator": "ETM",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Puerto Montt",
+   "days": "L-D",
+   "departures": [
+    "03:40",
+    "07:25",
+    "10:00",
+    "12:10",
+    "13:35",
+    "15:05",
+    "16:40",
+    "18:05",
+    "19:35"
+   ],
+   "duration_min": 135,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $10.200",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-puerto-montt",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "05:55",
+    "09:40",
+    "12:15",
+    "14:25",
+    "15:50",
+    "17:20",
+    "18:55",
+    "20:20",
+    "21:50"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration",
+   "terminal_note": "departure point inside La Unión not published per operator; assigned to the municipal terminal (Riquelme/Comercio) as best guess"
+  },
+  {
+   "operator": "Pullman Bus",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Puerto Montt",
+   "days": "L-D",
+   "departures": [
+    "07:00",
+    "08:05",
+    "08:40"
+   ],
+   "duration_min": 135,
+   "vehicle": "doble piso",
+   "seat_class": "Semi Cama, Salón Cama",
+   "fare_from_clp": "Desde $46.350",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-puerto-montt",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "09:15",
+    "10:20",
+    "10:55"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration"
+  },
+  {
+   "operator": "Bus Norte",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Puerto Montt",
+   "days": "L-D",
+   "departures": [
+    "05:45",
+    "06:50"
+   ],
+   "duration_min": 135,
+   "vehicle": "doble piso",
+   "seat_class": "Consultar",
+   "fare_from_clp": "Desde $7.200",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-puerto-montt",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "08:00",
+    "09:05"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration",
+   "terminal_note": "departure point inside La Unión not published per operator; assigned to the municipal terminal (Riquelme/Comercio) as best guess"
+  },
+  {
+   "operator": "ETM",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Puerto Varas",
+   "days": "L-D",
+   "departures": [
+    "03:40",
+    "07:25",
+    "10:00",
+    "12:10",
+    "13:35",
+    "15:05",
+    "16:40",
+    "18:05",
+    "19:35"
+   ],
+   "duration_min": 120,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $10.200",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-puerto-varas",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "05:40",
+    "09:25",
+    "12:00",
+    "14:10",
+    "15:35",
+    "17:05",
+    "18:40",
+    "20:05",
+    "21:35"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration",
+   "terminal_note": "departure point inside La Unión not published per operator; assigned to the municipal terminal (Riquelme/Comercio) as best guess"
+  },
+  {
+   "operator": "Pullman Bus",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Puerto Varas",
+   "days": "L-D",
+   "departures": [
+    "07:00",
+    "08:05"
+   ],
+   "duration_min": 120,
+   "vehicle": "doble piso",
+   "seat_class": "Semi Cama, Salón Cama",
+   "fare_from_clp": "Desde $46.350",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-puerto-varas",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "09:00",
+    "10:05"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration"
+  },
+  {
+   "operator": "Bus Norte",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Rancagua",
+   "days": "L-D",
+   "departures": [
+    "21:00",
+    "21:50"
+   ],
+   "duration_min": 600,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $27.600",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-rancagua",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "07:00",
+    "07:50"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration",
+   "terminal_note": "departure point inside La Unión not published per operator; assigned to the municipal terminal (Riquelme/Comercio) as best guess"
+  },
+  {
+   "operator": "Pullman Bus",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Santiago",
+   "days": "L-D",
+   "departures": [
+    "19:40",
+    "21:50"
+   ],
+   "duration_min": 640,
+   "vehicle": "doble piso",
+   "seat_class": "Semi Cama, Salón Cama",
+   "fare_from_clp": "Desde $17.000",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-santiago",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "06:20",
+    "08:30"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration"
+  },
+  {
+   "operator": "Bus Norte",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Santiago",
+   "days": "L-D",
+   "departures": [
+    "21:00",
+    "21:50"
+   ],
+   "duration_min": 640,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $27.600",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-santiago",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "07:40",
+    "08:30"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration",
+   "terminal_note": "departure point inside La Unión not published per operator; assigned to the municipal terminal (Riquelme/Comercio) as best guess"
+  },
+  {
+   "operator": "Turbus",
+   "terminal": "Turbus",
+   "direction": "outbound",
+   "destination": "Santiago",
+   "days": "L-D",
+   "departures": [
+    "20:25"
+   ],
+   "duration_min": 640,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $30.900",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-santiago",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "07:05"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration"
+  },
+  {
+   "operator": "Transantin",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "outbound",
+   "destination": "Santiago",
+   "days": "L-D",
+   "departures": [
+    "20:30"
+   ],
+   "duration_min": 640,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $32.100",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-santiago",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "07:10"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration",
+   "terminal_note": "departure point inside La Unión not published per operator; assigned to the municipal terminal (Riquelme/Comercio) as best guess"
+  },
+  {
+   "operator": "Buses Jet Sur",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Santiago",
+   "days": "L-D",
+   "departures": [
+    "21:00"
+   ],
+   "duration_min": 640,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $24.700",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-santiago",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "07:40"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration",
+   "terminal_note": "departure point inside La Unión not published per operator; assigned to the municipal terminal (Riquelme/Comercio) as best guess"
+  },
+  {
+   "operator": "ETM",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Talca",
+   "days": "L-D",
+   "departures": [
+    "23:40"
+   ],
+   "duration_min": null,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $25.500",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-talca",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "terminal_note": "departure point inside La Unión not published per operator; assigned to the municipal terminal (Riquelme/Comercio) as best guess"
+  },
+  {
+   "operator": "ETM",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Talcahuano",
+   "days": "L-D",
+   "departures": [
+    "00:27",
+    "07:30",
+    "11:30",
+    "12:45",
+    "14:20",
+    "15:05",
+    "22:55"
+   ],
+   "duration_min": 390,
+   "vehicle": "doble piso",
+   "seat_class": "Consultar",
+   "fare_from_clp": "Desde $22.440",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-talcahuano",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "06:57",
+    "14:00",
+    "18:00",
+    "19:15",
+    "20:50",
+    "21:35",
+    "05:25"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration",
+   "terminal_note": "departure point inside La Unión not published per operator; assigned to the municipal terminal (Riquelme/Comercio) as best guess"
+  },
+  {
+   "operator": "ETM",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Temuco",
+   "days": "L-D",
+   "departures": [
+    "00:25",
+    "07:30",
+    "09:05",
+    "10:00",
+    "10:55",
+    "11:30",
+    "12:45",
+    "22:55"
+   ],
+   "duration_min": 180,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $12.750",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-temuco",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "03:25",
+    "10:30",
+    "12:05",
+    "13:00",
+    "13:55",
+    "14:30",
+    "15:45",
+    "01:55"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration",
+   "terminal_note": "departure point inside La Unión not published per operator; assigned to the municipal terminal (Riquelme/Comercio) as best guess"
+  },
+  {
+   "operator": "Pullman Bus",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Temuco",
+   "days": "L-D",
+   "departures": [
+    "19:40"
+   ],
+   "duration_min": 180,
+   "vehicle": "doble piso",
+   "seat_class": "Semi Cama, Salón Cama",
+   "fare_from_clp": "Desde $11.850",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-temuco",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "22:40"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration"
+  },
+  {
+   "operator": "Buses Best Travel",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Valdivia",
+   "days": "L-D",
+   "departures": [
+    "06:30",
+    "07:20",
+    "07:40",
+    "08:40",
+    "09:50",
+    "12:20",
+    "12:50",
+    "13:40",
+    "16:20",
+    "16:40",
+    "18:00"
+   ],
+   "duration_min": 60,
+   "vehicle": "interurbano",
+   "seat_class": "Consultar",
+   "fare_from_clp": "Consultar",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-valdivia",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "arrivals": [
+    "07:30",
+    "08:20",
+    "08:40",
+    "09:40",
+    "10:50",
+    "13:20",
+    "13:50",
+    "14:40",
+    "17:20",
+    "17:40",
+    "19:00"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration",
+   "terminal_note": "departure point inside La Unión not published per operator; assigned to the municipal terminal (Riquelme/Comercio) as best guess"
+  },
+  {
+   "operator": "ETM",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "outbound",
+   "destination": "Valdivia",
+   "days": "L-D",
+   "departures": [
+    "09:50",
+    "11:21",
+    "13:55"
+   ],
+   "duration_min": 60,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $6.630",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-valdivia",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "10:50",
+    "12:21",
+    "14:55"
+   ],
+   "arrivals_note": "estimated = departure + aggregator average duration",
+   "terminal_note": "departure point inside La Unión not published per operator; assigned to the municipal terminal (Riquelme/Comercio) as best guess"
+  },
+  {
+   "operator": "ETM",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Frutillar",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "06:05",
+    "07:35",
+    "08:15",
+    "08:45",
+    "09:15",
+    "09:46",
+    "09:50",
+    "11:30",
+    "12:15",
+    "12:45",
+    "13:15",
+    "14:45",
+    "17:00",
+    "19:05",
+    "20:15",
+    "22:56"
+   ],
+   "duration_min": 100,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama, Premium",
+   "fare_from_clp": "Desde $10.200",
+   "source": "https://www.horariodebuses.cl/frutillar/frutillar-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "07:45",
+    "09:15",
+    "09:55",
+    "10:25",
+    "10:55",
+    "11:26",
+    "11:30",
+    "13:10",
+    "13:55",
+    "14:25",
+    "14:55",
+    "16:25",
+    "18:40",
+    "20:45",
+    "21:55",
+    "00:36"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration",
+   "note": "ETM lists 16-17 northbound departures to La Unión but only 9 southbound from La Unión; the stop may be on Ruta 5 rather than in town. Unverified."
+  },
+  {
+   "operator": "Pullman Bus",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Frutillar",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "20:00"
+   ],
+   "duration_min": 100,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $46.350",
+   "source": "https://www.horariodebuses.cl/frutillar/frutillar-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "21:40"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "Turbus",
+   "terminal": "Turbus",
+   "direction": "inbound",
+   "origin": "Los Lagos",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "05:50"
+   ],
+   "duration_min": 50,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $4.300",
+   "source": "https://www.horariodebuses.cl/los-lagos/los-lagos-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "06:40"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "Pullman Bus",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Osorno",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "18:40",
+    "21:00"
+   ],
+   "duration_min": 45,
+   "vehicle": "doble piso",
+   "seat_class": "Semi Cama, Salón Cama",
+   "fare_from_clp": "Desde $5.150",
+   "source": "https://www.horariodebuses.cl/osorno/osorno-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "19:25",
+    "21:45"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "Bus Norte",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Osorno",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "20:15",
+    "21:00"
+   ],
+   "duration_min": 45,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $4.100",
+   "source": "https://www.horariodebuses.cl/osorno/osorno-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "21:00",
+    "21:45"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "ETM",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Puerto Montt",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "07:00",
+    "07:30",
+    "08:00",
+    "08:30",
+    "09:01",
+    "09:15",
+    "10:45",
+    "11:30",
+    "12:00",
+    "12:30",
+    "13:00",
+    "14:00",
+    "16:15",
+    "18:30",
+    "19:30",
+    "20:31",
+    "22:16"
+   ],
+   "duration_min": 155,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama, Premium",
+   "fare_from_clp": "Desde $10.200",
+   "source": "https://www.horariodebuses.cl/puerto-montt/puerto-montt-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "09:35",
+    "10:05",
+    "10:35",
+    "11:05",
+    "11:36",
+    "11:50",
+    "13:20",
+    "14:05",
+    "14:35",
+    "15:05",
+    "15:35",
+    "16:35",
+    "18:50",
+    "21:05",
+    "22:05",
+    "23:06",
+    "00:51"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration",
+   "note": "ETM lists 16-17 northbound departures to La Unión but only 9 southbound from La Unión; the stop may be on Ruta 5 rather than in town. Unverified."
+  },
+  {
+   "operator": "Pullman Bus",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Puerto Montt",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "17:00",
+    "19:00"
+   ],
+   "duration_min": 155,
+   "vehicle": "doble piso",
+   "seat_class": "Semi Cama, Salón Cama",
+   "fare_from_clp": "Desde $6.180",
+   "source": "https://www.horariodebuses.cl/puerto-montt/puerto-montt-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "19:35",
+    "21:35"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "Bus Norte",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Puerto Montt",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "18:30",
+    "19:30"
+   ],
+   "duration_min": 155,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $7.200",
+   "source": "https://www.horariodebuses.cl/puerto-montt/puerto-montt-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "21:05",
+    "22:05"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "ETM",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Purranque",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "06:25",
+    "07:55",
+    "08:35",
+    "09:05",
+    "09:35",
+    "10:06",
+    "10:10",
+    "11:50",
+    "12:35",
+    "13:05",
+    "13:35",
+    "15:05",
+    "17:20",
+    "19:25",
+    "20:35",
+    "23:16"
+   ],
+   "duration_min": 60,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama, Premium",
+   "fare_from_clp": "Desde $10.200",
+   "source": "https://www.horariodebuses.cl/purranque/purranque-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "07:25",
+    "08:55",
+    "09:35",
+    "10:05",
+    "10:35",
+    "11:06",
+    "11:10",
+    "12:50",
+    "13:35",
+    "14:05",
+    "14:35",
+    "16:05",
+    "18:20",
+    "20:25",
+    "21:35",
+    "00:16"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration",
+   "note": "ETM lists 16-17 northbound departures to La Unión but only 9 southbound from La Unión; the stop may be on Ruta 5 rather than in town. Unverified."
+  },
+  {
+   "operator": "Bus Norte",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Rancagua",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "20:45",
+    "22:15"
+   ],
+   "duration_min": 630,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $30.600",
+   "source": "https://www.horariodebuses.cl/rancagua/rancagua-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "07:15",
+    "08:45"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "Bus Norte",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Santiago",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "19:30",
+    "21:00"
+   ],
+   "duration_min": 645,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $35.700",
+   "source": "https://www.horariodebuses.cl/santiago/santiago-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "06:15",
+    "07:45"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "Turbus",
+   "terminal": "Turbus",
+   "direction": "inbound",
+   "origin": "Santiago",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "20:00",
+    "20:50"
+   ],
+   "duration_min": 645,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $27.900",
+   "source": "https://www.horariodebuses.cl/santiago/santiago-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "06:45",
+    "07:35"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "Buses Jet Sur",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Santiago",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "20:15"
+   ],
+   "duration_min": 645,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $23.200",
+   "source": "https://www.horariodebuses.cl/santiago/santiago-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "07:00"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "Transantin",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "inbound",
+   "origin": "Santiago",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "20:55"
+   ],
+   "duration_min": 645,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $23.600",
+   "source": "https://www.horariodebuses.cl/santiago/santiago-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "07:40"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "Pullman Bus",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Santiago",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "22:00"
+   ],
+   "duration_min": 645,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $25.750",
+   "source": "https://www.horariodebuses.cl/santiago/santiago-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "08:45"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "Buses Fierro",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Santiago",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "22:15"
+   ],
+   "duration_min": 645,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $33.000",
+   "source": "https://www.horariodebuses.cl/santiago/santiago-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "09:00"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "Pullman Bus",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Temuco",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "05:55"
+   ],
+   "duration_min": 160,
+   "vehicle": "doble piso",
+   "seat_class": "Salón Cama",
+   "fare_from_clp": "Desde $16.480",
+   "source": "https://www.horariodebuses.cl/temuco/temuco-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "medium",
+   "arrivals": [
+    "08:35"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "Buses Best Travel",
+   "terminal": "Terminal de Buses La Unión",
+   "direction": "inbound",
+   "origin": "Valdivia",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "08:15",
+    "10:00",
+    "10:50",
+    "11:50",
+    "12:10",
+    "13:05",
+    "14:25",
+    "14:50",
+    "15:50",
+    "18:20",
+    "18:45",
+    "20:05"
+   ],
+   "duration_min": 90,
+   "vehicle": "interurbano",
+   "seat_class": "Consultar",
+   "fare_from_clp": "Consultar",
+   "source": "https://www.horariodebuses.cl/valdivia/valdivia-a-la-union",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "arrivals": [
+    "09:45",
+    "11:30",
+    "12:20",
+    "13:20",
+    "13:40",
+    "14:35",
+    "15:55",
+    "16:20",
+    "17:20",
+    "19:50",
+    "20:15",
+    "21:35"
+   ],
+   "arrivals_note": "estimated arrival in La Unión = origin departure + aggregator average duration"
+  },
+  {
+   "operator": "Turbus",
+   "terminal": "Turbus",
+   "direction": "inbound",
+   "origin": "Lago Ranco",
+   "destination": "La Unión",
+   "days": "L-D",
+   "departures": [
+    "19:00"
+   ],
+   "duration_min": 80,
+   "arrivals": [
+    "20:20"
+   ],
+   "vehicle": "doble piso",
+   "source": "https://kupos.cl/en/bus/tickets/lago-ranco/la-union",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "Seen in search snippet only (page not fetched). Fits with the 20:25 Turbus departure La Unión->Los Lagos->Santiago, so probably the same bus (inference)."
+  },
+  {
+   "operator": "Turbus",
+   "terminal": "Turbus",
+   "direction": "outbound",
+   "destination": "Río Bueno",
+   "days": "L-D",
+   "departures": [
+    "08:10"
+   ],
+   "duration_min": 20,
+   "vehicle": "doble piso",
+   "source": "http://microsybusesdechile.blogspot.com/2015/05/rio-bueno-region-de-los-rios.html",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "2015 post updated Apr-2019; reverse Río Bueno->La Unión 20:50. Probably outdated; current data has Turbus to Lago Ranco 06:50 instead."
+  },
+  {
+   "operator": "Micros locales La Unión-Río Bueno (operadores registrados 2019: Miguel Enrique Delgado Manzano; Sergio Hernán Barrientos Muñoz; Transportes Francisco Reyes)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "outbound",
+   "destination": "Río Bueno",
+   "days": "L-D",
+   "departures": [],
+   "frequency_note": "No published timetable found. Short 25 km link (~20 min). Typical for this kind of inter-commune micro: every 15-30 min on weekdays roughly 07:00-20:00, less on Sundays. This frequency is a GUESS, not sourced.",
+   "duration_min": 20,
+   "vehicle": "rural",
+   "source": "http://microsybusesdechile.blogspot.com/2015/05/rio-bueno-region-de-los-rios.html",
+   "accessed": "2026-12-14",
+   "confidence": "low"
+  },
+  {
+   "operator": "Servicio subsidiado MTT/DTPR CTA0458 (operador no publicado)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Llancacura",
+   "route": "Llancacura - La Unión",
+   "days": "L-S",
+   "departures": [
+    "13:00",
+    "14:00"
+   ],
+   "frequency_note": "Exact times not published. Officially subsidized 2026 rural service. Rural pattern in Los Ríos: one trip into town in the morning (leaving the locality ~07:00-09:00) and a return from La Unión around 13:00-14:00 (sometimes also late afternoon). Times shown are a typical pattern, not a timetable.",
+   "vehicle": "rural",
+   "source": "https://dtpr.gob.cl/wp-content/uploads/2026/03/Ficha-Los-Rios-2026-v2.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low"
+  },
+  {
+   "operator": "Servicio subsidiado MTT/DTPR CTA0546 (operador no publicado)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Tronlico",
+   "route": "Tronlico - Cruce Ruta 5",
+   "days": "L-S",
+   "departures": [
+    "13:00",
+    "14:00"
+   ],
+   "frequency_note": "Exact times not published. Officially subsidized 2026 rural service. Rural pattern in Los Ríos: one trip into town in the morning (leaving the locality ~07:00-09:00) and a return from La Unión around 13:00-14:00 (sometimes also late afternoon). Times shown are a typical pattern, not a timetable.",
+   "vehicle": "rural",
+   "source": "https://dtpr.gob.cl/wp-content/uploads/2026/03/Ficha-Los-Rios-2026-v2.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low"
+  },
+  {
+   "operator": "Servicio subsidiado MTT/DTPR CTA0576 (operador no publicado)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Los Pantanos",
+   "route": "Los Pantanos - La Unión",
+   "days": "L-S",
+   "departures": [
+    "13:00",
+    "14:00"
+   ],
+   "frequency_note": "Exact times not published. Officially subsidized 2026 rural service. Rural pattern in Los Ríos: one trip into town in the morning (leaving the locality ~07:00-09:00) and a return from La Unión around 13:00-14:00 (sometimes also late afternoon). Times shown are a typical pattern, not a timetable.",
+   "vehicle": "rural",
+   "source": "https://dtpr.gob.cl/wp-content/uploads/2026/03/Ficha-Los-Rios-2026-v2.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low"
+  },
+  {
+   "operator": "Servicio subsidiado MTT/DTPR CTA0576 (operador no publicado)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Loncotrehua",
+   "route": "Loncotrehua - La Unión",
+   "days": "L-S",
+   "departures": [
+    "13:00",
+    "14:00"
+   ],
+   "frequency_note": "Exact times not published. Officially subsidized 2026 rural service. Rural pattern in Los Ríos: one trip into town in the morning (leaving the locality ~07:00-09:00) and a return from La Unión around 13:00-14:00 (sometimes also late afternoon). Times shown are a typical pattern, not a timetable.",
+   "vehicle": "rural",
+   "source": "https://dtpr.gob.cl/wp-content/uploads/2026/03/Ficha-Los-Rios-2026-v2.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low"
+  },
+  {
+   "operator": "Servicio subsidiado MTT/DTPR CTA0668 (operador no publicado)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Cumulelfu",
+   "route": "Cumulelfu - La Unión",
+   "days": "L-S",
+   "departures": [
+    "13:00",
+    "14:00"
+   ],
+   "frequency_note": "Exact times not published. Officially subsidized 2026 rural service. Rural pattern in Los Ríos: one trip into town in the morning (leaving the locality ~07:00-09:00) and a return from La Unión around 13:00-14:00 (sometimes also late afternoon). Times shown are a typical pattern, not a timetable.",
+   "vehicle": "rural",
+   "source": "https://dtpr.gob.cl/wp-content/uploads/2026/03/Ficha-Los-Rios-2026-v2.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low"
+  },
+  {
+   "operator": "Servicio subsidiado MTT/DTPR CTR0206 (operador no publicado)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Putraro",
+   "route": "Putraro - La Unión",
+   "days": "L-S",
+   "departures": [
+    "13:00",
+    "14:00"
+   ],
+   "frequency_note": "Exact times not published. Officially subsidized 2026 rural service. Rural pattern in Los Ríos: one trip into town in the morning (leaving the locality ~07:00-09:00) and a return from La Unión around 13:00-14:00 (sometimes also late afternoon). Times shown are a typical pattern, not a timetable.",
+   "vehicle": "rural",
+   "source": "https://dtpr.gob.cl/wp-content/uploads/2026/03/Ficha-Los-Rios-2026-v2.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low"
+  },
+  {
+   "operator": "Servicio subsidiado MTT/DTPR CAF0022 (operador no publicado)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Llancacura",
+   "route": "Llancacura - San Pablo (La Unión, servicio fluvial/lacustre \"zonas aisladas\")",
+   "days": "L-S",
+   "departures": [
+    "13:00",
+    "14:00"
+   ],
+   "frequency_note": "Exact times not published. Officially subsidized 2026 rural service. Rural pattern in Los Ríos: one trip into town in the morning (leaving the locality ~07:00-09:00) and a return from La Unión around 13:00-14:00 (sometimes also late afternoon). Times shown are a typical pattern, not a timetable.",
+   "vehicle": "rural",
+   "source": "https://dtpr.gob.cl/wp-content/uploads/2026/03/Ficha-Los-Rios-2026-v2.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low"
+  },
+  {
+   "operator": "Servicio rural día de elecciones N°1 (Ley 20.378)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Puente Caman",
+   "route": "Puente Caman - Las Mellisas - Cruce Macaya - La Unión",
+   "days": "D",
+   "departures": [
+    "14:00"
+   ],
+   "inbound_from_locality": [
+    "09:00"
+   ],
+   "vehicle": "rural",
+   "source": "https://www.noticiaslosrios.cl/wp-content/uploads/2016/10/recorridos.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "ELECTION-DAY special service (municipal elections 23-oct-2016), NOT a regular line. Useful for real locality names and the typical \"in at 9, back at 14\" rural pattern."
+  },
+  {
+   "operator": "Servicio rural día de elecciones N°2 (Ley 20.378)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Pilpilcahuin",
+   "route": "Pilpilcahuin - La Unión",
+   "days": "D",
+   "departures": [
+    "14:00"
+   ],
+   "inbound_from_locality": [
+    "09:00"
+   ],
+   "vehicle": "rural",
+   "source": "https://www.noticiaslosrios.cl/wp-content/uploads/2016/10/recorridos.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "ELECTION-DAY special service (municipal elections 23-oct-2016), NOT a regular line. Useful for real locality names and the typical \"in at 9, back at 14\" rural pattern."
+  },
+  {
+   "operator": "Servicio rural día de elecciones N°3 (Ley 20.378)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Llaquito",
+   "route": "Llaquito - Huillinco - Trumao - La Unión",
+   "days": "D",
+   "departures": [
+    "14:00"
+   ],
+   "inbound_from_locality": [
+    "09:00"
+   ],
+   "vehicle": "rural",
+   "source": "https://www.noticiaslosrios.cl/wp-content/uploads/2016/10/recorridos.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "ELECTION-DAY special service (municipal elections 23-oct-2016), NOT a regular line. Useful for real locality names and the typical \"in at 9, back at 14\" rural pattern."
+  },
+  {
+   "operator": "Servicio rural día de elecciones N°4 (Ley 20.378)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Los Conales",
+   "route": "Los Conales - Rapaco - La Unión",
+   "days": "D",
+   "departures": [
+    "14:00"
+   ],
+   "inbound_from_locality": [
+    "09:00"
+   ],
+   "vehicle": "rural",
+   "source": "https://www.noticiaslosrios.cl/wp-content/uploads/2016/10/recorridos.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "ELECTION-DAY special service (municipal elections 23-oct-2016), NOT a regular line. Useful for real locality names and the typical \"in at 9, back at 14\" rural pattern."
+  },
+  {
+   "operator": "Servicio rural día de elecciones N°5 (Ley 20.378)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Cuinco Alto",
+   "route": "Cuinco Alto - Los Chilcos - Traiguén - La Unión",
+   "days": "D",
+   "departures": [
+    "14:00"
+   ],
+   "inbound_from_locality": [
+    "09:00"
+   ],
+   "vehicle": "rural",
+   "source": "https://www.noticiaslosrios.cl/wp-content/uploads/2016/10/recorridos.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "ELECTION-DAY special service (municipal elections 23-oct-2016), NOT a regular line. Useful for real locality names and the typical \"in at 9, back at 14\" rural pattern."
+  },
+  {
+   "operator": "Servicio rural día de elecciones N°6 (Ley 20.378)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Ñanculén Bajo",
+   "route": "Ñanculén Bajo - Cudico - La Unión",
+   "days": "D",
+   "departures": [
+    "14:00"
+   ],
+   "inbound_from_locality": [
+    "09:00"
+   ],
+   "vehicle": "rural",
+   "source": "https://www.noticiaslosrios.cl/wp-content/uploads/2016/10/recorridos.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "ELECTION-DAY special service (municipal elections 23-oct-2016), NOT a regular line. Useful for real locality names and the typical \"in at 9, back at 14\" rural pattern."
+  },
+  {
+   "operator": "Servicio rural día de elecciones N°7 (Ley 20.378)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Santa Elisa",
+   "route": "Santa Elisa - La Unión",
+   "days": "D",
+   "departures": [
+    "14:00"
+   ],
+   "inbound_from_locality": [
+    "09:00"
+   ],
+   "vehicle": "rural",
+   "source": "https://www.noticiaslosrios.cl/wp-content/uploads/2016/10/recorridos.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "ELECTION-DAY special service (municipal elections 23-oct-2016), NOT a regular line. Useful for real locality names and the typical \"in at 9, back at 14\" rural pattern."
+  },
+  {
+   "operator": "Servicio rural día de elecciones N°8 (Ley 20.378)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Cumulefu",
+   "route": "Cumulefu - Sta. Elisa - Catamutún - La Unión",
+   "days": "D",
+   "departures": [
+    "14:00"
+   ],
+   "inbound_from_locality": [
+    "09:00"
+   ],
+   "vehicle": "rural",
+   "source": "https://www.noticiaslosrios.cl/wp-content/uploads/2016/10/recorridos.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "ELECTION-DAY special service (municipal elections 23-oct-2016), NOT a regular line. Useful for real locality names and the typical \"in at 9, back at 14\" rural pattern."
+  },
+  {
+   "operator": "Servicio rural día de elecciones N°9 (Ley 20.378)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Folleco",
+   "route": "Folleco - Rapaco - La Unión",
+   "days": "D",
+   "departures": [
+    "14:00"
+   ],
+   "inbound_from_locality": [
+    "09:00"
+   ],
+   "vehicle": "rural",
+   "source": "https://www.noticiaslosrios.cl/wp-content/uploads/2016/10/recorridos.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "ELECTION-DAY special service (municipal elections 23-oct-2016), NOT a regular line. Useful for real locality names and the typical \"in at 9, back at 14\" rural pattern."
+  },
+  {
+   "operator": "Servicio rural día de elecciones N°10 (Ley 20.378)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Mashue",
+   "route": "Mashue - La Unión",
+   "days": "D",
+   "departures": [
+    "14:00"
+   ],
+   "inbound_from_locality": [
+    "09:00"
+   ],
+   "vehicle": "rural",
+   "source": "https://www.noticiaslosrios.cl/wp-content/uploads/2016/10/recorridos.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "ELECTION-DAY special service (municipal elections 23-oct-2016), NOT a regular line. Useful for real locality names and the typical \"in at 9, back at 14\" rural pattern."
+  },
+  {
+   "operator": "Servicio rural día de elecciones N°11 (Ley 20.378)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Los Esteros",
+   "route": "Los Esteros - La Unión",
+   "days": "D",
+   "departures": [
+    "14:00"
+   ],
+   "inbound_from_locality": [
+    "09:00"
+   ],
+   "vehicle": "rural",
+   "source": "https://www.noticiaslosrios.cl/wp-content/uploads/2016/10/recorridos.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "ELECTION-DAY special service (municipal elections 23-oct-2016), NOT a regular line. Useful for real locality names and the typical \"in at 9, back at 14\" rural pattern."
+  },
+  {
+   "operator": "Servicio rural día de elecciones N°12 (Ley 20.378)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "Retén Las Trancas",
+   "route": "Retén Las Trancas - La Unión",
+   "days": "D",
+   "departures": [
+    "14:00"
+   ],
+   "inbound_from_locality": [
+    "09:00"
+   ],
+   "vehicle": "rural",
+   "source": "https://www.noticiaslosrios.cl/wp-content/uploads/2016/10/recorridos.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "ELECTION-DAY special service (municipal elections 23-oct-2016), NOT a regular line. Useful for real locality names and the typical \"in at 9, back at 14\" rural pattern."
+  },
+  {
+   "operator": "Servicio rural día de elecciones N°13 (Ley 20.378)",
+   "terminal": "Terminal Rural, La Union",
+   "direction": "rural",
+   "destination": "San Pedro",
+   "route": "San Pedro - Los Chilcos - Los Leones - La Unión",
+   "days": "D",
+   "departures": [
+    "14:00"
+   ],
+   "inbound_from_locality": [
+    "09:00"
+   ],
+   "vehicle": "rural",
+   "source": "https://www.noticiaslosrios.cl/wp-content/uploads/2016/10/recorridos.pdf",
+   "accessed": "2026-12-14",
+   "confidence": "low",
+   "note": "ELECTION-DAY special service (municipal elections 23-oct-2016), NOT a regular line. Useful for real locality names and the typical \"in at 9, back at 14\" rural pattern."
+  }
+ ],
+ "liveries": [
+  {
+   "operator": "Turbus",
+   "colors": [
+    "#FFFFFF",
+    "#00843D",
+    "#E30613"
+   ],
+   "description": "Mostly white double-deckers with green Tur Bus branding (green is the corporate color) and a red accent. Hex values are approximate. No written source was found; this comes from general knowledge, so check against photos.",
+   "source": "unverified (general knowledge)",
+   "confidence": "low"
+  },
+  {
+   "operator": "Pullman Bus",
+   "colors": [
+    "#FFFFFF",
+    "#F28C00"
+   ],
+   "description": "Orange is Pullman Bus's institutional color. Bodies are mostly white with orange livery and branding. The white base is unverified; hex values are approximate.",
+   "source": "https://eldesconcierto.cl/2017/07/22/la-ingeniosa-imagen-con-que-pullman-bus-se-burla-del-bus-transfobico-y-apoya-la-diversidad-sexual/amp",
+   "confidence": "medium (orange) / low (rest)"
+  },
+  {
+   "operator": "ETM",
+   "colors": [],
+   "description": "Fleet is Marcopolo Paradiso G8 1800 DD double-deckers (20 bought 2022, 36 more in 2026), with electronic destination signs. Livery colors not found.",
+   "source": "https://diariodotransporte.com.br/2026/06/18/etm-do-chile-renova-frota-com-36-onibus-paradiso-g8-1800-dd/",
+   "confidence": "high (bus type) / none (colors)"
+  },
+  {
+   "operator": "Bus Norte / Transantin / Jet Sur / Fierro",
+   "colors": [],
+   "description": "Overnight Salón Cama services to Santiago and Rancagua, typically double-deckers. Colors not researched or found.",
+   "source": "https://www.horariodebuses.cl/la-union/la-union-a-santiago",
+   "confidence": "low"
+  },
+  {
+   "operator": "Buses Best Travel",
+   "colors": [],
+   "description": "Local La Unión-Valdivia shuttle (11 departures/day). Vehicle type and colors unknown; seat class \"Consultar\" suggests a minibus or a single-deck bus rather than a sleeper (inference).",
+   "source": "https://www.horariodebuses.cl/buses-best-travel",
+   "confidence": "low"
+  },
+  {
+   "operator": "Buses rurales (Terminal Rural)",
+   "colors": [],
+   "description": "No source. In Los Ríos rural lines usually run minibuses (Sprinter-type) or older single-deck buses in mixed private liveries. The region has replaced 864 buses under \"Renueva tu Micro\" (DTPR 2026), and 439 non-regulated buses carry the student-fare subsidy.",
+   "source": "https://dtpr.gob.cl/wp-content/uploads/2026/03/Ficha-Los-Rios-2026-v2.pdf",
+   "confidence": "low"
+  }
+ ]
+}

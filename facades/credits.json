@@ -1,0 +1,2208 @@
+{
+ "source": "Mapillary",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "attribution": "Imágenes: Mapillary (CC BY-SA 4.0)",
+ "creators": [
+  "Kaart_Local"
+ ],
+ "note": "Facade textures are derived works (rectified/cropped) of the listed Mapillary images; they are shared under CC BY-SA 4.0.",
+ "images": [
+  {
+   "id": "1025944149218692",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670953000,
+   "url": "https://www.mapillary.com/app/?pKey=1025944149218692"
+  },
+  {
+   "id": "1027181262479294",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670937000,
+   "url": "https://www.mapillary.com/app/?pKey=1027181262479294"
+  },
+  {
+   "id": "1031561772093015",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670725000,
+   "url": "https://www.mapillary.com/app/?pKey=1031561772093015"
+  },
+  {
+   "id": "1034766431306553",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670685000,
+   "url": "https://www.mapillary.com/app/?pKey=1034766431306553"
+  },
+  {
+   "id": "1037061528128006",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670941000,
+   "url": "https://www.mapillary.com/app/?pKey=1037061528128006"
+  },
+  {
+   "id": "1038796144385249",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670691000,
+   "url": "https://www.mapillary.com/app/?pKey=1038796144385249"
+  },
+  {
+   "id": "1038951008015812",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670333000,
+   "url": "https://www.mapillary.com/app/?pKey=1038951008015812"
+  },
+  {
+   "id": "1039116000833850",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671003000,
+   "url": "https://www.mapillary.com/app/?pKey=1039116000833850"
+  },
+  {
+   "id": "1040001364270205",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670327000,
+   "url": "https://www.mapillary.com/app/?pKey=1040001364270205"
+  },
+  {
+   "id": "1041087101003942",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670391000,
+   "url": "https://www.mapillary.com/app/?pKey=1041087101003942"
+  },
+  {
+   "id": "1041102767280757",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670449000,
+   "url": "https://www.mapillary.com/app/?pKey=1041102767280757"
+  },
+  {
+   "id": "1041674300923828",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670121000,
+   "url": "https://www.mapillary.com/app/?pKey=1041674300923828"
+  },
+  {
+   "id": "1041774220819066",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670947000,
+   "url": "https://www.mapillary.com/app/?pKey=1041774220819066"
+  },
+  {
+   "id": "1042148764309625",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670995000,
+   "url": "https://www.mapillary.com/app/?pKey=1042148764309625"
+  },
+  {
+   "id": "1043012103896233",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670769000,
+   "url": "https://www.mapillary.com/app/?pKey=1043012103896233"
+  },
+  {
+   "id": "1043441133604762",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670359000,
+   "url": "https://www.mapillary.com/app/?pKey=1043441133604762"
+  },
+  {
+   "id": "1043496130257593",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670379000,
+   "url": "https://www.mapillary.com/app/?pKey=1043496130257593"
+  },
+  {
+   "id": "1043855777214039",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671037000,
+   "url": "https://www.mapillary.com/app/?pKey=1043855777214039"
+  },
+  {
+   "id": "1043867573785059",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670907000,
+   "url": "https://www.mapillary.com/app/?pKey=1043867573785059"
+  },
+  {
+   "id": "1045302913964102",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670663000,
+   "url": "https://www.mapillary.com/app/?pKey=1045302913964102"
+  },
+  {
+   "id": "1045719207354732",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670473000,
+   "url": "https://www.mapillary.com/app/?pKey=1045719207354732"
+  },
+  {
+   "id": "1046363623829820",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671015000,
+   "url": "https://www.mapillary.com/app/?pKey=1046363623829820"
+  },
+  {
+   "id": "1048082103767197",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670701000,
+   "url": "https://www.mapillary.com/app/?pKey=1048082103767197"
+  },
+  {
+   "id": "1049269683306679",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670981000,
+   "url": "https://www.mapillary.com/app/?pKey=1049269683306679"
+  },
+  {
+   "id": "1051407096650443",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670093000,
+   "url": "https://www.mapillary.com/app/?pKey=1051407096650443"
+  },
+  {
+   "id": "1053193649796815",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670977000,
+   "url": "https://www.mapillary.com/app/?pKey=1053193649796815"
+  },
+  {
+   "id": "1054245809758648",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670067000,
+   "url": "https://www.mapillary.com/app/?pKey=1054245809758648"
+  },
+  {
+   "id": "1060948401628544",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670605000,
+   "url": "https://www.mapillary.com/app/?pKey=1060948401628544"
+  },
+  {
+   "id": "1063717755417818",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670783000,
+   "url": "https://www.mapillary.com/app/?pKey=1063717755417818"
+  },
+  {
+   "id": "1063896778417052",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670387000,
+   "url": "https://www.mapillary.com/app/?pKey=1063896778417052"
+  },
+  {
+   "id": "1065288151814879",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670745000,
+   "url": "https://www.mapillary.com/app/?pKey=1065288151814879"
+  },
+  {
+   "id": "1066490428813986",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670455000,
+   "url": "https://www.mapillary.com/app/?pKey=1066490428813986"
+  },
+  {
+   "id": "1067644418048423",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670055000,
+   "url": "https://www.mapillary.com/app/?pKey=1067644418048423"
+  },
+  {
+   "id": "1068695361922875",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670989000,
+   "url": "https://www.mapillary.com/app/?pKey=1068695361922875"
+  },
+  {
+   "id": "1074850780942364",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670775000,
+   "url": "https://www.mapillary.com/app/?pKey=1074850780942364"
+  },
+  {
+   "id": "1077101307167642",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670543000,
+   "url": "https://www.mapillary.com/app/?pKey=1077101307167642"
+  },
+  {
+   "id": "1077356130490772",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670897000,
+   "url": "https://www.mapillary.com/app/?pKey=1077356130490772"
+  },
+  {
+   "id": "1078507084284473",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670633000,
+   "url": "https://www.mapillary.com/app/?pKey=1078507084284473"
+  },
+  {
+   "id": "1078544957032059",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670905000,
+   "url": "https://www.mapillary.com/app/?pKey=1078544957032059"
+  },
+  {
+   "id": "1080043666979811",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670541000,
+   "url": "https://www.mapillary.com/app/?pKey=1080043666979811"
+  },
+  {
+   "id": "1080708590508141",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670053000,
+   "url": "https://www.mapillary.com/app/?pKey=1080708590508141"
+  },
+  {
+   "id": "1081229430675244",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670785000,
+   "url": "https://www.mapillary.com/app/?pKey=1081229430675244"
+  },
+  {
+   "id": "1086651663090227",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670777000,
+   "url": "https://www.mapillary.com/app/?pKey=1086651663090227"
+  },
+  {
+   "id": "1089436752899402",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670641000,
+   "url": "https://www.mapillary.com/app/?pKey=1089436752899402"
+  },
+  {
+   "id": "1097119325748739",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670367000,
+   "url": "https://www.mapillary.com/app/?pKey=1097119325748739"
+  },
+  {
+   "id": "1100216441525052",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670631000,
+   "url": "https://www.mapillary.com/app/?pKey=1100216441525052"
+  },
+  {
+   "id": "1108574700687337",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670403000,
+   "url": "https://www.mapillary.com/app/?pKey=1108574700687337"
+  },
+  {
+   "id": "1111413790539925",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670377000,
+   "url": "https://www.mapillary.com/app/?pKey=1111413790539925"
+  },
+  {
+   "id": "1116993096711668",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670451000,
+   "url": "https://www.mapillary.com/app/?pKey=1116993096711668"
+  },
+  {
+   "id": "1163442274723197",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670787000,
+   "url": "https://www.mapillary.com/app/?pKey=1163442274723197"
+  },
+  {
+   "id": "1170288690736570",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670531000,
+   "url": "https://www.mapillary.com/app/?pKey=1170288690736570"
+  },
+  {
+   "id": "1176400410291080",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670707000,
+   "url": "https://www.mapillary.com/app/?pKey=1176400410291080"
+  },
+  {
+   "id": "1177399180014296",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671035000,
+   "url": "https://www.mapillary.com/app/?pKey=1177399180014296"
+  },
+  {
+   "id": "1183372792718752",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670253000,
+   "url": "https://www.mapillary.com/app/?pKey=1183372792718752"
+  },
+  {
+   "id": "1187677145798892",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670321000,
+   "url": "https://www.mapillary.com/app/?pKey=1187677145798892"
+  },
+  {
+   "id": "1189135048863054",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670185000,
+   "url": "https://www.mapillary.com/app/?pKey=1189135048863054"
+  },
+  {
+   "id": "1189847772301813",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670679000,
+   "url": "https://www.mapillary.com/app/?pKey=1189847772301813"
+  },
+  {
+   "id": "1194476341842669",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670169000,
+   "url": "https://www.mapillary.com/app/?pKey=1194476341842669"
+  },
+  {
+   "id": "1195338738371200",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670087000,
+   "url": "https://www.mapillary.com/app/?pKey=1195338738371200"
+  },
+  {
+   "id": "1196615048312175",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670279000,
+   "url": "https://www.mapillary.com/app/?pKey=1196615048312175"
+  },
+  {
+   "id": "1199644327962761",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670469000,
+   "url": "https://www.mapillary.com/app/?pKey=1199644327962761"
+  },
+  {
+   "id": "1206055793784990",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670435000,
+   "url": "https://www.mapillary.com/app/?pKey=1206055793784990"
+  },
+  {
+   "id": "1208426160384644",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670183000,
+   "url": "https://www.mapillary.com/app/?pKey=1208426160384644"
+  },
+  {
+   "id": "1210656456939558",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670791000,
+   "url": "https://www.mapillary.com/app/?pKey=1210656456939558"
+  },
+  {
+   "id": "1211937990047802",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670107000,
+   "url": "https://www.mapillary.com/app/?pKey=1211937990047802"
+  },
+  {
+   "id": "1212744629869439",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670315000,
+   "url": "https://www.mapillary.com/app/?pKey=1212744629869439"
+  },
+  {
+   "id": "1215788112864710",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670741000,
+   "url": "https://www.mapillary.com/app/?pKey=1215788112864710"
+  },
+  {
+   "id": "1220249992634349",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670767000,
+   "url": "https://www.mapillary.com/app/?pKey=1220249992634349"
+  },
+  {
+   "id": "1221408815717453",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670125000,
+   "url": "https://www.mapillary.com/app/?pKey=1221408815717453"
+  },
+  {
+   "id": "1224887908834535",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670759000,
+   "url": "https://www.mapillary.com/app/?pKey=1224887908834535"
+  },
+  {
+   "id": "1225722121893038",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671043000,
+   "url": "https://www.mapillary.com/app/?pKey=1225722121893038"
+  },
+  {
+   "id": "1227106578442802",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670573000,
+   "url": "https://www.mapillary.com/app/?pKey=1227106578442802"
+  },
+  {
+   "id": "1227766578412934",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670695000,
+   "url": "https://www.mapillary.com/app/?pKey=1227766578412934"
+  },
+  {
+   "id": "1229997291578745",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670753000,
+   "url": "https://www.mapillary.com/app/?pKey=1229997291578745"
+  },
+  {
+   "id": "1231532791206234",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670493000,
+   "url": "https://www.mapillary.com/app/?pKey=1231532791206234"
+  },
+  {
+   "id": "1232405354738909",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670675000,
+   "url": "https://www.mapillary.com/app/?pKey=1232405354738909"
+  },
+  {
+   "id": "1236839680842601",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670723000,
+   "url": "https://www.mapillary.com/app/?pKey=1236839680842601"
+  },
+  {
+   "id": "1238577057184544",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670329000,
+   "url": "https://www.mapillary.com/app/?pKey=1238577057184544"
+  },
+  {
+   "id": "1241783987266487",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670395000,
+   "url": "https://www.mapillary.com/app/?pKey=1241783987266487"
+  },
+  {
+   "id": "1241886166840394",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670305000,
+   "url": "https://www.mapillary.com/app/?pKey=1241886166840394"
+  },
+  {
+   "id": "1242085046881705",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670077000,
+   "url": "https://www.mapillary.com/app/?pKey=1242085046881705"
+  },
+  {
+   "id": "1243272860250883",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670491000,
+   "url": "https://www.mapillary.com/app/?pKey=1243272860250883"
+  },
+  {
+   "id": "1244029453701486",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670331000,
+   "url": "https://www.mapillary.com/app/?pKey=1244029453701486"
+  },
+  {
+   "id": "1247447459717126",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670609000,
+   "url": "https://www.mapillary.com/app/?pKey=1247447459717126"
+  },
+  {
+   "id": "1250535732646106",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670639000,
+   "url": "https://www.mapillary.com/app/?pKey=1250535732646106"
+  },
+  {
+   "id": "1250590149431606",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670421000,
+   "url": "https://www.mapillary.com/app/?pKey=1250590149431606"
+  },
+  {
+   "id": "1253723392174129",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670721000,
+   "url": "https://www.mapillary.com/app/?pKey=1253723392174129"
+  },
+  {
+   "id": "1255835545316229",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670625000,
+   "url": "https://www.mapillary.com/app/?pKey=1255835545316229"
+  },
+  {
+   "id": "1256345592215333",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670249000,
+   "url": "https://www.mapillary.com/app/?pKey=1256345592215333"
+  },
+  {
+   "id": "1257711735673368",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670085000,
+   "url": "https://www.mapillary.com/app/?pKey=1257711735673368"
+  },
+  {
+   "id": "1257826478576987",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670309000,
+   "url": "https://www.mapillary.com/app/?pKey=1257826478576987"
+  },
+  {
+   "id": "1264573104717258",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670693000,
+   "url": "https://www.mapillary.com/app/?pKey=1264573104717258"
+  },
+  {
+   "id": "1265107394479750",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670795000,
+   "url": "https://www.mapillary.com/app/?pKey=1265107394479750"
+  },
+  {
+   "id": "1265206891333247",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670219000,
+   "url": "https://www.mapillary.com/app/?pKey=1265206891333247"
+  },
+  {
+   "id": "1267535861081450",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670801000,
+   "url": "https://www.mapillary.com/app/?pKey=1267535861081450"
+  },
+  {
+   "id": "1269623480730547",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670311000,
+   "url": "https://www.mapillary.com/app/?pKey=1269623480730547"
+  },
+  {
+   "id": "1282761179377202",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670407000,
+   "url": "https://www.mapillary.com/app/?pKey=1282761179377202"
+  },
+  {
+   "id": "1293087488764327",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671017000,
+   "url": "https://www.mapillary.com/app/?pKey=1293087488764327"
+  },
+  {
+   "id": "1297861534956488",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670489000,
+   "url": "https://www.mapillary.com/app/?pKey=1297861534956488"
+  },
+  {
+   "id": "1303195361059864",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670735000,
+   "url": "https://www.mapillary.com/app/?pKey=1303195361059864"
+  },
+  {
+   "id": "1310366586955383",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670411000,
+   "url": "https://www.mapillary.com/app/?pKey=1310366586955383"
+  },
+  {
+   "id": "1311637400245534",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670967000,
+   "url": "https://www.mapillary.com/app/?pKey=1311637400245534"
+  },
+  {
+   "id": "1314239446228592",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670231000,
+   "url": "https://www.mapillary.com/app/?pKey=1314239446228592"
+  },
+  {
+   "id": "1317545265883108",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670627000,
+   "url": "https://www.mapillary.com/app/?pKey=1317545265883108"
+  },
+  {
+   "id": "1319259916149709",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670761000,
+   "url": "https://www.mapillary.com/app/?pKey=1319259916149709"
+  },
+  {
+   "id": "1340668137344410",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670167000,
+   "url": "https://www.mapillary.com/app/?pKey=1340668137344410"
+  },
+  {
+   "id": "1352458472806936",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670945000,
+   "url": "https://www.mapillary.com/app/?pKey=1352458472806936"
+  },
+  {
+   "id": "1367200200911806",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670401000,
+   "url": "https://www.mapillary.com/app/?pKey=1367200200911806"
+  },
+  {
+   "id": "1412256702775414",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670673000,
+   "url": "https://www.mapillary.com/app/?pKey=1412256702775414"
+  },
+  {
+   "id": "1430341970968218",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670983000,
+   "url": "https://www.mapillary.com/app/?pKey=1430341970968218"
+  },
+  {
+   "id": "1430902240912044",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670571000,
+   "url": "https://www.mapillary.com/app/?pKey=1430902240912044"
+  },
+  {
+   "id": "1438986643388258",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670345000,
+   "url": "https://www.mapillary.com/app/?pKey=1438986643388258"
+  },
+  {
+   "id": "1452400568807902",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670729000,
+   "url": "https://www.mapillary.com/app/?pKey=1452400568807902"
+  },
+  {
+   "id": "1455543265104943",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670205000,
+   "url": "https://www.mapillary.com/app/?pKey=1455543265104943"
+  },
+  {
+   "id": "1457598928268859",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670669000,
+   "url": "https://www.mapillary.com/app/?pKey=1457598928268859"
+  },
+  {
+   "id": "1458801294826088",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670079000,
+   "url": "https://www.mapillary.com/app/?pKey=1458801294826088"
+  },
+  {
+   "id": "1460541811332145",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670237000,
+   "url": "https://www.mapillary.com/app/?pKey=1460541811332145"
+  },
+  {
+   "id": "1470798273616022",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670643000,
+   "url": "https://www.mapillary.com/app/?pKey=1470798273616022"
+  },
+  {
+   "id": "1486430235341864",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670955000,
+   "url": "https://www.mapillary.com/app/?pKey=1486430235341864"
+  },
+  {
+   "id": "1508769690008860",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670911000,
+   "url": "https://www.mapillary.com/app/?pKey=1508769690008860"
+  },
+  {
+   "id": "1534412587175685",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670409000,
+   "url": "https://www.mapillary.com/app/?pKey=1534412587175685"
+  },
+  {
+   "id": "1548630185734923",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671031000,
+   "url": "https://www.mapillary.com/app/?pKey=1548630185734923"
+  },
+  {
+   "id": "1551301285760613",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670797000,
+   "url": "https://www.mapillary.com/app/?pKey=1551301285760613"
+  },
+  {
+   "id": "1559465184956386",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671013000,
+   "url": "https://www.mapillary.com/app/?pKey=1559465184956386"
+  },
+  {
+   "id": "1565371164056553",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670173000,
+   "url": "https://www.mapillary.com/app/?pKey=1565371164056553"
+  },
+  {
+   "id": "1571188670443400",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670535000,
+   "url": "https://www.mapillary.com/app/?pKey=1571188670443400"
+  },
+  {
+   "id": "1572929680313700",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670277000,
+   "url": "https://www.mapillary.com/app/?pKey=1572929680313700"
+  },
+  {
+   "id": "1577680306436201",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670743000,
+   "url": "https://www.mapillary.com/app/?pKey=1577680306436201"
+  },
+  {
+   "id": "1591759364768040",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670923000,
+   "url": "https://www.mapillary.com/app/?pKey=1591759364768040"
+  },
+  {
+   "id": "1594202818110012",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670901000,
+   "url": "https://www.mapillary.com/app/?pKey=1594202818110012"
+  },
+  {
+   "id": "1601657114116730",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670763000,
+   "url": "https://www.mapillary.com/app/?pKey=1601657114116730"
+  },
+  {
+   "id": "1623879341839851",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670263000,
+   "url": "https://www.mapillary.com/app/?pKey=1623879341839851"
+  },
+  {
+   "id": "1630909690799166",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670211000,
+   "url": "https://www.mapillary.com/app/?pKey=1630909690799166"
+  },
+  {
+   "id": "1631421220923487",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670393000,
+   "url": "https://www.mapillary.com/app/?pKey=1631421220923487"
+  },
+  {
+   "id": "1631614784069045",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670727000,
+   "url": "https://www.mapillary.com/app/?pKey=1631614784069045"
+  },
+  {
+   "id": "1644824993041391",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670929000,
+   "url": "https://www.mapillary.com/app/?pKey=1644824993041391"
+  },
+  {
+   "id": "1646321382603831",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670671000,
+   "url": "https://www.mapillary.com/app/?pKey=1646321382603831"
+  },
+  {
+   "id": "1647173909172997",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670799000,
+   "url": "https://www.mapillary.com/app/?pKey=1647173909172997"
+  },
+  {
+   "id": "1647731412453412",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670683000,
+   "url": "https://www.mapillary.com/app/?pKey=1647731412453412"
+  },
+  {
+   "id": "1648678119389943",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670957000,
+   "url": "https://www.mapillary.com/app/?pKey=1648678119389943"
+  },
+  {
+   "id": "1671363620376316",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670127000,
+   "url": "https://www.mapillary.com/app/?pKey=1671363620376316"
+  },
+  {
+   "id": "1676671489541990",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670323000,
+   "url": "https://www.mapillary.com/app/?pKey=1676671489541990"
+  },
+  {
+   "id": "1685223465645695",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670459000,
+   "url": "https://www.mapillary.com/app/?pKey=1685223465645695"
+  },
+  {
+   "id": "1686184888905610",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670463000,
+   "url": "https://www.mapillary.com/app/?pKey=1686184888905610"
+  },
+  {
+   "id": "1692028238303424",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670461000,
+   "url": "https://www.mapillary.com/app/?pKey=1692028238303424"
+  },
+  {
+   "id": "1697937427694684",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670273000,
+   "url": "https://www.mapillary.com/app/?pKey=1697937427694684"
+  },
+  {
+   "id": "1700876047365798",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670899000,
+   "url": "https://www.mapillary.com/app/?pKey=1700876047365798"
+  },
+  {
+   "id": "1703077073828382",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670433000,
+   "url": "https://www.mapillary.com/app/?pKey=1703077073828382"
+  },
+  {
+   "id": "1705650256878189",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670567000,
+   "url": "https://www.mapillary.com/app/?pKey=1705650256878189"
+  },
+  {
+   "id": "1708612746590804",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670689000,
+   "url": "https://www.mapillary.com/app/?pKey=1708612746590804"
+  },
+  {
+   "id": "1711529489604304",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670533000,
+   "url": "https://www.mapillary.com/app/?pKey=1711529489604304"
+  },
+  {
+   "id": "1741228189946924",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670457000,
+   "url": "https://www.mapillary.com/app/?pKey=1741228189946924"
+  },
+  {
+   "id": "1778427752564654",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670749000,
+   "url": "https://www.mapillary.com/app/?pKey=1778427752564654"
+  },
+  {
+   "id": "1778656526296691",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670703000,
+   "url": "https://www.mapillary.com/app/?pKey=1778656526296691"
+  },
+  {
+   "id": "1781766375979276",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670313000,
+   "url": "https://www.mapillary.com/app/?pKey=1781766375979276"
+  },
+  {
+   "id": "1855063174897353",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670177000,
+   "url": "https://www.mapillary.com/app/?pKey=1855063174897353"
+  },
+  {
+   "id": "1857035141371913",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670271000,
+   "url": "https://www.mapillary.com/app/?pKey=1857035141371913"
+  },
+  {
+   "id": "1874399046382015",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670495000,
+   "url": "https://www.mapillary.com/app/?pKey=1874399046382015"
+  },
+  {
+   "id": "1889765991520872",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671029000,
+   "url": "https://www.mapillary.com/app/?pKey=1889765991520872"
+  },
+  {
+   "id": "1903120420528663",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670225000,
+   "url": "https://www.mapillary.com/app/?pKey=1903120420528663"
+  },
+  {
+   "id": "1930595664129900",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670771000,
+   "url": "https://www.mapillary.com/app/?pKey=1930595664129900"
+  },
+  {
+   "id": "1937243236791675",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670681000,
+   "url": "https://www.mapillary.com/app/?pKey=1937243236791675"
+  },
+  {
+   "id": "1977865675997900",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670617000,
+   "url": "https://www.mapillary.com/app/?pKey=1977865675997900"
+  },
+  {
+   "id": "1977958152642656",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670973000,
+   "url": "https://www.mapillary.com/app/?pKey=1977958152642656"
+  },
+  {
+   "id": "1999962793767813",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670397000,
+   "url": "https://www.mapillary.com/app/?pKey=1999962793767813"
+  },
+  {
+   "id": "2009773202851367",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670069000,
+   "url": "https://www.mapillary.com/app/?pKey=2009773202851367"
+  },
+  {
+   "id": "2036670523424609",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670739000,
+   "url": "https://www.mapillary.com/app/?pKey=2036670523424609"
+  },
+  {
+   "id": "2061874527589684",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670051000,
+   "url": "https://www.mapillary.com/app/?pKey=2061874527589684"
+  },
+  {
+   "id": "2064766093955696",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670667000,
+   "url": "https://www.mapillary.com/app/?pKey=2064766093955696"
+  },
+  {
+   "id": "2090723474658491",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670423000,
+   "url": "https://www.mapillary.com/app/?pKey=2090723474658491"
+  },
+  {
+   "id": "2100228713707225",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670999000,
+   "url": "https://www.mapillary.com/app/?pKey=2100228713707225"
+  },
+  {
+   "id": "2206337373070393",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670233000,
+   "url": "https://www.mapillary.com/app/?pKey=2206337373070393"
+  },
+  {
+   "id": "2235850726772156",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670793000,
+   "url": "https://www.mapillary.com/app/?pKey=2235850726772156"
+  },
+  {
+   "id": "2241795769519105",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670349000,
+   "url": "https://www.mapillary.com/app/?pKey=2241795769519105"
+  },
+  {
+   "id": "2411441729246820",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670419000,
+   "url": "https://www.mapillary.com/app/?pKey=2411441729246820"
+  },
+  {
+   "id": "2641420272717262",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670623000,
+   "url": "https://www.mapillary.com/app/?pKey=2641420272717262"
+  },
+  {
+   "id": "2704274649750444",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670045000,
+   "url": "https://www.mapillary.com/app/?pKey=2704274649750444"
+  },
+  {
+   "id": "2989112724582368",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670335000,
+   "url": "https://www.mapillary.com/app/?pKey=2989112724582368"
+  },
+  {
+   "id": "3142231059246228",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670993000,
+   "url": "https://www.mapillary.com/app/?pKey=3142231059246228"
+  },
+  {
+   "id": "318319988006711",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670687000,
+   "url": "https://www.mapillary.com/app/?pKey=318319988006711"
+  },
+  {
+   "id": "3190806277717113",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670373000,
+   "url": "https://www.mapillary.com/app/?pKey=3190806277717113"
+  },
+  {
+   "id": "3254044688065557",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671011000,
+   "url": "https://www.mapillary.com/app/?pKey=3254044688065557"
+  },
+  {
+   "id": "325775377290934",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670175000,
+   "url": "https://www.mapillary.com/app/?pKey=325775377290934"
+  },
+  {
+   "id": "3362496847390127",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670927000,
+   "url": "https://www.mapillary.com/app/?pKey=3362496847390127"
+  },
+  {
+   "id": "3404696116498093",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671027000,
+   "url": "https://www.mapillary.com/app/?pKey=3404696116498093"
+  },
+  {
+   "id": "3424492927850870",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670171000,
+   "url": "https://www.mapillary.com/app/?pKey=3424492927850870"
+  },
+  {
+   "id": "362310393514774",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670439000,
+   "url": "https://www.mapillary.com/app/?pKey=362310393514774"
+  },
+  {
+   "id": "3658981927746868",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670621000,
+   "url": "https://www.mapillary.com/app/?pKey=3658981927746868"
+  },
+  {
+   "id": "374299135617924",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670157000,
+   "url": "https://www.mapillary.com/app/?pKey=374299135617924"
+  },
+  {
+   "id": "374676375580602",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670111000,
+   "url": "https://www.mapillary.com/app/?pKey=374676375580602"
+  },
+  {
+   "id": "3755688174744891",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670239000,
+   "url": "https://www.mapillary.com/app/?pKey=3755688174744891"
+  },
+  {
+   "id": "375868018792176",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670347000,
+   "url": "https://www.mapillary.com/app/?pKey=375868018792176"
+  },
+  {
+   "id": "3768139686784803",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670095000,
+   "url": "https://www.mapillary.com/app/?pKey=3768139686784803"
+  },
+  {
+   "id": "3774920492796810",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670389000,
+   "url": "https://www.mapillary.com/app/?pKey=3774920492796810"
+  },
+  {
+   "id": "3776681675953091",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670751000,
+   "url": "https://www.mapillary.com/app/?pKey=3776681675953091"
+  },
+  {
+   "id": "3823692581242528",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670353000,
+   "url": "https://www.mapillary.com/app/?pKey=3823692581242528"
+  },
+  {
+   "id": "384716628020812",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670385000,
+   "url": "https://www.mapillary.com/app/?pKey=384716628020812"
+  },
+  {
+   "id": "3861734354055237",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671059000,
+   "url": "https://www.mapillary.com/app/?pKey=3861734354055237"
+  },
+  {
+   "id": "3887819224786816",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670613000,
+   "url": "https://www.mapillary.com/app/?pKey=3887819224786816"
+  },
+  {
+   "id": "3934578216822785",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670603000,
+   "url": "https://www.mapillary.com/app/?pKey=3934578216822785"
+  },
+  {
+   "id": "394727463464239",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670779000,
+   "url": "https://www.mapillary.com/app/?pKey=394727463464239"
+  },
+  {
+   "id": "3964467550490077",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670343000,
+   "url": "https://www.mapillary.com/app/?pKey=3964467550490077"
+  },
+  {
+   "id": "404518735733845",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670935000,
+   "url": "https://www.mapillary.com/app/?pKey=404518735733845"
+  },
+  {
+   "id": "406546169130260",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670405000,
+   "url": "https://www.mapillary.com/app/?pKey=406546169130260"
+  },
+  {
+   "id": "4111848799042393",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670781000,
+   "url": "https://www.mapillary.com/app/?pKey=4111848799042393"
+  },
+  {
+   "id": "412481181878600",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670235000,
+   "url": "https://www.mapillary.com/app/?pKey=412481181878600"
+  },
+  {
+   "id": "412488608187485",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670647000,
+   "url": "https://www.mapillary.com/app/?pKey=412488608187485"
+  },
+  {
+   "id": "412799761478200",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670765000,
+   "url": "https://www.mapillary.com/app/?pKey=412799761478200"
+  },
+  {
+   "id": "417681564290029",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670337000,
+   "url": "https://www.mapillary.com/app/?pKey=417681564290029"
+  },
+  {
+   "id": "420631523974483",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670201000,
+   "url": "https://www.mapillary.com/app/?pKey=420631523974483"
+  },
+  {
+   "id": "430152743515249",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671061000,
+   "url": "https://www.mapillary.com/app/?pKey=430152743515249"
+  },
+  {
+   "id": "433948919169687",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670181000,
+   "url": "https://www.mapillary.com/app/?pKey=433948919169687"
+  },
+  {
+   "id": "434832016279156",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671019000,
+   "url": "https://www.mapillary.com/app/?pKey=434832016279156"
+  },
+  {
+   "id": "436461778898562",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670733000,
+   "url": "https://www.mapillary.com/app/?pKey=436461778898562"
+  },
+  {
+   "id": "439531735796228",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670115000,
+   "url": "https://www.mapillary.com/app/?pKey=439531735796228"
+  },
+  {
+   "id": "440906228420322",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670123000,
+   "url": "https://www.mapillary.com/app/?pKey=440906228420322"
+  },
+  {
+   "id": "441909718304755",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670737000,
+   "url": "https://www.mapillary.com/app/?pKey=441909718304755"
+  },
+  {
+   "id": "446571964454098",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670931000,
+   "url": "https://www.mapillary.com/app/?pKey=446571964454098"
+  },
+  {
+   "id": "449477687463860",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670447000,
+   "url": "https://www.mapillary.com/app/?pKey=449477687463860"
+  },
+  {
+   "id": "450024341395229",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671021000,
+   "url": "https://www.mapillary.com/app/?pKey=450024341395229"
+  },
+  {
+   "id": "455852870819042",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670711000,
+   "url": "https://www.mapillary.com/app/?pKey=455852870819042"
+  },
+  {
+   "id": "464303552736843",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670757000,
+   "url": "https://www.mapillary.com/app/?pKey=464303552736843"
+  },
+  {
+   "id": "471516179202011",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670061000,
+   "url": "https://www.mapillary.com/app/?pKey=471516179202011"
+  },
+  {
+   "id": "483938241126845",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670611000,
+   "url": "https://www.mapillary.com/app/?pKey=483938241126845"
+  },
+  {
+   "id": "487358044272189",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670665000,
+   "url": "https://www.mapillary.com/app/?pKey=487358044272189"
+  },
+  {
+   "id": "490477103887792",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670539000,
+   "url": "https://www.mapillary.com/app/?pKey=490477103887792"
+  },
+  {
+   "id": "494098183506473",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671049000,
+   "url": "https://www.mapillary.com/app/?pKey=494098183506473"
+  },
+  {
+   "id": "494808423427221",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670399000,
+   "url": "https://www.mapillary.com/app/?pKey=494808423427221"
+  },
+  {
+   "id": "496084646560788",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670057000,
+   "url": "https://www.mapillary.com/app/?pKey=496084646560788"
+  },
+  {
+   "id": "496837803151269",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670965000,
+   "url": "https://www.mapillary.com/app/?pKey=496837803151269"
+  },
+  {
+   "id": "497708369721711",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670773000,
+   "url": "https://www.mapillary.com/app/?pKey=497708369721711"
+  },
+  {
+   "id": "497958286533310",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670979000,
+   "url": "https://www.mapillary.com/app/?pKey=497958286533310"
+  },
+  {
+   "id": "503388485801608",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670909000,
+   "url": "https://www.mapillary.com/app/?pKey=503388485801608"
+  },
+  {
+   "id": "503628665871687",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670699000,
+   "url": "https://www.mapillary.com/app/?pKey=503628665871687"
+  },
+  {
+   "id": "505130212311205",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670919000,
+   "url": "https://www.mapillary.com/app/?pKey=505130212311205"
+  },
+  {
+   "id": "505965182293314",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670247000,
+   "url": "https://www.mapillary.com/app/?pKey=505965182293314"
+  },
+  {
+   "id": "506838135321920",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670357000,
+   "url": "https://www.mapillary.com/app/?pKey=506838135321920"
+  },
+  {
+   "id": "507914592228702",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670987000,
+   "url": "https://www.mapillary.com/app/?pKey=507914592228702"
+  },
+  {
+   "id": "508637658583719",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670649000,
+   "url": "https://www.mapillary.com/app/?pKey=508637658583719"
+  },
+  {
+   "id": "508824335229979",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670319000,
+   "url": "https://www.mapillary.com/app/?pKey=508824335229979"
+  },
+  {
+   "id": "509121758525949",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670565000,
+   "url": "https://www.mapillary.com/app/?pKey=509121758525949"
+  },
+  {
+   "id": "513389194660166",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671025000,
+   "url": "https://www.mapillary.com/app/?pKey=513389194660166"
+  },
+  {
+   "id": "514431061203444",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670903000,
+   "url": "https://www.mapillary.com/app/?pKey=514431061203444"
+  },
+  {
+   "id": "515904981383417",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670083000,
+   "url": "https://www.mapillary.com/app/?pKey=515904981383417"
+  },
+  {
+   "id": "516083031126335",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670207000,
+   "url": "https://www.mapillary.com/app/?pKey=516083031126335"
+  },
+  {
+   "id": "517751881012476",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670269000,
+   "url": "https://www.mapillary.com/app/?pKey=517751881012476"
+  },
+  {
+   "id": "522405360377833",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670351000,
+   "url": "https://www.mapillary.com/app/?pKey=522405360377833"
+  },
+  {
+   "id": "524652703485223",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670043000,
+   "url": "https://www.mapillary.com/app/?pKey=524652703485223"
+  },
+  {
+   "id": "524701670179954",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670275000,
+   "url": "https://www.mapillary.com/app/?pKey=524701670179954"
+  },
+  {
+   "id": "529795703073232",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670949000,
+   "url": "https://www.mapillary.com/app/?pKey=529795703073232"
+  },
+  {
+   "id": "530781892770645",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670487000,
+   "url": "https://www.mapillary.com/app/?pKey=530781892770645"
+  },
+  {
+   "id": "532490242629736",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670381000,
+   "url": "https://www.mapillary.com/app/?pKey=532490242629736"
+  },
+  {
+   "id": "533919495783822",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670951000,
+   "url": "https://www.mapillary.com/app/?pKey=533919495783822"
+  },
+  {
+   "id": "534657522286486",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670943000,
+   "url": "https://www.mapillary.com/app/?pKey=534657522286486"
+  },
+  {
+   "id": "534870802247985",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670109000,
+   "url": "https://www.mapillary.com/app/?pKey=534870802247985"
+  },
+  {
+   "id": "535080465735434",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670651000,
+   "url": "https://www.mapillary.com/app/?pKey=535080465735434"
+  },
+  {
+   "id": "536590378812339",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670545000,
+   "url": "https://www.mapillary.com/app/?pKey=536590378812339"
+  },
+  {
+   "id": "536908085656312",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670243000,
+   "url": "https://www.mapillary.com/app/?pKey=536908085656312"
+  },
+  {
+   "id": "537354838780345",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670265000,
+   "url": "https://www.mapillary.com/app/?pKey=537354838780345"
+  },
+  {
+   "id": "541375335105156",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671023000,
+   "url": "https://www.mapillary.com/app/?pKey=541375335105156"
+  },
+  {
+   "id": "541383144943204",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671055000,
+   "url": "https://www.mapillary.com/app/?pKey=541383144943204"
+  },
+  {
+   "id": "541647004916588",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670431000,
+   "url": "https://www.mapillary.com/app/?pKey=541647004916588"
+  },
+  {
+   "id": "541918581621561",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670481000,
+   "url": "https://www.mapillary.com/app/?pKey=541918581621561"
+  },
+  {
+   "id": "542061015161188",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670789000,
+   "url": "https://www.mapillary.com/app/?pKey=542061015161188"
+  },
+  {
+   "id": "544784121404711",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670615000,
+   "url": "https://www.mapillary.com/app/?pKey=544784121404711"
+  },
+  {
+   "id": "545542274539576",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670415000,
+   "url": "https://www.mapillary.com/app/?pKey=545542274539576"
+  },
+  {
+   "id": "545738387910585",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670281000,
+   "url": "https://www.mapillary.com/app/?pKey=545738387910585"
+  },
+  {
+   "id": "546202164638972",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670441000,
+   "url": "https://www.mapillary.com/app/?pKey=546202164638972"
+  },
+  {
+   "id": "547338124443991",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670429000,
+   "url": "https://www.mapillary.com/app/?pKey=547338124443991"
+  },
+  {
+   "id": "547825547693560",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670895000,
+   "url": "https://www.mapillary.com/app/?pKey=547825547693560"
+  },
+  {
+   "id": "548336277643196",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670163000,
+   "url": "https://www.mapillary.com/app/?pKey=548336277643196"
+  },
+  {
+   "id": "548396697709445",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671047000,
+   "url": "https://www.mapillary.com/app/?pKey=548396697709445"
+  },
+  {
+   "id": "558274310092348",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671039000,
+   "url": "https://www.mapillary.com/app/?pKey=558274310092348"
+  },
+  {
+   "id": "561601019634086",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670969000,
+   "url": "https://www.mapillary.com/app/?pKey=561601019634086"
+  },
+  {
+   "id": "702834075393197",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670375000,
+   "url": "https://www.mapillary.com/app/?pKey=702834075393197"
+  },
+  {
+   "id": "757779333099314",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670339000,
+   "url": "https://www.mapillary.com/app/?pKey=757779333099314"
+  },
+  {
+   "id": "776858777800590",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670355000,
+   "url": "https://www.mapillary.com/app/?pKey=776858777800590"
+  },
+  {
+   "id": "787194923397081",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670445000,
+   "url": "https://www.mapillary.com/app/?pKey=787194923397081"
+  },
+  {
+   "id": "7961836893943451",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670383000,
+   "url": "https://www.mapillary.com/app/?pKey=7961836893943451"
+  },
+  {
+   "id": "803267111884507",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670697000,
+   "url": "https://www.mapillary.com/app/?pKey=803267111884507"
+  },
+  {
+   "id": "8037984092979803",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670619000,
+   "url": "https://www.mapillary.com/app/?pKey=8037984092979803"
+  },
+  {
+   "id": "8048595015251176",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670465000,
+   "url": "https://www.mapillary.com/app/?pKey=8048595015251176"
+  },
+  {
+   "id": "805593145119859",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670261000,
+   "url": "https://www.mapillary.com/app/?pKey=805593145119859"
+  },
+  {
+   "id": "8061084990677563",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670913000,
+   "url": "https://www.mapillary.com/app/?pKey=8061084990677563"
+  },
+  {
+   "id": "806546398353534",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670217000,
+   "url": "https://www.mapillary.com/app/?pKey=806546398353534"
+  },
+  {
+   "id": "8065466623564805",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671041000,
+   "url": "https://www.mapillary.com/app/?pKey=8065466623564805"
+  },
+  {
+   "id": "807847304761307",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670363000,
+   "url": "https://www.mapillary.com/app/?pKey=807847304761307"
+  },
+  {
+   "id": "810536014490468",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670921000,
+   "url": "https://www.mapillary.com/app/?pKey=810536014490468"
+  },
+  {
+   "id": "811342387566340",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671057000,
+   "url": "https://www.mapillary.com/app/?pKey=811342387566340"
+  },
+  {
+   "id": "811693181163015",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670113000,
+   "url": "https://www.mapillary.com/app/?pKey=811693181163015"
+  },
+  {
+   "id": "820287753519975",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670959000,
+   "url": "https://www.mapillary.com/app/?pKey=820287753519975"
+  },
+  {
+   "id": "8231849223598444",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671009000,
+   "url": "https://www.mapillary.com/app/?pKey=8231849223598444"
+  },
+  {
+   "id": "824595146520743",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670049000,
+   "url": "https://www.mapillary.com/app/?pKey=824595146520743"
+  },
+  {
+   "id": "827088366163268",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670971000,
+   "url": "https://www.mapillary.com/app/?pKey=827088366163268"
+  },
+  {
+   "id": "829932352288716",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670629000,
+   "url": "https://www.mapillary.com/app/?pKey=829932352288716"
+  },
+  {
+   "id": "8300933129943911",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670731000,
+   "url": "https://www.mapillary.com/app/?pKey=8300933129943911"
+  },
+  {
+   "id": "8301693919950888",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670561000,
+   "url": "https://www.mapillary.com/app/?pKey=8301693919950888"
+  },
+  {
+   "id": "832128515700768",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670303000,
+   "url": "https://www.mapillary.com/app/?pKey=832128515700768"
+  },
+  {
+   "id": "8349620628464617",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670365000,
+   "url": "https://www.mapillary.com/app/?pKey=8349620628464617"
+  },
+  {
+   "id": "835209408826266",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670221000,
+   "url": "https://www.mapillary.com/app/?pKey=835209408826266"
+  },
+  {
+   "id": "837956858539488",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671005000,
+   "url": "https://www.mapillary.com/app/?pKey=837956858539488"
+  },
+  {
+   "id": "8391607580921992",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670223000,
+   "url": "https://www.mapillary.com/app/?pKey=8391607580921992"
+  },
+  {
+   "id": "840846581497141",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670307000,
+   "url": "https://www.mapillary.com/app/?pKey=840846581497141"
+  },
+  {
+   "id": "840899154602562",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670483000,
+   "url": "https://www.mapillary.com/app/?pKey=840899154602562"
+  },
+  {
+   "id": "8426849980709514",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670159000,
+   "url": "https://www.mapillary.com/app/?pKey=8426849980709514"
+  },
+  {
+   "id": "842900320942721",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670241000,
+   "url": "https://www.mapillary.com/app/?pKey=842900320942721"
+  },
+  {
+   "id": "843760731198785",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670961000,
+   "url": "https://www.mapillary.com/app/?pKey=843760731198785"
+  },
+  {
+   "id": "845555514358258",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670425000,
+   "url": "https://www.mapillary.com/app/?pKey=845555514358258"
+  },
+  {
+   "id": "8471646039545186",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670047000,
+   "url": "https://www.mapillary.com/app/?pKey=8471646039545186"
+  },
+  {
+   "id": "847200054212841",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670997000,
+   "url": "https://www.mapillary.com/app/?pKey=847200054212841"
+  },
+  {
+   "id": "848501617411113",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670755000,
+   "url": "https://www.mapillary.com/app/?pKey=848501617411113"
+  },
+  {
+   "id": "850089790227500",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670317000,
+   "url": "https://www.mapillary.com/app/?pKey=850089790227500"
+  },
+  {
+   "id": "852498127027143",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670607000,
+   "url": "https://www.mapillary.com/app/?pKey=852498127027143"
+  },
+  {
+   "id": "854299080159987",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670257000,
+   "url": "https://www.mapillary.com/app/?pKey=854299080159987"
+  },
+  {
+   "id": "857575176340193",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670563000,
+   "url": "https://www.mapillary.com/app/?pKey=857575176340193"
+  },
+  {
+   "id": "8580505665313361",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670229000,
+   "url": "https://www.mapillary.com/app/?pKey=8580505665313361"
+  },
+  {
+   "id": "8592015224198428",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670371000,
+   "url": "https://www.mapillary.com/app/?pKey=8592015224198428"
+  },
+  {
+   "id": "8622982951085388",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671007000,
+   "url": "https://www.mapillary.com/app/?pKey=8622982951085388"
+  },
+  {
+   "id": "865303022332395",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670477000,
+   "url": "https://www.mapillary.com/app/?pKey=865303022332395"
+  },
+  {
+   "id": "865417692356136",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670475000,
+   "url": "https://www.mapillary.com/app/?pKey=865417692356136"
+  },
+  {
+   "id": "872666134876511",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670413000,
+   "url": "https://www.mapillary.com/app/?pKey=872666134876511"
+  },
+  {
+   "id": "878056193954764",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670559000,
+   "url": "https://www.mapillary.com/app/?pKey=878056193954764"
+  },
+  {
+   "id": "879338317118159",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670325000,
+   "url": "https://www.mapillary.com/app/?pKey=879338317118159"
+  },
+  {
+   "id": "880732030248018",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670975000,
+   "url": "https://www.mapillary.com/app/?pKey=880732030248018"
+  },
+  {
+   "id": "882194893363770",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670557000,
+   "url": "https://www.mapillary.com/app/?pKey=882194893363770"
+  },
+  {
+   "id": "882847697094693",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671045000,
+   "url": "https://www.mapillary.com/app/?pKey=882847697094693"
+  },
+  {
+   "id": "883356426625729",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670267000,
+   "url": "https://www.mapillary.com/app/?pKey=883356426625729"
+  },
+  {
+   "id": "885756756308699",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670645000,
+   "url": "https://www.mapillary.com/app/?pKey=885756756308699"
+  },
+  {
+   "id": "885935129597407",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670369000,
+   "url": "https://www.mapillary.com/app/?pKey=885935129597407"
+  },
+  {
+   "id": "887055299560591",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670915000,
+   "url": "https://www.mapillary.com/app/?pKey=887055299560591"
+  },
+  {
+   "id": "887638586133746",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670341000,
+   "url": "https://www.mapillary.com/app/?pKey=887638586133746"
+  },
+  {
+   "id": "887796152819698",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670427000,
+   "url": "https://www.mapillary.com/app/?pKey=887796152819698"
+  },
+  {
+   "id": "888019896068940",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670065000,
+   "url": "https://www.mapillary.com/app/?pKey=888019896068940"
+  },
+  {
+   "id": "888459199859464",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670569000,
+   "url": "https://www.mapillary.com/app/?pKey=888459199859464"
+  },
+  {
+   "id": "889030799394724",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670917000,
+   "url": "https://www.mapillary.com/app/?pKey=889030799394724"
+  },
+  {
+   "id": "889318409375473",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670453000,
+   "url": "https://www.mapillary.com/app/?pKey=889318409375473"
+  },
+  {
+   "id": "889407049277494",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671001000,
+   "url": "https://www.mapillary.com/app/?pKey=889407049277494"
+  },
+  {
+   "id": "889772205909848",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670215000,
+   "url": "https://www.mapillary.com/app/?pKey=889772205909848"
+  },
+  {
+   "id": "892297022823509",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670071000,
+   "url": "https://www.mapillary.com/app/?pKey=892297022823509"
+  },
+  {
+   "id": "893688142616726",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670179000,
+   "url": "https://www.mapillary.com/app/?pKey=893688142616726"
+  },
+  {
+   "id": "8945540215470709",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670255000,
+   "url": "https://www.mapillary.com/app/?pKey=8945540215470709"
+  },
+  {
+   "id": "894681206054474",
+   "creator": "Kaart_Local",
+   "captured_at": 1726671033000,
+   "url": "https://www.mapillary.com/app/?pKey=894681206054474"
+  },
+  {
+   "id": "898533745460144",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670245000,
+   "url": "https://www.mapillary.com/app/?pKey=898533745460144"
+  },
+  {
+   "id": "905090375004564",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670963000,
+   "url": "https://www.mapillary.com/app/?pKey=905090375004564"
+  },
+  {
+   "id": "905443194827361",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670227000,
+   "url": "https://www.mapillary.com/app/?pKey=905443194827361"
+  },
+  {
+   "id": "907101528106296",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670601000,
+   "url": "https://www.mapillary.com/app/?pKey=907101528106296"
+  },
+  {
+   "id": "907225494638823",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670161000,
+   "url": "https://www.mapillary.com/app/?pKey=907225494638823"
+  },
+  {
+   "id": "909108587733647",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670209000,
+   "url": "https://www.mapillary.com/app/?pKey=909108587733647"
+  },
+  {
+   "id": "910186217811975",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670705000,
+   "url": "https://www.mapillary.com/app/?pKey=910186217811975"
+  },
+  {
+   "id": "912686037370825",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670485000,
+   "url": "https://www.mapillary.com/app/?pKey=912686037370825"
+  },
+  {
+   "id": "912918247323828",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670301000,
+   "url": "https://www.mapillary.com/app/?pKey=912918247323828"
+  },
+  {
+   "id": "913164894169771",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670635000,
+   "url": "https://www.mapillary.com/app/?pKey=913164894169771"
+  },
+  {
+   "id": "9195416940473708",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670575000,
+   "url": "https://www.mapillary.com/app/?pKey=9195416940473708"
+  },
+  {
+   "id": "920852209891389",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670165000,
+   "url": "https://www.mapillary.com/app/?pKey=920852209891389"
+  },
+  {
+   "id": "9217780541581915",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670471000,
+   "url": "https://www.mapillary.com/app/?pKey=9217780541581915"
+  },
+  {
+   "id": "927855709178650",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670417000,
+   "url": "https://www.mapillary.com/app/?pKey=927855709178650"
+  },
+  {
+   "id": "928161342560880",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670709000,
+   "url": "https://www.mapillary.com/app/?pKey=928161342560880"
+  },
+  {
+   "id": "944666377468638",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670443000,
+   "url": "https://www.mapillary.com/app/?pKey=944666377468638"
+  },
+  {
+   "id": "963773288849795",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670259000,
+   "url": "https://www.mapillary.com/app/?pKey=963773288849795"
+  },
+  {
+   "id": "970373678180297",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670677000,
+   "url": "https://www.mapillary.com/app/?pKey=970373678180297"
+  },
+  {
+   "id": "971242164769428",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670479000,
+   "url": "https://www.mapillary.com/app/?pKey=971242164769428"
+  },
+  {
+   "id": "973051381292244",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670203000,
+   "url": "https://www.mapillary.com/app/?pKey=973051381292244"
+  },
+  {
+   "id": "977238550873566",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670187000,
+   "url": "https://www.mapillary.com/app/?pKey=977238550873566"
+  },
+  {
+   "id": "979064744232784",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670467000,
+   "url": "https://www.mapillary.com/app/?pKey=979064744232784"
+  },
+  {
+   "id": "996793342249551",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670129000,
+   "url": "https://www.mapillary.com/app/?pKey=996793342249551"
+  },
+  {
+   "id": "997677652160080",
+   "creator": "Kaart_Local",
+   "captured_at": 1726670933000,
+   "url": "https://www.mapillary.com/app/?pKey=997677652160080"
+  }
+ ]
+}
