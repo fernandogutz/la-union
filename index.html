@@ -27,15 +27,16 @@
     #loading .lu-l-err { margin-top: 18px; color: #ff9a8f; font-size: 14px; max-width: 460px; }
     #loading .lu-l-err button { margin-top: 10px; font: 700 15px inherit; color: #10202c; background: #ffc845; border: 0; border-radius: 99px; padding: 9px 26px; }
   </style>
-  <script type="module" crossorigin src="./assets/main-NsGTANr4.js"></script>
+  <script type="module" crossorigin src="./assets/main-B8R9jumT.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-Ct0S-Pyw.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-Dn7PCfIf.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-CmsKOCeN.js">
-  <link rel="modulepreload" crossorigin href="./assets/ground-tex-39TUA7KG.js">
-  <link rel="modulepreload" crossorigin href="./assets/knobs-BTCabiJx.js">
-  <link rel="modulepreload" crossorigin href="./assets/models-C3SvrWsn.js">
-  <link rel="modulepreload" crossorigin href="./assets/carShapes-D1907K6l.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-BydVZiZl.css">
+  <link rel="modulepreload" crossorigin href="./assets/cells-Cl5AGacD.js">
+  <link rel="modulepreload" crossorigin href="./assets/knobs-D8su2l8r.js">
+  <link rel="modulepreload" crossorigin href="./assets/car-models-i_e1vv84.js">
+  <link rel="modulepreload" crossorigin href="./assets/carShapes-Cwmx6WPj.js">
+  <link rel="modulepreload" crossorigin href="./assets/terminal-BYfb3v17.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-BdD-Y9Q0.css">
 </head>
 <body>
   <canvas id="game"></canvas>
@@ -54,11 +55,12 @@
     (function () {
       var root = document.getElementById('loading');
       var bar = root.querySelector('.lu-l-bar i'), msg = root.querySelector('.lu-l-msg'), pct = root.querySelector('.lu-l-pct');
-      var tips = ['Consejo: los negocios del juego son los reales de La Unión.', 'Consejo: busca los pilares de luz para hacer encargos.',
+      var tips = ['Consejo: los negocios del juego son los reales de La Unión.', 'Consejo: los vecinos con un ícono sobre la cabeza tienen encargos.',
         'Consejo: en celular, gira el teléfono en horizontal.', 'Consejo: F3 muestra los FPS y la calidad gráfica.'];
       var touch = (navigator.maxTouchPoints || 0) > 0 && matchMedia('(pointer: coarse)').matches;
       root.querySelector('.lu-l-tip').textContent = touch ? tips[2] : tips[(Date.now() / 1000 | 0) % tips.length];
       var B = window.__luBoot = { p: 0, got: 0, total: 0, files: 0, filesDone: 0, label: 'Descargando el mapa…' };
+      B.ready = new Promise(function (r) { B.markReady = r; }); // src/boot/defer.js
       var mb = function (b) { return (b / 1048576).toFixed(1).replace('.', ','); };
       B.set = function (p, label) {
         B.p = Math.max(B.p, Math.min(1, p)); if (label) B.label = label;
