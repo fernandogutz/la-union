@@ -2,18 +2,106 @@
 <html lang="es">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c151f" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <title>La Unión — Mundo abierto</title>
-  <script type="module" crossorigin src="./assets/main-D4KbJDzt.js"></script>
+  <style>
+    /* loading screen: inline so it paints before any JS/CSS arrives */
+    #loading { position: fixed; inset: 0; z-index: 40; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 0; padding: 24px; box-sizing: border-box; color: #f5f4ee; text-align: center;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: radial-gradient(ellipse at 50% 38%, #24384a 0%, #142230 55%, #0c151f 100%); transition: opacity .45s ease; }
+    #loading.lu-done { opacity: 0; pointer-events: none; }
+    #loading .lu-l-title { font-size: clamp(40px, 9vw, 92px); font-weight: 800; letter-spacing: .08em; line-height: 1; text-shadow: 0 6px 30px rgba(0,0,0,.4); }
+    #loading .lu-l-sub { margin-top: 10px; font-size: clamp(13px, 2.2vw, 17px); font-weight: 600; letter-spacing: .04em; opacity: .85; }
+    #loading .lu-l-bar { margin-top: 34px; width: min(420px, 78vw); height: 8px; border-radius: 99px; background: rgba(255,255,255,.12); overflow: hidden;
+      box-shadow: inset 0 1px 2px rgba(0,0,0,.35); }
+    #loading .lu-l-bar i { display: block; height: 100%; width: 100%; border-radius: 99px; transform: scaleX(0); transform-origin: left;
+      background: linear-gradient(90deg, #ff9f1c, #ffc845); transition: transform .25s ease-out; }
+    #loading .lu-l-row { margin-top: 12px; width: min(420px, 78vw); display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: rgba(222,228,232,.78); }
+    #loading .lu-l-row b { color: #ffc845; font-variant-numeric: tabular-nums; font-weight: 700; }
+    #loading .lu-l-tip { margin-top: 28px; max-width: 440px; font-size: 13px; line-height: 1.45; color: rgba(222,228,232,.62); min-height: 2.9em; }
+    #loading .lu-l-err { margin-top: 18px; color: #ff9a8f; font-size: 14px; max-width: 460px; }
+    #loading .lu-l-err button { margin-top: 10px; font: 700 15px inherit; color: #10202c; background: #ffc845; border: 0; border-radius: 99px; padding: 9px 26px; }
+  </style>
+  <script type="module" crossorigin src="./assets/main-CHHQup5F.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-CHX_k_SU.js">
-  <link rel="modulepreload" crossorigin href="./assets/models-CedmVd4O.js">
-  <link rel="modulepreload" crossorigin href="./assets/carShapes-CvXM-Rjf.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-Bji1iwPG.css">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-BIGv0Hpw.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-CmsKOCeN.js">
+  <link rel="modulepreload" crossorigin href="./assets/knobs-BTCabiJx.js">
+  <link rel="modulepreload" crossorigin href="./assets/models-Cl0OQPX4.js">
+  <link rel="modulepreload" crossorigin href="./assets/carShapes-jP8909qu.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-D_59ajEP.css">
 </head>
 <body>
   <canvas id="game"></canvas>
   <div id="ui"></div>
-  <div id="loading">Cargando La Unión…</div>
+  <div id="loading" role="status" aria-live="polite">
+    <div class="lu-l-title">LA UNIÓN</div>
+    <div class="lu-l-sub">Mundo abierto · Hecho por Be Digital</div>
+    <div class="lu-l-bar"><i></i></div>
+    <div class="lu-l-row"><span class="lu-l-msg">Preparando…</span><b class="lu-l-pct">0%</b></div>
+    <div class="lu-l-tip"></div>
+  </div>
+  <script>
+    // Early data preloader (classic inline script: runs during HTML parse, BEFORE the JS bundle downloads, so the
+    // big data files and the game code download in parallel). Real progress = bytes received / bytes in
+    // pack/manifest.json. src/boot/load.js picks the promises up from window.__luBoot.
+    (function () {
+      var root = document.getElementById('loading');
+      var bar = root.querySelector('.lu-l-bar i'), msg = root.querySelector('.lu-l-msg'), pct = root.querySelector('.lu-l-pct');
+      var tips = ['Consejo: los negocios del juego son los reales de La Unión.', 'Consejo: busca los pilares de luz para hacer encargos.',
+        'Consejo: en celular, gira el teléfono en horizontal.', 'Consejo: F3 muestra los FPS y la calidad gráfica.'];
+      var touch = (navigator.maxTouchPoints || 0) > 0 && matchMedia('(pointer: coarse)').matches;
+      root.querySelector('.lu-l-tip').textContent = touch ? tips[2] : tips[(Date.now() / 1000 | 0) % tips.length];
+      var B = window.__luBoot = { p: 0, got: 0, total: 0, files: 0, filesDone: 0, label: 'Descargando el mapa…' };
+      var mb = function (b) { return (b / 1048576).toFixed(1).replace('.', ','); };
+      B.set = function (p, label) {
+        B.p = Math.max(B.p, Math.min(1, p)); if (label) B.label = label;
+        bar.style.transform = 'scaleX(' + B.p.toFixed(3) + ')'; pct.textContent = Math.round(B.p * 100) + '%'; msg.textContent = B.label;
+      };
+      B.fail = function (text) {
+        var e = document.createElement('div'); e.className = 'lu-l-err';
+        e.innerHTML = 'No se pudo cargar el juego: ' + String(text).replace(/</g, '&lt;') + '<br><button type="button">Reintentar</button>';
+        e.querySelector('button').onclick = function () { location.reload(); };
+        root.appendChild(e); msg.textContent = 'Error';
+      };
+      function dl(url, size) {
+        return fetch(url).then(function (r) {
+          if (!r.ok) throw new Error(url + ' ' + r.status);
+          if (!r.body || !window.TextDecoder) return r.text().then(function (t) { B.got += size; tick(); return t; });
+          var rd = r.body.getReader(), parts = [], n = 0, counted = 0;
+          var count = function () { var c = Math.min(n, size); B.got += c - counted; counted = c; tick(); };
+          return (function pump() {
+            return rd.read().then(function (s) {
+              if (s.done) {
+                n = Math.max(n, size); count();
+                var u = new Uint8Array(parts.reduce(function (a, p) { return a + p.length; }, 0)), o = 0;
+                parts.forEach(function (p) { u.set(p, o); o += p.length; });
+                return new TextDecoder().decode(u);
+              }
+              parts.push(s.value); n += s.value.length; count(); return pump();
+            });
+          })();
+        }).then(function (t) { B.filesDone++; tick(); return t; });
+      }
+      function tick() {
+        if (!B.total) return;
+        B.set(0.68 * B.got / B.total, 'Descargando el mapa… ' + mb(B.got) + ' de ' + mb(B.total) + ' MB');
+      }
+      B.set(0.01, 'Descargando el mapa…');
+      B.data = fetch('pack/manifest.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+        .then(function (man) {
+          if (!man || man.pack !== 1) return null; // no pack (dev without build step): src/boot/load.js falls back to the source JSON
+          var out = {};
+          Object.keys(man.files).forEach(function (k) { B.total += man.files[k].bytes; B.files++; });
+          Object.keys(man.files).forEach(function (k) { var f = man.files[k]; out[k] = dl('pack/' + f.file + '?v=' + f.hash, f.bytes); });
+          return out;
+        });
+    })();
+  </script>
 </body>
 </html>

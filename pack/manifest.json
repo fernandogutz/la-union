@@ -1,0 +1,36 @@
+{
+ "pack": 1,
+ "generated": "2026-12-17T04:22:53.323Z",
+ "files": {
+  "map": {
+   "file": "map.pk.json",
+   "bytes": 3051587,
+   "hash": "14f631d1c265",
+   "srcHash": "123ce1765d02",
+   "dropKey": "{\"buildings\":[\"reg\",\"h_src\",\"road_clear\",\"sv_move\",\"sv_moved\",\"split_from_blob\",\"split_of\",\"dropped\",\"src\"],\"roads\":[\"surface_osm\",\"surface_src\",\"name_sv_old\",\"sv_rename\",\"w_pre_sv\",\"surface_hf\",\"surface_auto\",\"oneway_osm\",\"sv_corner\",\"sv_connect\",\"sv_of\",\"w_osm\",\"sv_delete\",\"highway_osm\",\"surface_lock\",\"dual_merged\",\"sv_split_of\",\"sv_add\",\"join_end\",\"join_start\",\"strip_trimmed\"]}",
+   "gzip": 664316,
+   "srcBytes": 6120169,
+   "srcGzip": 1166025
+  },
+  "specs": {
+   "file": "specs.pk.json",
+   "bytes": 1082208,
+   "hash": "c7f0ee29a8e4",
+   "srcHash": "9dd038ed7ec9",
+   "dropKey": "{\"buildings\":[\"reg\",\"h_src\",\"road_clear\",\"sv_move\",\"sv_moved\",\"split_from_blob\",\"split_of\",\"dropped\",\"src\"],\"roads\":[\"surface_osm\",\"surface_src\",\"name_sv_old\",\"sv_rename\",\"w_pre_sv\",\"surface_hf\",\"surface_auto\",\"oneway_osm\",\"sv_corner\",\"sv_connect\",\"sv_of\",\"w_osm\",\"sv_delete\",\"highway_osm\",\"surface_lock\",\"dual_merged\",\"sv_split_of\",\"sv_add\",\"join_end\",\"join_start\",\"strip_trimmed\"]}",
+   "gzip": 204337,
+   "srcBytes": 1663872,
+   "srcGzip": 264752
+  },
+  "terrain": {
+   "file": "terrain.pk.json",
+   "bytes": 683242,
+   "hash": "f85b2f7c6664",
+   "srcHash": "68a354b85b67",
+   "dropKey": "{\"buildings\":[\"reg\",\"h_src\",\"road_clear\",\"sv_move\",\"sv_moved\",\"split_from_blob\",\"split_of\",\"dropped\",\"src\"],\"roads\":[\"surface_osm\",\"surface_src\",\"name_sv_old\",\"sv_rename\",\"w_pre_sv\",\"surface_hf\",\"surface_auto\",\"oneway_osm\",\"sv_corner\",\"sv_connect\",\"sv_of\",\"w_osm\",\"sv_delete\",\"highway_osm\",\"surface_lock\",\"dual_merged\",\"sv_split_of\",\"sv_add\",\"join_end\",\"join_start\",\"strip_trimmed\"]}",
+   "gzip": 209363,
+   "srcBytes": 1655518,
+   "srcGzip": 511476
+  }
+ }
+}
