@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Colaboradores — La Unión</title>
+  <meta name="description" content="Personas que ayudan a que La Unión del juego sea igual a la real reportando errores." />
+  <style>
+    :root { color-scheme: dark; --bg: #0c151f; --card: #132230; --text: #f5f4ee; --mut: rgba(222,228,232,.7); --acc: #ffc845; --line: rgba(255,255,255,.08); }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
+      font: 15px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 16px 56px; }
+    h1 { margin: 0 0 6px; font-size: clamp(28px, 6vw, 40px); letter-spacing: .02em; }
+    .sub { margin: 0 0 26px; color: var(--mut); }
+    .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; padding: 0; margin: 0; list-style: none; }
+    .list li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+    .list a { color: var(--text); font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+    .list a:hover { color: var(--acc); }
+    .list span { color: var(--mut); font-size: 13px; white-space: nowrap; }
+    .state { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px; color: var(--mut); }
+    .back { display: inline-block; margin-top: 28px; color: #1b1606; background: var(--acc); font-weight: 700; text-decoration: none; padding: 10px 22px; border-radius: 999px; }
+    footer { margin-top: 28px; font-size: 12px; color: var(--mut); }
+    footer a { color: var(--mut); }
+  </style>
+  <script type="module" crossorigin src="./assets/colaboradores-DC3-UnXv.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+</head>
+<body>
+  <main>
+    <h1>Colaboradores</h1>
+    <p class="sub">Gracias a quienes reportan errores para que La Unión del juego sea igual a la real. Solo aparecen quienes lo pidieron al enviar su reporte.</p>
+    <div id="collab" class="state">Cargando…</div>
+    <a class="back" href="./">Volver al juego</a>
+    <footer>Para reportar un error, entra al juego y presiona <b>F2</b>. · <a href="./legal/terminos.html">Términos</a> · <a href="./legal/privacidad.html">Privacidad</a> · Be Digital SpA</footer>
+  </main>
+</body>
+</html>
