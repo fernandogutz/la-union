@@ -1,6 +1,6 @@
 {
  "pack": 1,
- "generated": "2026-12-17T09:13:31.940Z",
+ "generated": "2026-12-17T11:17:16.691Z",
  "files": {
   "map": {
    "file": "map.pk.json",
@@ -31,6 +31,12 @@
    "gzip": 209363,
    "srcBytes": 1655518,
    "srcGzip": 511476
+  },
+  "landmarks": {
+   "file": "landmarks.json",
+   "bytes": 2715,
+   "hash": "89d0d0b2bb14",
+   "key": "0572e7e90aa7"
   }
  }
 }

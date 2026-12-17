@@ -24,18 +24,27 @@
     #loading .lu-l-row { margin-top: 12px; width: min(420px, 78vw); display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: rgba(222,228,232,.78); }
     #loading .lu-l-row b { color: #ffc845; font-variant-numeric: tabular-nums; font-weight: 700; }
     #loading .lu-l-tip { margin-top: 28px; max-width: 440px; font-size: 13px; line-height: 1.45; color: rgba(222,228,232,.62); min-height: 2.9em; }
+    /* Q1 carga rápida (17-12): the title (with Jugar) is up from the first paint; Jugar before the world is ready =
+       "start as soon as it is" (src/main.js reads __luBoot.wantPlay) */
+    #loading .lu-l-play { margin-top: 30px; display: inline-flex; align-items: center; gap: 10px; font: 700 20px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #10202c; background: #ffc845; border: 0; border-radius: 999px; padding: 14px 54px; cursor: pointer; box-shadow: 0 8px 26px rgba(0,0,0,.3);
+      transition: transform .15s ease, box-shadow .15s ease, background .2s ease; -webkit-tap-highlight-color: transparent; }
+    #loading .lu-l-play svg { width: 18px; height: 18px; }
+    #loading .lu-l-play:hover, #loading .lu-l-play:focus-visible { transform: translateY(-2px) scale(1.03); outline: none; }
+    #loading .lu-l-play.lu-wait { background: rgba(255,255,255,.88); cursor: default; transform: none; }
+    #loading .lu-l-play + .lu-l-bar { margin-top: 26px; }
     #loading .lu-l-err { margin-top: 18px; color: #ff9a8f; font-size: 14px; max-width: 460px; }
     #loading .lu-l-err button { margin-top: 10px; font: 700 15px inherit; color: #10202c; background: #ffc845; border: 0; border-radius: 99px; padding: 9px 26px; }
   </style>
-  <script type="module" crossorigin src="./assets/main-B8R9jumT.js"></script>
+  <script type="module" crossorigin src="./assets/main-BYx_nZQG.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-Dn7PCfIf.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-CbQKVNMh.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-CmsKOCeN.js">
-  <link rel="modulepreload" crossorigin href="./assets/cells-Cl5AGacD.js">
+  <link rel="modulepreload" crossorigin href="./assets/cells-Dv4ocGgy.js">
   <link rel="modulepreload" crossorigin href="./assets/knobs-D8su2l8r.js">
-  <link rel="modulepreload" crossorigin href="./assets/car-models-i_e1vv84.js">
-  <link rel="modulepreload" crossorigin href="./assets/carShapes-Cwmx6WPj.js">
-  <link rel="modulepreload" crossorigin href="./assets/terminal-BYfb3v17.js">
+  <link rel="modulepreload" crossorigin href="./assets/carShapes-B0pHrlTi.js">
+  <link rel="modulepreload" crossorigin href="./assets/models-Dlc_DTg9.js">
+  <link rel="modulepreload" crossorigin href="./assets/terminal-87MfTzHN.js">
   <link rel="stylesheet" crossorigin href="./assets/main-BdD-Y9Q0.css">
 </head>
 <body>
@@ -44,6 +53,7 @@
   <div id="loading" role="status" aria-live="polite">
     <div class="lu-l-title">LA UNIÓN</div>
     <div class="lu-l-sub">Mundo abierto · Hecho por Be Digital</div>
+    <button type="button" class="lu-l-play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Jugar</span></button>
     <div class="lu-l-bar"><i></i></div>
     <div class="lu-l-row"><span class="lu-l-msg">Preparando…</span><b class="lu-l-pct">0%</b></div>
     <div class="lu-l-tip"></div>
@@ -62,17 +72,30 @@
       var B = window.__luBoot = { p: 0, got: 0, total: 0, files: 0, filesDone: 0, label: 'Descargando el mapa…' };
       B.ready = new Promise(function (r) { B.markReady = r; }); // src/boot/defer.js
       var mb = function (b) { return (b / 1048576).toFixed(1).replace('.', ','); };
+      var play = root.querySelector('.lu-l-play'), playTxt = play.querySelector('span');
       B.set = function (p, label) {
         B.p = Math.max(B.p, Math.min(1, p)); if (label) B.label = label;
         bar.style.transform = 'scaleX(' + B.p.toFixed(3) + ')'; pct.textContent = Math.round(B.p * 100) + '%'; msg.textContent = B.label;
+        if (B.wantPlay) playTxt.textContent = 'Entrando… ' + Math.round(B.p * 100) + '%';
       };
+      // Jugar while loading: remember it and enter as soon as the world is ready (src/main.js)
+      B.wantPlay = false;
+      B.play = function () {
+        if (B.wantPlay) return; B.wantPlay = true; B.wantPlayAt = performance.now();
+        play.classList.add('lu-wait'); play.setAttribute('aria-disabled', 'true'); B.set(B.p);
+        if (B.onPlay) B.onPlay();
+      };
+      play.addEventListener('click', B.play);
+      addEventListener('keydown', function (e) { if ((e.code === 'Enter' || e.code === 'NumpadEnter') && document.getElementById('loading') && !B.wantPlay) { e.preventDefault(); B.play(); } }, true);
+      setTimeout(function () { try { play.focus({ preventScroll: true }); } catch (e) { /* ignore */ } }, 30);
       B.fail = function (text) {
         var e = document.createElement('div'); e.className = 'lu-l-err';
         e.innerHTML = 'No se pudo cargar el juego: ' + String(text).replace(/</g, '&lt;') + '<br><button type="button">Reintentar</button>';
         e.querySelector('button').onclick = function () { location.reload(); };
         root.appendChild(e); msg.textContent = 'Error';
       };
-      function dl(url, size) {
+      B.bytes = {}; // Q1: the raw bytes too, copied to the world build workers (src/world/worker-client.js)
+      function dl(url, size, key) {
         return fetch(url).then(function (r) {
           if (!r.ok) throw new Error(url + ' ' + r.status);
           if (!r.body || !window.TextDecoder) return r.text().then(function (t) { B.got += size; tick(); return t; });
@@ -84,6 +107,7 @@
                 n = Math.max(n, size); count();
                 var u = new Uint8Array(parts.reduce(function (a, p) { return a + p.length; }, 0)), o = 0;
                 parts.forEach(function (p) { u.set(p, o); o += p.length; });
+                if (key) B.bytes[key] = u;
                 return new TextDecoder().decode(u);
               }
               parts.push(s.value); n += s.value.length; count(); return pump();
@@ -101,7 +125,7 @@
           if (!man || man.pack !== 1) return null; // no pack (dev without build step): src/boot/load.js falls back to the source JSON
           var out = {};
           Object.keys(man.files).forEach(function (k) { B.total += man.files[k].bytes; B.files++; });
-          Object.keys(man.files).forEach(function (k) { var f = man.files[k]; out[k] = dl('pack/' + f.file + '?v=' + f.hash, f.bytes); });
+          Object.keys(man.files).forEach(function (k) { var f = man.files[k]; out[k] = dl('pack/' + f.file + '?v=' + f.hash, f.bytes, k); });
           return out;
         });
     })();
