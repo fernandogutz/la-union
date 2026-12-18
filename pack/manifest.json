@@ -1,16 +1,16 @@
 {
  "pack": 1,
- "generated": "2026-12-18T02:49:13.695Z",
+ "generated": "2026-12-18T03:42:14.631Z",
  "files": {
   "map": {
    "file": "map.pk.json",
-   "bytes": 3101709,
-   "hash": "75a818787967",
-   "srcHash": "050f1131fdfc",
+   "bytes": 3101810,
+   "hash": "edca8d268e90",
+   "srcHash": "a63847b889b0",
    "dropKey": "{\"buildings\":[\"reg\",\"h_src\",\"road_clear\",\"sv_move\",\"sv_moved\",\"split_from_blob\",\"split_of\",\"dropped\",\"src\"],\"roads\":[\"surface_osm\",\"surface_src\",\"name_sv_old\",\"sv_rename\",\"w_pre_sv\",\"surface_hf\",\"surface_auto\",\"oneway_osm\",\"sv_corner\",\"sv_connect\",\"sv_of\",\"w_osm\",\"sv_delete\",\"highway_osm\",\"surface_lock\",\"dual_merged\",\"sv_split_of\",\"sv_add\",\"join_end\",\"join_start\",\"strip_trimmed\"]}",
-   "gzip": 663625,
-   "srcBytes": 6146691,
-   "srcGzip": 1171492
+   "gzip": 663675,
+   "srcBytes": 6146796,
+   "srcGzip": 1171546
   },
   "specs": {
    "file": "specs.pk.json",
@@ -35,8 +35,8 @@
   "landmarks": {
    "file": "landmarks.json",
    "bytes": 217560,
-   "hash": "ca4125293113",
-   "key": "5313813482f8"
+   "hash": "85d248e49d60",
+   "key": "5c67791f78b6"
   }
  }
 }
