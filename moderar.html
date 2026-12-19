@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Moderar apodos — La Unión</title>
+  <title>Moderar — La Unión</title>
   <style>
     :root { color-scheme: light; --bg: #fbf6ee; --card: #fff; --ink: #2b2420; --mut: #7a6d63; --line: #eadfd2; --acc: #e2673d; --red: #d64545; --green: #3e9b5f; }
     * { box-sizing: border-box; }
@@ -25,19 +25,21 @@
     td.n { text-align: right; font-variant-numeric: tabular-nums; }
     td .acts { display: flex; gap: 6px; justify-content: flex-end; flex-wrap: wrap; }
     td .acts button { padding: 6px 10px; font-size: 12.5px; }
+    td a { color: var(--acc); }
+    .tag.act { background: #fff1e0; color: #b4541f; } .tag.bad { background: #fbe3df; color: var(--red); }
     .tag { display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 11px; font-weight: 700; background: #f3ece2; color: var(--mut); margin-left: 4px; }
     .tag.hid { background: #fbe3df; color: var(--red); } .tag.mod { background: #f4ecff; color: #5b3a99; } .tag.g { background: #e6f6ea; color: var(--green); }
     .msg { min-height: 20px; margin: 8px 0 0; font-size: 13px; color: var(--mut); } .msg.bad { color: var(--red); } .msg.good { color: var(--green); }
     .help { font-size: 13px; color: var(--mut); } .help b { color: var(--ink); }
     @media (max-width: 640px) { th.opt, td.opt { display: none; } }
   </style>
-  <script type="module" crossorigin src="./assets/moderar-CnCVBRgQ.js"></script>
+  <script type="module" crossorigin src="./assets/moderar-CRL1RD6_.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
 </head>
 <body>
   <main>
-    <h1>Moderar apodos</h1>
-    <p class="sub">Ranking del juego de La Unión. Solo para Be Digital: necesitas el token de servicio.</p>
+    <h1>Moderar</h1>
+    <p class="sub">Apodos del ranking, moderadores del juego y registro de lo que hacen. Solo para Be Digital: necesitas el token de servicio.</p>
     <section class="card" id="login">
       <div class="row"><input class="grow" type="password" id="token" placeholder="Pega aquí el token de servicio" autocomplete="off" spellcheck="false"><button class="pri" id="enter">Entrar</button></div>
       <p class="help">El token se guarda solo en esta pestaña (sessionStorage) y se borra al cerrarla o con <b>Salir</b>. Nunca lo compartas.</p>
@@ -51,6 +53,17 @@
       </div>
       <div class="card"><div id="stats" class="help"></div><div style="overflow-x:auto"><table><thead><tr><th>Apodo</th><th class="n">Semana</th><th class="n opt">Histórico</th><th class="opt">Creado</th><th></th></tr></thead><tbody id="rows"></tbody></table></div></div>
       <div class="card"><h3 style="margin:0 0 8px;font-size:16px">Apodos bloqueados</h3><div id="blocked" class="help">—</div></div>
+      <div class="card" id="mods">
+        <h3 style="margin:0 0 4px;font-size:16px">Moderadores del juego</h3>
+        <p class="help">Ven el botón <b>Moderación</b> en el juego (con su cuenta de Google): despejar vehículos, reiniciar buses, reparar mobiliario, silenciar y expulsar. Una entrada puede ser un <b>correo exacto</b> (ana@gmail.com), una <b>parte local</b> terminada en @ (fgfgapps@ = cualquier correo que empiece así) o un <b>apodo protegido</b> con Google (un apodo sin cuenta no sirve). El cambio rige en ~10 min (cuando el juego renueva el permiso).</p>
+        <div class="row"><input class="grow" id="modEntry" placeholder="correo, parte@ o apodo" autocomplete="off" spellcheck="false"><input class="grow" id="modNote" placeholder="nota (opcional)"><button class="pri" id="modAdd">Agregar</button></div>
+        <div id="modList" class="help" style="margin-top:8px">—</div>
+      </div>
+      <div class="card" id="audit">
+        <div class="row" style="justify-content:space-between"><h3 style="margin:0;font-size:16px">Registro de moderación</h3><button id="auditReload">Actualizar</button></div>
+        <p class="help">Todo lo que hacen los moderadores en la sala (y los intentos sin permiso): quién, qué, dónde y cuándo.</p>
+        <div style="overflow-x:auto"><table><thead><tr><th>Cuándo</th><th>Quién</th><th>Qué</th><th class="opt">Dónde</th><th>Detalle</th></tr></thead><tbody id="auditRows"></tbody></table></div>
+      </div>
     </section>
   </main>
 </body>
