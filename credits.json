@@ -49,6 +49,13 @@
       "text": "© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA",
       "license": "Copernicus DEM licence",
       "url": "https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model"
+    },
+    {
+      "name": "Lucide",
+      "what": "Íconos de la interfaz (HUD, menú, celular, ranking, multijugador, onboarding)",
+      "text": "© Lucide Contributors 2022 · partes © Cole Bemis 2013-2022 (Feather, MIT)",
+      "license": "ISC",
+      "url": "https://lucide.dev/license"
     }
   ]
 }
