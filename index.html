@@ -32,23 +32,31 @@
     #loading .lu-l-play svg { width: 18px; height: 18px; }
     #loading .lu-l-play:hover, #loading .lu-l-play:focus-visible { transform: translateY(-2px) scale(1.03); outline: none; }
     #loading .lu-l-play.lu-wait { background: rgba(255,255,255,.88); cursor: default; transform: none; }
-    #loading .lu-l-play + .lu-l-bar { margin-top: 26px; }
+    #loading .lu-l-play + .lu-l-bar, #loading .lu-l-modes + .lu-l-bar { margin-top: 26px; }
+    /* MP por defecto (18-12): "Jugar con todos" (principal) / "Jugar solo" (secundario); ?mp=0 = solo "Jugar" */
+    #loading .lu-l-modes { display: flex; flex-direction: column; align-items: center; }
+    #loading .lu-l-modes .lu-l-play { margin-top: 30px; padding: 14px 38px; }
+    #loading .lu-l-solo { margin-top: 10px; font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #fff;
+      background: rgba(255,255,255,.14); border: 1.5px solid rgba(255,255,255,.4); border-radius: 999px; padding: 8px 26px; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+    #loading .lu-l-solo:hover, #loading .lu-l-solo:focus-visible { background: rgba(255,255,255,.24); outline: none; }
+    #loading .lu-l-solo.lu-wait { opacity: .4; cursor: default; }
+    #loading .lu-l-count { margin-top: 8px; font-size: 13px; color: rgba(222,228,232,.8); min-height: 17px; }
     #loading .lu-l-err { margin-top: 18px; color: #ff9a8f; font-size: 14px; max-width: 460px; }
     #loading .lu-l-err button { margin-top: 10px; font: 700 15px inherit; color: #10202c; background: #ffc845; border: 0; border-radius: 99px; padding: 9px 26px; }
   </style>
-  <script type="module" crossorigin src="./assets/main-CjySS4f2.js"></script>
+  <script type="module" crossorigin src="./assets/main-B9qvBMzB.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-CmsKOCeN.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-LWa5YCaH.js">
-  <link rel="modulepreload" crossorigin href="./assets/cells-BQclV_rt.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-BgQGeul-.js">
+  <link rel="modulepreload" crossorigin href="./assets/cells-tLwRQCQi.js">
   <link rel="modulepreload" crossorigin href="./assets/knobs-D8su2l8r.js">
-  <link rel="modulepreload" crossorigin href="./assets/carShapes-DDJRZWwm.js">
-  <link rel="modulepreload" crossorigin href="./assets/models-Cwmq2l6h.js">
-  <link rel="modulepreload" crossorigin href="./assets/car-models-CHhSWVDC.js">
-  <link rel="modulepreload" crossorigin href="./assets/outfits-9UOgu8q-.js">
+  <link rel="modulepreload" crossorigin href="./assets/carShapes-DmJjkj4G.js">
+  <link rel="modulepreload" crossorigin href="./assets/models-P_LFbFNd.js">
+  <link rel="modulepreload" crossorigin href="./assets/car-models-dabbSJWx.js">
+  <link rel="modulepreload" crossorigin href="./assets/outfits-BLChKzy0.js">
   <link rel="modulepreload" crossorigin href="./assets/foot-DXhBjONg.js">
-  <link rel="modulepreload" crossorigin href="./assets/terminal-ndbmBHyk.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-DQpm_U6K.css">
+  <link rel="modulepreload" crossorigin href="./assets/terminal-DPJ86kEZ.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-Cw5z7Dmx.css">
 </head>
 <body>
   <canvas id="game"></canvas>
@@ -56,7 +64,11 @@
   <div id="loading" role="status" aria-live="polite">
     <div class="lu-l-title">LA UNIÓN</div>
     <div class="lu-l-sub">Mundo abierto · Hecho por Be Digital</div>
-    <button type="button" class="lu-l-play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Jugar</span></button>
+    <div class="lu-l-modes">
+      <button type="button" class="lu-l-play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Jugar</span></button>
+      <button type="button" class="lu-l-solo" hidden>Jugar solo</button>
+      <div class="lu-l-count"></div>
+    </div>
     <div class="lu-l-bar"><i></i></div>
     <div class="lu-l-row"><span class="lu-l-msg">Preparando…</span><b class="lu-l-pct">0%</b></div>
     <div class="lu-l-tip"></div>
@@ -75,7 +87,22 @@
       var B = window.__luBoot = { p: 0, got: 0, total: 0, files: 0, filesDone: 0, label: 'Descargando el mapa…' };
       B.ready = new Promise(function (r) { B.markReady = r; }); // src/boot/defer.js
       var mb = function (b) { return (b / 1048576).toFixed(1).replace('.', ','); };
-      var play = root.querySelector('.lu-l-play'), playTxt = play.querySelector('span');
+      var play = root.querySelector('.lu-l-play'), playTxt = play.querySelector('span'), solo = root.querySelector('.lu-l-solo');
+      // MP por defecto (18-12): sin parámetro el título ofrece "Jugar con todos" (principal) y "Jugar solo"; se recuerda la
+      // elección (lu-mp-mode). ?mp=0 = solo (no se carga nada del multijugador); ?mp=1 = con todos. src/boot/mpChoice.js
+      var mpq = null; try { mpq = new URLSearchParams(location.search).get('mp'); } catch (e) { /* ignore */ }
+      var pref = null; try { pref = localStorage.getItem('lu-mp-mode'); } catch (e) { /* ignore */ }
+      B.mpParam = mpq === '0' || mpq === '1' ? mpq : null;
+      B.mpOffer = B.mpParam !== '0';
+      B.mpPref = B.mpParam === '1' ? 'all' : B.mpParam === '0' ? 'solo' : pref === 'solo' ? 'solo' : 'all';
+      B.mpMode = null; // set when Jugar is pressed (here or in src/ui/title.js)
+      B.setMpMode = function (m) {
+        m = B.mpParam === '0' ? 'solo' : B.mpParam === '1' ? 'all' : m === 'solo' ? 'solo' : 'all';
+        B.mpMode = m;
+        if (!B.mpParam) { B.mpPref = m; try { localStorage.setItem('lu-mp-mode', m); } catch (e) { /* ignore */ } }
+        return m;
+      };
+      if (B.mpOffer) { playTxt.textContent = 'Jugar con todos'; if (B.mpParam !== '1') solo.hidden = false; }
       B.set = function (p, label) {
         B.p = Math.max(B.p, Math.min(1, p)); if (label) B.label = label;
         bar.style.transform = 'scaleX(' + B.p.toFixed(3) + ')'; pct.textContent = Math.round(B.p * 100) + '%'; msg.textContent = B.label;
@@ -83,14 +110,20 @@
       };
       // Jugar while loading: remember it and enter as soon as the world is ready (src/main.js)
       B.wantPlay = false;
-      B.play = function () {
+      B.play = function (m) {
         if (B.wantPlay) return; B.wantPlay = true; B.wantPlayAt = performance.now();
-        play.classList.add('lu-wait'); play.setAttribute('aria-disabled', 'true'); B.set(B.p);
+        B.setMpMode(m === 'solo' || m === 'all' ? m : B.mpPref);
+        var b = B.mpMode === 'solo' && !solo.hidden ? solo : play;
+        b.classList.add('lu-wait'); b.setAttribute('aria-disabled', 'true');
+        (b === play ? solo : play).style.display = 'none';
+        if (b === solo) playTxt = solo;
+        B.set(B.p);
         if (B.onPlay) B.onPlay();
       };
-      play.addEventListener('click', B.play);
+      play.addEventListener('click', function () { B.play('all'); });
+      solo.addEventListener('click', function () { B.play('solo'); });
       addEventListener('keydown', function (e) { if ((e.code === 'Enter' || e.code === 'NumpadEnter') && document.getElementById('loading') && !B.wantPlay) { e.preventDefault(); B.play(); } }, true);
-      setTimeout(function () { try { play.focus({ preventScroll: true }); } catch (e) { /* ignore */ } }, 30);
+      setTimeout(function () { try { (B.mpPref === 'solo' && !solo.hidden ? solo : play).focus({ preventScroll: true }); } catch (e) { /* ignore */ } }, 30);
       B.fail = function (text) {
         var e = document.createElement('div'); e.className = 'lu-l-err';
         e.innerHTML = 'No se pudo cargar el juego: ' + String(text).replace(/</g, '&lt;') + '<br><button type="button">Reintentar</button>';
