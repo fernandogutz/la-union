@@ -33,7 +33,7 @@
     .help { font-size: 13px; color: var(--mut); } .help b { color: var(--ink); }
     @media (max-width: 640px) { th.opt, td.opt { display: none; } }
   </style>
-  <script type="module" crossorigin src="./assets/moderar-CRL1RD6_.js"></script>
+  <script type="module" crossorigin src="./assets/moderar-r3cepvDf.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
 </head>
 <body>
@@ -58,6 +58,11 @@
         <p class="help">Ven el botón <b>Moderación</b> en el juego (con su cuenta de Google): despejar vehículos, reiniciar buses, reparar mobiliario, silenciar y expulsar. Una entrada puede ser un <b>correo exacto</b> (ana@gmail.com), una <b>parte local</b> terminada en @ (fgfgapps@ = cualquier correo que empiece así) o un <b>apodo protegido</b> con Google (un apodo sin cuenta no sirve). El cambio rige en ~10 min (cuando el juego renueva el permiso).</p>
         <div class="row"><input class="grow" id="modEntry" placeholder="correo, parte@ o apodo" autocomplete="off" spellcheck="false"><input class="grow" id="modNote" placeholder="nota (opcional)"><button class="pri" id="modAdd">Agregar</button></div>
         <div id="modList" class="help" style="margin-top:8px">—</div>
+      </div>
+      <div class="card" id="dmrep">
+        <div class="row" style="justify-content:space-between"><h3 style="margin:0;font-size:16px">Mensajes reportados</h3><button id="dmReload">Actualizar</button></div>
+        <p class="help">Conversaciones privadas entre amigos que alguien reportó (celular → Mensajes → bandera). La conversación la guarda el servidor (últimos 30 mensajes), no el que reporta. <b>Pausar mensajes</b>: no puede escribir ni pedir amistad por 24 h o 7 días (queda en el registro).</p>
+        <div id="dmList" class="help">—</div>
       </div>
       <div class="card" id="audit">
         <div class="row" style="justify-content:space-between"><h3 style="margin:0;font-size:16px">Registro de moderación</h3><button id="auditReload">Actualizar</button></div>
