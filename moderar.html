@@ -33,7 +33,7 @@
     .help { font-size: 13px; color: var(--mut); } .help b { color: var(--ink); }
     @media (max-width: 640px) { th.opt, td.opt { display: none; } }
   </style>
-  <script type="module" crossorigin src="./assets/moderar-r3cepvDf.js"></script>
+  <script type="module" crossorigin src="./assets/moderar-DTdh2NQh.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
 </head>
 <body>
@@ -63,6 +63,12 @@
         <div class="row" style="justify-content:space-between"><h3 style="margin:0;font-size:16px">Mensajes reportados</h3><button id="dmReload">Actualizar</button></div>
         <p class="help">Conversaciones privadas entre amigos que alguien reportó (celular → Mensajes → bandera). La conversación la guarda el servidor (últimos 30 mensajes), no el que reporta. <b>Pausar mensajes</b>: no puede escribir ni pedir amistad por 24 h o 7 días (queda en el registro).</p>
         <div id="dmList" class="help">—</div>
+      </div>
+      <div class="card" id="xfer">
+        <div class="row" style="justify-content:space-between"><h3 style="margin:0;font-size:16px">Transferencias</h3><div class="row"><input type="search" id="xferQ" placeholder="Filtrar por apodo…" style="padding:6px 10px"><button id="xferReload">Actualizar</button></div></div>
+        <p class="help">Plata DEL JUEGO que se mandan los jugadores con cuenta (celular → Banco). No es dinero real. <b>Revertir</b>: le devuelve la plata a quien la mandó y se la quita a quien la recibió (si ya la gastó, se revierte lo que le quede: «parcial»). Pide un motivo y queda en el registro.</p>
+        <p class="help" id="xferStats"></p>
+        <div style="overflow-x:auto"><table><thead><tr><th>Cuándo</th><th>De → Para</th><th class="n">Monto</th><th class="opt">Mensaje</th><th></th></tr></thead><tbody id="xferRows"></tbody></table></div>
       </div>
       <div class="card" id="audit">
         <div class="row" style="justify-content:space-between"><h3 style="margin:0;font-size:16px">Registro de moderación</h3><button id="auditReload">Actualizar</button></div>
