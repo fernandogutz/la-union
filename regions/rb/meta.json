@@ -1,0 +1,76 @@
+{
+ "id": "rb",
+ "name": "Río Bueno",
+ "origin": {
+  "lat": -40.3335,
+  "lon": -72.957
+ },
+ "offset": [
+  10625.0,
+  4266.0
+ ],
+ "bounds": {
+  "minX": -2000,
+  "maxX": 2000,
+  "minZ": -1500,
+  "maxZ": 1800
+ },
+ "spawn": {
+  "at": [
+   -0.8,
+   76.1
+  ],
+  "road": "Independencia",
+  "heading": 91.2
+ },
+ "entries": [
+  {
+   "id": "lu",
+   "from": "La Unión",
+   "via": "Ruta 210 -> Cruce Los Tambores (sobre la Ruta 5) -> Ruta T-716 (ref T-71) -> puente Nuevo Acceso Río Bueno",
+   "road": "Ruta T-716",
+   "near": [
+    -1995,
+    -1344
+   ],
+   "km": 13,
+   "at": [
+    -1969.2,
+    -1346.5
+   ],
+   "heading": 91.3
+  }
+ ],
+ "terminal": {
+  "name": "Terminal de Buses de Rio Bueno",
+  "osm": "node/1391122787",
+  "at": [
+   459.5,
+   -16.1
+  ],
+  "src": "OSM amenity=bus_station + public_transport=station (punto, sin polígono); posición real a confirmar con Street View en H3",
+  "poi": 1,
+  "building": 8371,
+  "curb": {
+   "at": [
+    459.8,
+    -30.0
+   ],
+   "road": "Esmeralda",
+   "heading": 271.2
+  }
+ },
+ "bridges": [
+  {
+   "name": "Nuevo Acceso Río Bueno",
+   "osm": "way/489688605",
+   "over": "Río Bueno",
+   "note": "entrada desde La Unión (norte del río)"
+  },
+  {
+   "name": "Beauchef",
+   "osm": "way/134768621",
+   "note": "puente corto al sur del centro (OSM bridge=yes, layer 5)"
+  }
+ ]
+}

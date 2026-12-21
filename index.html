@@ -51,25 +51,25 @@
     #loading .lu-l-err { margin-top: 18px; color: #ff9a8f; font-size: 14px; max-width: 460px; }
     #loading .lu-l-err button { margin-top: 10px; font: 700 15px inherit; color: #10202c; background: #ffc845; border: 0; border-radius: 99px; padding: 9px 26px; }
   </style>
-  <script type="module" crossorigin src="./assets/main-T1qwyDCi.js"></script>
+  <script type="module" crossorigin src="./assets/main-XCd_DKmu.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-CmsKOCeN.js">
   <link rel="modulepreload" crossorigin href="./assets/core-B91yOBNu.js">
   <link rel="modulepreload" crossorigin href="./assets/viral-rules-Ccu35FVE.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-nTZWxf3r.js">
-  <link rel="modulepreload" crossorigin href="./assets/BufferGeometryUtils-CmpfSYp3.js">
-  <link rel="modulepreload" crossorigin href="./assets/carShapes-DmESSlWP.js">
-  <link rel="modulepreload" crossorigin href="./assets/car-models-BlI9yOhy.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-DXGUAaEE.js">
+  <link rel="modulepreload" crossorigin href="./assets/BufferGeometryUtils-qlbgNZ3r.js">
+  <link rel="modulepreload" crossorigin href="./assets/carShapes-DzEtyhdh.js">
+  <link rel="modulepreload" crossorigin href="./assets/car-models-DjLDtM3T.js">
   <link rel="modulepreload" crossorigin href="./assets/knobs-1svc25ya.js">
   <link rel="modulepreload" crossorigin href="./assets/ranking-Bp7CUI0I.js">
   <link rel="modulepreload" crossorigin href="./assets/casas-layout-DToqsjUo.js">
-  <link rel="modulepreload" crossorigin href="./assets/poses-casa-CTv1eE-9.js">
-  <link rel="modulepreload" crossorigin href="./assets/ground-tex-BINlBj3_.js">
-  <link rel="modulepreload" crossorigin href="./assets/foot-DKW2wF2p.js">
-  <link rel="modulepreload" crossorigin href="./assets/cells-GFQjx46-.js">
-  <link rel="modulepreload" crossorigin href="./assets/models-DXD6Sv_3.js">
-  <link rel="modulepreload" crossorigin href="./assets/signs-DAN3Rx0B.js">
-  <link rel="modulepreload" crossorigin href="./assets/inpadel-B9QeJXzW.js">
+  <link rel="modulepreload" crossorigin href="./assets/poses-casa-Cx7PrV5h.js">
+  <link rel="modulepreload" crossorigin href="./assets/ground-tex-DlKjzbD1.js">
+  <link rel="modulepreload" crossorigin href="./assets/foot-B8VRd2Qd.js">
+  <link rel="modulepreload" crossorigin href="./assets/cells-lQE0cKFi.js">
+  <link rel="modulepreload" crossorigin href="./assets/models-BvZFokqU.js">
+  <link rel="modulepreload" crossorigin href="./assets/signs-CaG42j9w.js">
+  <link rel="modulepreload" crossorigin href="./assets/inpadel-Dqe8saEj.js">
   <link rel="stylesheet" crossorigin href="./assets/poses-casa-DN5M3z8t.css">
   <link rel="stylesheet" crossorigin href="./assets/main-CyAUs0ly.css">
 </head>
@@ -168,15 +168,25 @@
       }
       function tick() {
         if (!B.total) return;
-        B.set(0.68 * B.got / B.total, 'Descargando el mapa… ' + mb(B.got) + ' de ' + mb(B.total) + ' MB');
+        B.set(0.68 * B.got / B.total, (B.arriving ? 'Llegando a ' + B.arriving + '… ' : 'Descargando el mapa… ') + mb(B.got) + ' de ' + mb(B.total) + ' MB');
       }
-      B.set(0.01, 'Descargando el mapa…');
-      B.data = fetch('pack/manifest.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+      // Ampliar mapa H0: llegando de un viaje entre regiones (src/game/travel.js) -> "Llegando a Río Bueno…"
+      try { var tv = JSON.parse(sessionStorage.getItem('lu-travel') || 'null'); sessionStorage.removeItem('lu-travel'); if (tv && Date.now() - tv.at < 60000 && typeof tv.name === 'string') B.arriving = tv.name.slice(0, 40); } catch (e) { /* ignore */ }
+      B.set(0.01, B.arriving ? 'Llegando a ' + B.arriving + '…' : 'Descargando el mapa…');
+      // Ampliar mapa H0 (21-12): ?r=<id> = otra región (src/world/regions.js): su pack vive en regions/<id>/pack/. Falta,
+      // o una región sin pack publicado, = La Unión de siempre (pack/). src/world/region.js decide lo mismo en el bundle.
+      var rg = null; try { rg = (new URLSearchParams(location.search).get('r') || '').toLowerCase(); } catch (e) { /* ignore */ }
+      B.region = /^[a-z0-9]{1,8}$/.test(rg || '') && rg !== 'lu' ? rg : 'lu';
+      var dir = B.region === 'lu' ? '' : 'regions/' + B.region + '/';
+      B.dataDir = dir;
+      var getMan = function (d) { return fetch(d + 'pack/manifest.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); };
+      B.data = getMan(dir)
+        .then(function (man) { if (man || !dir) return man; dir = ''; B.region = 'lu'; B.dataDir = ''; return getMan(''); }) // región sin pack: La Unión
         .then(function (man) {
           if (!man || man.pack !== 1) return null; // no pack (dev without build step): src/boot/load.js falls back to the source JSON
           var out = {};
           Object.keys(man.files).forEach(function (k) { B.total += man.files[k].bytes; B.files++; });
-          Object.keys(man.files).forEach(function (k) { var f = man.files[k]; out[k] = dl('pack/' + f.file + '?v=' + f.hash, f.bytes, k); });
+          Object.keys(man.files).forEach(function (k) { var f = man.files[k]; out[k] = dl(dir + 'pack/' + f.file + '?v=' + f.hash, f.bytes, k); });
           return out;
         });
     })();
