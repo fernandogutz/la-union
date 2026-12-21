@@ -1,6 +1,6 @@
 {
  "pack": 1,
- "generated": "2026-12-21T01:47:08.167Z",
+ "generated": "2026-12-21T02:13:39.113Z",
  "files": {
   "map": {
    "file": "map.pk.json",
@@ -34,9 +34,9 @@
   },
   "landmarks": {
    "file": "landmarks.json",
-   "bytes": 224556,
-   "hash": "34f7115f1169",
-   "key": "4ae6f1af4018"
+   "bytes": 224063,
+   "hash": "c19d9f08b315",
+   "key": "c03379db60dd"
   }
  }
 }
