@@ -1,0 +1,68 @@
+{
+ "id": "r210",
+ "name": "Ruta 210",
+ "origin": {
+  "lat": -40.31674,
+  "lon": -73.013829
+ },
+ "offset": [
+  5800.0,
+  2400.0
+ ],
+ "bounds": {
+  "minX": -3150,
+  "maxX": 3100,
+  "minZ": -1500,
+  "maxZ": 950
+ },
+ "spawn": {
+  "at": [
+   4.4,
+   25.2
+  ],
+  "road": "Ruta 210",
+  "heading": 286.6
+ },
+ "entries": [
+  {
+   "id": "lu",
+   "from": "La Unión",
+   "via": "Ruta 210 (sale de La Unión por Ricardo Boettcher -> Ruta 210 al SE)",
+   "road": "Ruta 210",
+   "near": [
+    -2840,
+    -1021
+   ],
+   "km": 3.8,
+   "at": [
+    -2840.0,
+    -1021.0
+   ],
+   "heading": 113.3
+  },
+  {
+   "id": "rb",
+   "from": "Río Bueno",
+   "via": "Ruta T-716 (sale de Río Bueno al NO por el puente Nuevo Acceso)",
+   "road": "Ruta T-716",
+   "near": [
+    2800,
+    518
+   ],
+   "km": 2.9,
+   "at": [
+    2800.0,
+    517.9
+   ],
+   "heading": 271.3
+  }
+ ],
+ "corridor": {
+  "axis_km": 6.1,
+  "seams": {
+   "lu": "global x 2850-2960",
+   "rb": "global x 8600-8700"
+  }
+ },
+ "next": "Puerto Trumao (reportes r_0mxwxwgxl1766e680eaec y r_0mxwxuc5ud6fe2ed5b432): queda al PONIENTE de La Unión por la Ruta T-800 (~25 km), del lado opuesto a este corredor; va como región carretera aparte (r800) desde la franja de la T-800 de La Unión."
+}
