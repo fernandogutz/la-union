@@ -44,17 +44,42 @@
  "terminal": {
   "name": "Terminal de Buses de Rio Bueno",
   "osm": "node/1391122787",
+  "addr": "Esmeralda 1481 (esquina Joaquín Prieto)",
   "at": [
-   459.5,
-   -16.1
+   458.25,
+   -9.63
   ],
-  "src": "OSM amenity=bus_station + public_transport=station (punto, sin polígono); posición real a confirmar con Street View en H3",
+  "src": "H3 (21-12): Street View feb/jul-2025 + satélite 2026 (solo mirados). Corrida de locales de madera sobre Esmeralda (Turbus, Starken, Pullman Go), techumbre de andenes atrás y patio de buses con la nariz al andén; acceso por Joaquín Prieto (portón al N, acceso con caseta y vuelta al S). `at` = centro del andén. El nodo OSM (459,5, -16,1) quedaba dentro del edificio.",
+  "anden": [
+   [
+    428.6,
+    -12.6
+   ],
+   [
+    489.7,
+    -11.3
+   ]
+  ],
+  "bahia": {
+   "at": [
+    462.16,
+    -5.15
+   ],
+   "heading": 268.8
+  },
+  "patio": {
+   "from": "Joaquín Prieto",
+   "acceso": [
+    506.5,
+    32.5
+   ]
+  },
   "poi": 1,
-  "building": 8371,
+  "building": null,
   "curb": {
    "at": [
-    459.8,
-    -30.0
+    458.7,
+    -30.1
    ],
    "road": "Esmeralda",
    "heading": 271.2
