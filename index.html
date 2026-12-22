@@ -2,6 +2,45 @@
 <html lang="es">
 <head>
   <meta charset="utf-8" />
+  <script id="lu-visit">
+    // Contador de visitas (21-12, fb-visitas): UN beacon por carga de página, ANTES de bajar el juego (Three, mapa), sin
+    // muestreo. Sin datos personales ni IP: id de visitante aleatorio (localStorage 'lu-vid'; sin localStorage va sin id),
+    // primera visita, dispositivo grueso, dominio de origen, región (?r) y sha del build. vite.config.js (visitHtml)
+    // reemplaza __LU_VISIT_API__ (VITE_REPORT_API; vacío en `vite` de desarrollo = nada se manda) y __LU_BUILD_SHA__.
+    // ?tel=0 apaga; ?qa=1 y navegadores automatizados (navigator.webdriver) no cuentan salvo ?tel=1. Worker: POST /v.
+    // Test: src/boot/test/visit.test.mjs (corre ESTE script en un sandbox).
+    (function () {
+      var API = "https://api-launion.bedigital.cl", SHA = "08f43798";
+      try {
+        var q = new URLSearchParams(location.search), nav = navigator, ua = String(nav.userAgent || '');
+        if (!/^https?:\/\/[^_]+$/.test(API) || q.get('tel') === '0') return;
+        if ((q.get('qa') === '1' || nav.webdriver) && q.get('tel') !== '1') return;
+        var id = null, n = 0;
+        try {
+          var ls = localStorage;
+          id = ls.getItem('lu-vid');
+          if (!/^[a-f0-9]{16}$/.test(id || '')) {
+            var old = false; // ya jugaba antes del contador: tiene otras claves lu-* -> no es visita nueva
+            for (var i = 0; i < ls.length; i++) if (/^lu-/.test(ls.key(i) || '')) { old = true; break; }
+            var a = new Uint8Array(8); crypto.getRandomValues(a);
+            id = ''; for (var j = 0; j < 8; j++) id += (a[j] < 16 ? '0' : '') + a[j].toString(16);
+            ls.setItem('lu-vid', id);
+            if (ls.getItem('lu-vid') !== id) id = null; else n = old ? 0 : 1;
+          }
+        } catch (e) { id = null; n = 0; }
+        var d = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && (nav.maxTouchPoints || 0) > 1) ? 'ios' : /Android/i.test(ua) ? 'android' : 'desktop';
+        var ref = '';
+        try { if (document.referrer) { var h = new URL(document.referrer).hostname.toLowerCase(); if (h !== location.hostname) ref = h.replace(/^(www|m|l|lm|mobile)\./, ''); } } catch (e) { ref = ''; }
+        if (!ref) ref = /Instagram/.test(ua) ? 'instagram.com' : /FBAN|FBAV|FB_IAB/.test(ua) ? 'facebook.com' : /musical_ly|TikTok|BytedanceWebview/i.test(ua) ? 'tiktok.com' : '';
+        var r = (q.get('r') || '').toLowerCase(); if (!/^[a-z0-9]{1,8}$/.test(r)) r = 'lu';
+        var body = JSON.stringify(id ? { v: 1, id: id, n: n, d: d, ref: ref, r: r, b: SHA } : { v: 1, n: 0, d: d, ref: ref, r: r, b: SHA });
+        var url = API.replace(/\/+$/, '') + '/v';
+        var sent = false;
+        try { sent = !!(nav.sendBeacon && nav.sendBeacon(url, body)); } catch (e) { sent = false; }
+        if (!sent && window.fetch) fetch(url, { method: 'POST', body: body, keepalive: true, credentials: 'omit', headers: { 'content-type': 'text/plain' } }).catch(function () {});
+      } catch (e) { /* nunca rompe la carga */ }
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#0c151f" />
   <!-- actualización automática (19-12): que el navegador no reuse un index.html viejo (src/boot/version.js) -->
@@ -51,26 +90,26 @@
     #loading .lu-l-err { margin-top: 18px; color: #ff9a8f; font-size: 14px; max-width: 460px; }
     #loading .lu-l-err button { margin-top: 10px; font: 700 15px inherit; color: #10202c; background: #ffc845; border: 0; border-radius: 99px; padding: 9px 26px; }
   </style>
-  <script type="module" crossorigin src="./assets/main-DxhmYK2v.js"></script>
+  <script type="module" crossorigin src="./assets/main-CkK1IwZz.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-CmsKOCeN.js">
-  <link rel="modulepreload" crossorigin href="./assets/core-B91yOBNu.js">
+  <link rel="modulepreload" crossorigin href="./assets/core-0vl8tuqV.js">
   <link rel="modulepreload" crossorigin href="./assets/viral-rules-Ccu35FVE.js">
   <link rel="modulepreload" crossorigin href="./assets/three.module-C5VW5trM.js">
   <link rel="modulepreload" crossorigin href="./assets/BufferGeometryUtils-D5i02QmU.js">
   <link rel="modulepreload" crossorigin href="./assets/carShapes-C-zm9-5h.js">
-  <link rel="modulepreload" crossorigin href="./assets/car-models-C1k7RSiU.js">
+  <link rel="modulepreload" crossorigin href="./assets/car-models-prhazbwC.js">
   <link rel="modulepreload" crossorigin href="./assets/knobs-1svc25ya.js">
   <link rel="modulepreload" crossorigin href="./assets/regions-DnL4hrSA.js">
   <link rel="modulepreload" crossorigin href="./assets/ranking-CnUwIkqx.js">
   <link rel="modulepreload" crossorigin href="./assets/casas-layout-C-w66qDa.js">
-  <link rel="modulepreload" crossorigin href="./assets/poses-casa-aCbULlPx.js">
-  <link rel="modulepreload" crossorigin href="./assets/ground-tex-CZCrEGjH.js">
-  <link rel="modulepreload" crossorigin href="./assets/foot-H_lXxWmb.js">
+  <link rel="modulepreload" crossorigin href="./assets/poses-casa-C_8Jhgq6.js">
+  <link rel="modulepreload" crossorigin href="./assets/ground-tex-lc3diEsr.js">
+  <link rel="modulepreload" crossorigin href="./assets/foot-DMgiYGTO.js">
   <link rel="modulepreload" crossorigin href="./assets/cells-BpLLmn1q.js">
   <link rel="modulepreload" crossorigin href="./assets/models-XcaQ1D1O.js">
   <link rel="modulepreload" crossorigin href="./assets/signs-CicuApp2.js">
-  <link rel="modulepreload" crossorigin href="./assets/inpadel-bIGC_AE-.js">
+  <link rel="modulepreload" crossorigin href="./assets/inpadel-Dl1oKiuT.js">
   <link rel="stylesheet" crossorigin href="./assets/poses-casa-DN5M3z8t.css">
   <link rel="stylesheet" crossorigin href="./assets/main-CyAUs0ly.css">
 </head>
