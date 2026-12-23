@@ -1,4 +1,4 @@
-import{g as R}from"./closeX-BMhB_HU-.js";import"./regions-BdeKXUtc.js";const V=10,Z="lu-camara",B="fotos",K=`
+import{g as R}from"./closeX-rxKMtA3A.js";import"./regions-BdeKXUtc.js";const V=10,Z="lu-camara",B="fotos",K=`
 body.lu-photo #ui > :not(.lu-pm) { visibility: hidden !important; }
 .lu-pm { position: absolute; inset: 0; z-index: 80; display: none; touch-action: none; cursor: grab; pointer-events: auto !important;
   font-family: var(--lu-font, system-ui); color: #f5f4ee; -webkit-user-select: none; user-select: none; }
