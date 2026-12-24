@@ -1,0 +1,43 @@
+{
+ "pack": 1,
+ "generated": "2026-12-24T07:41:09.923Z",
+ "files": {
+  "map": {
+   "file": "map.pk.json",
+   "bytes": 9404828,
+   "hash": "f1c8e67e0e47",
+   "srcHash": "b051e41a81e7",
+   "dropKey": "{\"buildings\":[\"reg\",\"h_src\",\"road_clear\",\"sv_move\",\"sv_moved\",\"split_from_blob\",\"split_of\",\"dropped\",\"src\"],\"roads\":[\"surface_osm\",\"surface_src\",\"name_sv_old\",\"sv_rename\",\"w_pre_sv\",\"surface_hf\",\"surface_auto\",\"oneway_osm\",\"sv_corner\",\"sv_connect\",\"sv_of\",\"w_osm\",\"sv_delete\",\"highway_osm\",\"surface_lock\",\"dual_merged\",\"sv_split_of\",\"sv_add\",\"join_end\",\"join_start\",\"strip_trimmed\"]}",
+   "gzip": 2326569,
+   "srcBytes": 20321980,
+   "srcGzip": 4521157
+  },
+  "specs": {
+   "file": "specs.pk.json",
+   "bytes": 20,
+   "hash": "52d82c298b61",
+   "srcHash": "bf21a9e8fbc5",
+   "dropKey": "{\"buildings\":[\"reg\",\"h_src\",\"road_clear\",\"sv_move\",\"sv_moved\",\"split_from_blob\",\"split_of\",\"dropped\",\"src\"],\"roads\":[\"surface_osm\",\"surface_src\",\"name_sv_old\",\"sv_rename\",\"w_pre_sv\",\"surface_hf\",\"surface_auto\",\"oneway_osm\",\"sv_corner\",\"sv_connect\",\"sv_of\",\"w_osm\",\"sv_delete\",\"highway_osm\",\"surface_lock\",\"dual_merged\",\"sv_split_of\",\"sv_add\",\"join_end\",\"join_start\",\"strip_trimmed\"]}",
+   "gzip": 40,
+   "srcBytes": 2,
+   "srcGzip": 22
+  },
+  "terrain": {
+   "file": "terrain.pk.json",
+   "bytes": 1807293,
+   "hash": "7cb49e1fdf4d",
+   "srcHash": "aa98d6e91780",
+   "dropKey": "{\"buildings\":[\"reg\",\"h_src\",\"road_clear\",\"sv_move\",\"sv_moved\",\"split_from_blob\",\"split_of\",\"dropped\",\"src\"],\"roads\":[\"surface_osm\",\"surface_src\",\"name_sv_old\",\"sv_rename\",\"w_pre_sv\",\"surface_hf\",\"surface_auto\",\"oneway_osm\",\"sv_corner\",\"sv_connect\",\"sv_of\",\"w_osm\",\"sv_delete\",\"highway_osm\",\"surface_lock\",\"dual_merged\",\"sv_split_of\",\"sv_add\",\"join_end\",\"join_start\",\"strip_trimmed\"]}",
+   "gzip": 550924,
+   "srcBytes": 4486236,
+   "srcGzip": 1344223
+  },
+  "landmarks": {
+   "file": "landmarks.json",
+   "bytes": 3629552,
+   "hash": "9a9199f84034",
+   "key": "7b8124735b67",
+   "sectors": 249
+  }
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "id": "osn",
+ "name": "Osorno",
+ "origin": {
+  "lat": -40.57382,
+  "lon": -73.1358
+ },
+ "offset": [
+  -4556.0,
+  31018.0
+ ],
+ "bounds": {
+  "minX": -4500,
+  "maxX": 4000,
+  "minZ": -3500,
+  "maxZ": 3000
+ },
+ "spawn": {
+  "at": [
+   -2.1,
+   74.6
+  ],
+  "road": "Avenida Juan Mackenna",
+  "heading": 273.5
+ },
+ "entries": [
+  {
+   "id": "rb",
+   "from": "Río Bueno",
+   "via": "Ruta T-87 -> Ruta 5 Sur (~33 km) -> enlace Pilauco (el primero de Osorno viniendo del norte) -> Av. Pilauco al poniente",
+   "road": "Pilauco",
+   "near": [
+    2829.25,
+    -1267.04
+   ],
+   "km": 33,
+   "exit": {
+    "_doc": "salida de vuelta a Río Bueno = la de VIAJE (proj-mapa-osorno-viaje 9e4e4371, OSN.toRb en src/world/regions.js): franja en el ramal de Av. Pilauco hacia el oriente (calzada de 8 m), la calle sigue al oriente bajo el viaducto (ya no está) hasta el ramal de subida y la Ruta 5 norte",
+    "to": "rb",
+    "via": "Ruta 5",
+    "at": [
+     2945.0,
+     -1299.48
+    ],
+    "dir": [
+     0.93033,
+     -0.36673
+    ],
+    "half": 40
+   },
+   "ruta5_norte": {
+    "_doc": "opcional (no cableado): el tramo a nivel de la Ruta 5 al norte del enlace (region.json city_hw_ways) llega al borde NE de la caja; sin puerta ahí termina en un cierre 'Fin del mapa'. Puerta posible: franja en `at`/`dir` (calzada hasta x 4000, ~200 m) con llegada en la calzada sur mirando al SO",
+    "at": [
+     3880.0,
+     -2808.0
+    ],
+    "dir": [
+     0.5707,
+     -0.8212
+    ],
+    "half": 60,
+    "arrive": {
+     "at": [
+      3741.6,
+      -2620.3
+     ],
+     "heading": 215.3
+    }
+   },
+   "at": [
+    2830.0,
+    -1264.1
+   ],
+   "heading": 255.6
+  }
+ ],
+ "terminal": {
+  "name": "Terminal de Buses de Osorno",
+  "osm": "way/51805403",
+  "addr": "Errázuriz 1400",
+  "at": [
+   852.0,
+   -58.0
+  ],
+  "src": "OSM way/51805403 (amenity=bus_station, polígono x 803..916, z -155..-43; centro (849, -96)). `at` = vereda sur de Federico Errázuriz frente al hall (Overture bi 10981, 9,2 m, con Bus Norte y Buses Cidher). POI p3-osn-terminal agregado ahí. Sin Street View todavía (andenes por confirmar en H2/H3). Terminal Rural: OSM node/1288545939 (545, -105), POI 'Terminal Buses Rural'.",
+  "poly": [
+   [
+    816.6,
+    -155.6
+   ],
+   [
+    806.4,
+    -81.1
+   ],
+   [
+    803.4,
+    -63.5
+   ],
+   [
+    824.6,
+    -60.4
+   ],
+   [
+    866.9,
+    -52.0
+   ],
+   [
+    905.6,
+    -43.7
+   ],
+   [
+    916.5,
+    -86.6
+   ],
+   [
+    905.4,
+    -90.3
+   ],
+   [
+    837.2,
+    -112.5
+   ],
+   [
+    841.0,
+    -152.6
+   ]
+  ],
+  "rural": {
+   "name": "Terminal Buses Rural",
+   "osm": "node/1288545939",
+   "at": [
+    545.0,
+    -105.4
+   ]
+  },
+  "poi": 2615,
+  "building": 10981,
+  "curb": {
+   "at": [
+    850.1,
+    -47.6
+   ],
+   "road": "Federico Errázuriz",
+   "heading": 100.4
+  }
+ },
+ "bridges": [
+  {
+   "name": "Puente San Pablo",
+   "osm": "way/54781604",
+   "over": "Río Rahue",
+   "note": "secundaria, centro <-> Rahue Bajo (norte)"
+  },
+  {
+   "name": "Nuevo Puente San Pedro (Av. República / Juan Mackenna)",
+   "osm": "way/962473068",
+   "over": "Río Rahue",
+   "note": "par de tableros + paso inferior; eje centro <-> Rahue (Av. República = Ruta U-40 a la costa)"
+  },
+  {
+   "name": "Puente San Pedro (viejo)",
+   "osm": "way/113655684",
+   "over": "Río Rahue",
+   "note": "peatonal"
+  },
+  {
+   "name": "Chauracawuin",
+   "over": "Río Rahue",
+   "note": "al NO, entre Rahue y el norte"
+  },
+  {
+   "name": "Puente Damas",
+   "osm": "way/965807292",
+   "over": "Río Damas",
+   "note": "junto a la confluencia con el Rahue"
+  },
+  {
+   "name": "Manuel Bulnes",
+   "over": "Río Damas"
+  },
+  {
+   "name": "Puente Freire",
+   "osm": "way/487780275",
+   "over": "Río Damas",
+   "note": "en obras en OSM (highway=construction)"
+  },
+  {
+   "name": "Virgen del Socorro",
+   "over": "Río Damas"
+  },
+  {
+   "name": "Puente Los Notros",
+   "osm": "way/27672665",
+   "over": "Río Damas"
+  },
+  {
+   "name": "Avenida Julio Buschmann",
+   "over": "Río Damas",
+   "note": "acceso oriente (Ruta 215)"
+  }
+ ]
+}
